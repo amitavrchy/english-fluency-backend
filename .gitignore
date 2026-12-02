@@ -1,0 +1,24 @@
+# Dependencies & build output
+node_modules
+dist
+coverage
+*.tsbuildinfo
+
+# Environment — never commit real secrets
+.env
+.env.*
+!.env.example
+
+# Generated Prisma client (run `npm run prisma:generate`)
+/src/generated/prisma
+
+# Local file storage (audio, recordings)
+/storage
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Service account keys
+secrets/

@@ -1,0 +1,14 @@
+# Local PostgreSQL for development: `npm run docker:up` (optional; any Postgres 16+ works).
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-english_fluency}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-english_fluency_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-english_fluency}
+    ports:
+      - '${POSTGRES_PORT:-5432}:5432'
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:

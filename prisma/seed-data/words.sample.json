@@ -1,0 +1,48 @@
+[
+  {
+    "lemma": "reliable",
+    "partOfSpeech": "ADJECTIVE",
+    "level": "B1",
+    "ipa": "/rɪˈlaɪəbl/",
+    "banglaPronunciation": "রিলাইয়েবল",
+    "frequencyRank": 1800,
+    "bnLearnerNote": "‘reliable’ বলতে ভরসাযোগ্য বোঝায়; ‘relayable’ লেখা বা বলা ভুল।",
+    "meanings": [
+      { "bnMeaning": "নির্ভরযোগ্য, ভরসাযোগ্য", "enDefinition": "Able to be trusted to do what is needed." }
+    ],
+    "examples": [
+      { "sentence": "She is a reliable friend.", "bnTranslation": "সে একজন নির্ভরযোগ্য বন্ধু।" }
+    ],
+    "collocations": ["reliable source", "reliable information"]
+  },
+  {
+    "lemma": "postpone",
+    "partOfSpeech": "VERB",
+    "level": "B1",
+    "ipa": "/pəʊsˈpəʊn/",
+    "banglaPronunciation": "পোস্টপোন",
+    "frequencyRank": 4200,
+    "meanings": [
+      { "bnMeaning": "স্থগিত করা, পিছিয়ে দেওয়া", "enDefinition": "To move an event to a later time." }
+    ],
+    "examples": [
+      { "sentence": "We had to postpone the meeting.", "bnTranslation": "আমাদের মিটিংটা পিছিয়ে দিতে হয়েছিল।" }
+    ],
+    "collocations": ["postpone a meeting", "postpone until next week"]
+  },
+  {
+    "lemma": "appointment",
+    "partOfSpeech": "NOUN",
+    "level": "A2",
+    "ipa": "/əˈpɔɪntmənt/",
+    "banglaPronunciation": "অ্যাপয়েন্টমেন্ট",
+    "frequencyRank": 1500,
+    "meanings": [
+      { "bnMeaning": "সাক্ষাতের নির্ধারিত সময়", "enDefinition": "An arrangement to meet someone at a particular time." }
+    ],
+    "examples": [
+      { "sentence": "I have a doctor's appointment at 5.", "bnTranslation": "পাঁচটায় আমার ডাক্তারের অ্যাপয়েন্টমেন্ট আছে।" }
+    ],
+    "collocations": ["make an appointment", "cancel an appointment"]
+  }
+]
