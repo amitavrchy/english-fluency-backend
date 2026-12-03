@@ -6,6 +6,8 @@ import { appConfig, configLoaders, envSchema, type AppConfig } from './config/in
 import { PrismaModule } from './database/prisma/prisma.module.js';
 import { HealthModule } from './health/health.module.js';
 import { LoggingModule } from './infrastructure/logging/logging.module.js';
+import { AdminModule } from './modules/admin/admin.module.js';
+import { ContentModule } from './modules/content/content.module.js';
 import { GrammarModule } from './modules/grammar/grammar.module.js';
 import { ReviewModule } from './modules/review/review.module.js';
 import { SpeakingModule } from './modules/speaking/speaking.module.js';
@@ -42,6 +44,8 @@ import { VocabularyModule } from './modules/vocabulary/vocabulary.module.js';
     SpeakingModule,
     GrammarModule,
     ReviewModule,
+    ContentModule,
+    AdminModule,
   ],
   providers: [{ provide: APP_GUARD, useClass: ThrottlerGuard }],
 })

@@ -1,0 +1,9411 @@
+[
+ {
+  "id": "p-late",
+  "bn": "আমার একটু দেরি হবে",
+  "roman": [
+   "deri",
+   "deri hobe",
+   "late",
+   "ektu deri"
+  ],
+  "situation": "Running late",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "I'm running a bit late.",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, I'll be about ten minutes late.",
+    "register": "polite"
+   },
+   {
+    "en": "I apologise, I'm running about ten minutes behind schedule.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-repeat",
+  "bn": "আবার বলবেন, বুঝতে পারিনি",
+  "roman": [
+   "abar bolben",
+   "bujhini",
+   "bujhte parini",
+   "repeat",
+   "pardon"
+  ],
+  "situation": "You didn't catch it",
+  "missionIds": [
+   "visa-interview",
+   "job-interview",
+   "client-call",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Sorry, what was that?",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, could you say that again?",
+    "register": "polite"
+   },
+   {
+    "en": "I'm sorry, could you repeat the question, please?",
+    "register": "formal",
+    "note": "Safe in any interview. Asking is better than guessing."
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-intro",
+  "bn": "আমি রাহিম, ঢাকা থেকে এসেছি",
+  "roman": [
+   "ami",
+   "porichoy",
+   "introduce",
+   "myself",
+   "nijer kotha"
+  ],
+  "situation": "Introducing yourself",
+  "missionIds": [
+   "job-interview",
+   "client-call",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Hi, I'm Rahim. I'm from Dhaka.",
+    "register": "casual"
+   },
+   {
+    "en": "Nice to meet you. I'm Rahim, and I'm from Dhaka.",
+    "register": "polite"
+   },
+   {
+    "en": "Good morning. My name is Rahim, and I'm from Dhaka.",
+    "register": "formal",
+    "note": "Say “My name is…” or “I'm…”, never “Myself Rahim”."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-think",
+  "bn": "একটু ভেবে বলি",
+  "roman": [
+   "bhebe boli",
+   "vebe",
+   "think",
+   "ektu time"
+  ],
+  "situation": "Buying time to think",
+  "missionIds": [
+   "job-interview",
+   "ielts-speaking",
+   "visa-interview"
+  ],
+  "variants": [
+   {
+    "en": "Hmm, let me think.",
+    "register": "casual"
+   },
+   {
+    "en": "That's a good question. Let me think for a second.",
+    "register": "polite"
+   },
+   {
+    "en": "That's an interesting question. If I may take a moment…",
+    "register": "formal",
+    "note": "A filler that sounds confident, unlike “umm… actually…”."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-deadline",
+  "bn": "কবের মধ্যে লাগবে?",
+  "roman": [
+   "kobe",
+   "deadline",
+   "kobe lagbe",
+   "somoy"
+  ],
+  "situation": "Asking for the deadline",
+  "missionIds": [
+   "client-call",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "When do you need it by?",
+    "register": "casual"
+   },
+   {
+    "en": "What's the deadline for this?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you confirm the expected delivery date?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-budget",
+  "bn": "আপনার বাজেট কত?",
+  "roman": [
+   "budget",
+   "koto",
+   "dam",
+   "taka",
+   "price"
+  ],
+  "situation": "Talking about money",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "What's your budget?",
+    "register": "casual"
+   },
+   {
+    "en": "Do you have a budget in mind for this?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you share the budget range for this project?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-update",
+  "bn": "কাজ শেষ হলে জানাব",
+  "roman": [
+   "janabo",
+   "kaj sesh",
+   "update",
+   "let you know"
+  ],
+  "situation": "Promising an update",
+  "missionIds": [
+   "client-call",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I'll let you know when it's done.",
+    "register": "casual"
+   },
+   {
+    "en": "I'll update you as soon as it's finished.",
+    "register": "polite"
+   },
+   {
+    "en": "I will notify you once the work is complete.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-help",
+  "bn": "একটু সাহায্য করবেন?",
+  "roman": [
+   "sahajjo",
+   "help",
+   "korben",
+   "ektu"
+  ],
+  "situation": "Asking a stranger for help",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Can you help me?",
+    "register": "casual"
+   },
+   {
+    "en": "Excuse me, could you help me for a moment?",
+    "register": "polite"
+   },
+   {
+    "en": "Excuse me, I wonder if you could help me.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-where",
+  "bn": "এটা কোথায়?",
+  "roman": [
+   "kothay",
+   "where",
+   "rasta",
+   "jabo"
+  ],
+  "situation": "Asking for directions",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Where's the bus stop?",
+    "register": "casual"
+   },
+   {
+    "en": "Excuse me, how do I get to the bus stop?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you tell me the way to the bus stop, please?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-study",
+  "bn": "আমি সেখানে পড়াশোনা করতে যাচ্ছি",
+  "roman": [
+   "porashona",
+   "study",
+   "university",
+   "student"
+  ],
+  "situation": "Purpose of travel",
+  "missionIds": [
+   "visa-interview"
+  ],
+  "variants": [
+   {
+    "en": "I'm going there to study.",
+    "register": "casual"
+   },
+   {
+    "en": "I've been accepted to study Computer Science at the University of Leeds.",
+    "register": "formal",
+    "note": "Officers want one clear sentence: what, where, when."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-return",
+  "bn": "পড়া শেষে দেশে ফিরে আসব",
+  "roman": [
+   "fire asbo",
+   "return",
+   "deshe",
+   "come back"
+  ],
+  "situation": "Plans after your studies",
+  "missionIds": [
+   "visa-interview"
+  ],
+  "variants": [
+   {
+    "en": "I'll come back home after I finish.",
+    "register": "casual"
+   },
+   {
+    "en": "After my degree, I plan to return to Bangladesh and work in my family's business.",
+    "register": "formal",
+    "note": "Name a concrete reason to return: a job, family or business."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-strength",
+  "bn": "আমি দ্রুত শিখতে পারি",
+  "roman": [
+   "shikhte pari",
+   "strength",
+   "druto",
+   "fast learner"
+  ],
+  "situation": "Talking about strengths",
+  "missionIds": [
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "I pick things up quickly.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm a fast learner. In my last role, I learned our billing software in a week.",
+    "register": "formal",
+    "note": "Follow every strength with one short example."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-salary",
+  "bn": "বেতন নিয়ে আলোচনা করতে চাই",
+  "roman": [
+   "beton",
+   "salary",
+   "taka",
+   "alochona"
+  ],
+  "situation": "Discussing salary",
+  "missionIds": [
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "Can we talk about the salary?",
+    "register": "casual"
+   },
+   {
+    "en": "Could we discuss the salary for this role?",
+    "register": "polite"
+   },
+   {
+    "en": "Based on my experience, I'm expecting a salary in the range of 40 to 45 thousand taka.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-noidea",
+  "bn": "আমি নিশ্চিত না, দেখে জানাচ্ছি",
+  "roman": [
+   "nishchit na",
+   "jani na",
+   "not sure",
+   "dekhe janacchi"
+  ],
+  "situation": "When you don't know",
+  "missionIds": [
+   "office",
+   "client-call",
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "Not sure, let me check.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm not sure, but I'll check and get back to you.",
+    "register": "polite"
+   },
+   {
+    "en": "I don't have that information right now. I'll confirm and get back to you today.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-order",
+  "bn": "আমি একটা কফি নেব",
+  "roman": [
+   "nebo",
+   "coffee",
+   "order",
+   "khabo",
+   "cha"
+  ],
+  "situation": "Ordering food or drink",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "A coffee, please.",
+    "register": "casual"
+   },
+   {
+    "en": "Could I have a medium latte, please?",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like a medium latte to take away, please.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-leave",
+  "bn": "আমি কাল ছুটি নিতে চাই",
+  "roman": [
+   "chuti",
+   "leave",
+   "kal",
+   "off"
+  ],
+  "situation": "Asking for leave",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Can I take tomorrow off?",
+    "register": "casual"
+   },
+   {
+    "en": "Would it be okay if I took tomorrow off?",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to request a day's leave tomorrow for a family matter.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-why-leave",
+  "bn": "আগের চাকরি কেন ছাড়লেন?",
+  "roman": [
+   "keno charlen",
+   "job charar karon",
+   "why leave"
+  ],
+  "situation": "Why you left your last job",
+  "missionIds": [
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "I wanted something new.",
+    "register": "casual"
+   },
+   {
+    "en": "I was looking for more chances to grow.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm looking for a role with more responsibility and room to grow.",
+    "register": "formal",
+    "note": "Never criticise your old company. Talk about what you want next."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-five-years",
+  "bn": "পাঁচ বছর পর নিজেকে কোথায় দেখেন?",
+  "roman": [
+   "pach bochor",
+   "future",
+   "five years"
+  ],
+  "situation": "Your five-year plan",
+  "missionIds": [
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "I'd like to be leading a small team.",
+    "register": "polite"
+   },
+   {
+    "en": "In five years, I see myself leading a team and mentoring new staff.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-about-company",
+  "bn": "আপনাদের কোম্পানি সম্পর্কে জেনেছি",
+  "roman": [
+   "company somporke",
+   "research",
+   "about you"
+  ],
+  "situation": "Showing you researched them",
+  "missionIds": [
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "I've read a lot about your work in mobile banking.",
+    "register": "polite"
+   },
+   {
+    "en": "I was impressed by your growth in mobile banking, especially the rural agent network.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-team-example",
+  "bn": "একবার টিমের সাথে মিলে সমস্যা সমাধান করেছিলাম",
+  "roman": [
+   "team",
+   "example",
+   "somossa somadhan"
+  ],
+  "situation": "Giving a teamwork example",
+  "missionIds": [
+   "job-interview",
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "Once, our team fixed a big delay together.",
+    "register": "polite"
+   },
+   {
+    "en": "In my last role, our team cut delivery delays by half by changing how we shared updates.",
+    "register": "formal",
+    "note": "Use: situation → what you did → result with a number."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-notice",
+  "bn": "এক মাসের নোটিশ দিতে হবে",
+  "roman": [
+   "notice period",
+   "ek mash",
+   "join kobe"
+  ],
+  "situation": "Your notice period",
+  "missionIds": [
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "I need to give one month's notice.",
+    "register": "polite"
+   },
+   {
+    "en": "My notice period is one month, so I could start on the first of March.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-no-experience",
+  "bn": "এই কাজের অভিজ্ঞতা নেই, কিন্তু শিখতে পারব",
+  "roman": [
+   "experience nei",
+   "shikhte parbo",
+   "fresher"
+  ],
+  "situation": "When you lack experience",
+  "missionIds": [
+   "job-interview",
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "I haven't done this exact job, but I learn fast.",
+    "register": "polite"
+   },
+   {
+    "en": "While I haven't held this exact role, I've done similar work in my internship and I learn quickly.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-thank-interview",
+  "bn": "সময় দেওয়ার জন্য ধন্যবাদ",
+  "roman": [
+   "dhonnobad",
+   "thank you",
+   "time"
+  ],
+  "situation": "Ending the interview",
+  "missionIds": [
+   "job-interview",
+   "visa-interview"
+  ],
+  "variants": [
+   {
+    "en": "Thanks a lot.",
+    "register": "casual"
+   },
+   {
+    "en": "Thank you for your time today.",
+    "register": "polite"
+   },
+   {
+    "en": "Thank you for your time. I look forward to hearing from you.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-question-for-them",
+  "bn": "আমার একটা প্রশ্ন ছিল",
+  "roman": [
+   "proshno",
+   "question",
+   "jiggesh"
+  ],
+  "situation": "Asking your own question",
+  "missionIds": [
+   "job-interview",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Can I ask something?",
+    "register": "casual"
+   },
+   {
+    "en": "Could I ask a quick question?",
+    "register": "polite"
+   },
+   {
+    "en": "If I may, I'd like to ask about the team I'd be working with.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-share-screen",
+  "bn": "আমি স্ক্রিন শেয়ার করছি",
+  "roman": [
+   "screen share",
+   "dekhacchi",
+   "show"
+  ],
+  "situation": "Sharing your screen",
+  "missionIds": [
+   "client-call",
+   "office",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Let me share my screen.",
+    "register": "casual"
+   },
+   {
+    "en": "I'll share my screen so you can see it.",
+    "register": "polite"
+   },
+   {
+    "en": "Allow me to share my screen and walk you through it.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-cant-hear",
+  "bn": "আপনার আওয়াজ কেটে কেটে যাচ্ছে",
+  "roman": [
+   "awaj",
+   "cut",
+   "network",
+   "sound"
+  ],
+  "situation": "Bad connection",
+  "missionIds": [
+   "client-call",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "You're breaking up.",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, your voice is breaking up a bit.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm afraid the connection is poor. Could you repeat the last part?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-revision-limit",
+  "bn": "দুইবার পর্যন্ত সংশোধন ফ্রি",
+  "roman": [
+   "revision",
+   "free",
+   "dui bar"
+  ],
+  "situation": "Explaining revisions",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Two rounds of changes are included.",
+    "register": "polite"
+   },
+   {
+    "en": "The price includes two rounds of revisions; further changes are billed hourly.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-payment-reminder",
+  "bn": "পেমেন্টটা এখনো পাইনি",
+  "roman": [
+   "payment pai ni",
+   "taka",
+   "reminder"
+  ],
+  "situation": "Payment reminder",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Just a reminder that the payment hasn't come through yet.",
+    "register": "polite"
+   },
+   {
+    "en": "I wanted to follow up on the invoice from the 5th, which appears to be outstanding.",
+    "register": "formal",
+    "note": "Stay friendly and factual: date, amount, what you need."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-not-possible",
+  "bn": "এটা এই বাজেটে সম্ভব না",
+  "roman": [
+   "shombhob na",
+   "budget",
+   "not possible"
+  ],
+  "situation": "Saying no politely",
+  "missionIds": [
+   "client-call",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "That won't work for this budget.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm afraid that isn't possible within this budget.",
+    "register": "polite"
+   },
+   {
+    "en": "Unfortunately that falls outside the agreed scope, but I'd be happy to quote for it separately.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-sample",
+  "bn": "আগের কাজের নমুনা পাঠাচ্ছি",
+  "roman": [
+   "sample",
+   "nomuna",
+   "previous work"
+  ],
+  "situation": "Sending samples",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "I'll send you some samples of my work.",
+    "register": "polite"
+   },
+   {
+    "en": "I'll share three relevant samples from my portfolio after this call.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-timezone",
+  "bn": "আপনার সময় অনুযায়ী কখন সুবিধা?",
+  "roman": [
+   "timezone",
+   "somoy",
+   "kokhon"
+  ],
+  "situation": "Time zones",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "What time works for you?",
+    "register": "casual"
+   },
+   {
+    "en": "What time suits you in your time zone?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you suggest a time that works in your time zone? I'm six hours ahead.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-progress",
+  "bn": "কাজ ৭০% শেষ",
+  "roman": [
+   "progress",
+   "kaj sesh",
+   "update",
+   "percent"
+  ],
+  "situation": "Progress update",
+  "missionIds": [
+   "client-call",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "It's about 70% done.",
+    "register": "casual"
+   },
+   {
+    "en": "The work is about 70% complete.",
+    "register": "polite"
+   },
+   {
+    "en": "We're roughly 70% complete and on track for Friday.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-why-uni",
+  "bn": "এই ইউনিভার্সিটি কেন বেছে নিলেন?",
+  "roman": [
+   "keno university",
+   "choose",
+   "why"
+  ],
+  "situation": "Why this university",
+  "missionIds": [
+   "visa-interview"
+  ],
+  "variants": [
+   {
+    "en": "It has a strong programme in my field.",
+    "register": "polite"
+   },
+   {
+    "en": "I chose it for its research in public health and its links with the WHO.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-family-home",
+  "bn": "আমার পরিবার বাংলাদেশেই থাকবে",
+  "roman": [
+   "poribar",
+   "family",
+   "deshe"
+  ],
+  "situation": "Ties to home",
+  "missionIds": [
+   "visa-interview"
+  ],
+  "variants": [
+   {
+    "en": "My family will stay in Bangladesh.",
+    "register": "polite"
+   },
+   {
+    "en": "My parents and younger sister live in Dhaka, and I'll be returning to them after my degree.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-funds",
+  "bn": "আমার কাছে পর্যাপ্ত টাকা আছে",
+  "roman": [
+   "taka ache",
+   "funds",
+   "money"
+  ],
+  "situation": "Showing you can pay",
+  "missionIds": [
+   "visa-interview"
+  ],
+  "variants": [
+   {
+    "en": "I have enough money for my studies.",
+    "register": "polite"
+   },
+   {
+    "en": "I have sufficient funds for tuition and living costs, as shown in these statements.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-part-time",
+  "bn": "পড়ার পাশাপাশি পার্টটাইম কাজ করতে পারি",
+  "roman": [
+   "part time",
+   "kaj",
+   "job"
+  ],
+  "situation": "Working while studying",
+  "missionIds": [
+   "visa-interview"
+  ],
+  "variants": [
+   {
+    "en": "I may work part-time, within the rules.",
+    "register": "polite"
+   },
+   {
+    "en": "I may take part-time work within the 20 hours allowed, but my studies come first.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-wfh",
+  "bn": "আজ বাসা থেকে কাজ করব",
+  "roman": [
+   "basha theke",
+   "work from home",
+   "wfh"
+  ],
+  "situation": "Working from home",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I'm working from home today.",
+    "register": "casual"
+   },
+   {
+    "en": "Would it be okay if I worked from home today?",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to work from home today; I'll be available on Teams all day.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-meeting-late",
+  "bn": "মিটিংয়ে পাঁচ মিনিট দেরি হবে",
+  "roman": [
+   "meeting deri",
+   "late",
+   "five minute"
+  ],
+  "situation": "Late for a meeting",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Running five minutes late.",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, I'll be five minutes late to the meeting.",
+    "register": "polite"
+   },
+   {
+    "en": "Apologies, I'm running five minutes late. Please start without me.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-email-follow",
+  "bn": "আগের ইমেইলের বিষয়ে জানতে চাচ্ছিলাম",
+  "roman": [
+   "email",
+   "follow up",
+   "ager email"
+  ],
+  "situation": "Following up on an email",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Any news on my last email?",
+    "register": "casual"
+   },
+   {
+    "en": "I'm just following up on my last email.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm writing to follow up on my email of Monday regarding the budget.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-explain-again",
+  "bn": "আরেকটু বুঝিয়ে বলবেন?",
+  "roman": [
+   "bujhiye",
+   "explain",
+   "abar"
+  ],
+  "situation": "Asking for clarification",
+  "missionIds": [
+   "office",
+   "client-call",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "What do you mean?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you explain that a bit more?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you clarify what you mean by that?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-agree",
+  "bn": "আমি একমত",
+  "roman": [
+   "ekmot",
+   "agree",
+   "thik"
+  ],
+  "situation": "Agreeing",
+  "missionIds": [
+   "office",
+   "ielts-speaking",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Totally.",
+    "register": "casual"
+   },
+   {
+    "en": "I agree with you.",
+    "register": "polite"
+   },
+   {
+    "en": "I completely agree; that's a fair point.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-disagree",
+  "bn": "আমি পুরোপুরি একমত নই",
+  "roman": [
+   "ekmot noi",
+   "disagree",
+   "na"
+  ],
+  "situation": "Disagreeing politely",
+  "missionIds": [
+   "office",
+   "ielts-speaking",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "I'm not sure about that.",
+    "register": "casual"
+   },
+   {
+    "en": "I see your point, but I don't fully agree.",
+    "register": "polite"
+   },
+   {
+    "en": "I understand your view; however, I see it slightly differently.",
+    "register": "formal",
+    "note": "Agree with part of it first, then add your view."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-help-colleague",
+  "bn": "কোনো সাহায্য লাগলে বলবেন",
+  "roman": [
+   "sahajjo",
+   "help",
+   "lagle bolben"
+  ],
+  "situation": "Offering help",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Shout if you need anything.",
+    "register": "casual"
+   },
+   {
+    "en": "Let me know if you need any help.",
+    "register": "polite"
+   },
+   {
+    "en": "Please don't hesitate to ask if you need anything.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-busy",
+  "bn": "এখন একটু ব্যস্ত, পরে কথা বলি?",
+  "roman": [
+   "byasto",
+   "busy",
+   "pore"
+  ],
+  "situation": "Busy right now",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Bit busy now. Later?",
+    "register": "casual"
+   },
+   {
+    "en": "I'm a bit busy right now. Can we talk later?",
+    "register": "polite"
+   },
+   {
+    "en": "I'm in the middle of something. Could we speak at three?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-cc-open",
+  "bn": "কল ধরার শুরুর কথা",
+  "roman": [
+   "call shuru",
+   "greeting",
+   "opening"
+  ],
+  "situation": "Opening a call",
+  "missionIds": [
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "Hello, thanks for calling. How can I help?",
+    "register": "polite"
+   },
+   {
+    "en": "Good morning, thank you for calling Grameen Telecom. My name is Rafi. How may I assist you?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-cc-hold",
+  "bn": "একটু লাইনে থাকুন, দেখে বলছি",
+  "roman": [
+   "line e thakun",
+   "hold",
+   "wait"
+  ],
+  "situation": "Putting someone on hold",
+  "missionIds": [
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "One sec.",
+    "register": "casual"
+   },
+   {
+    "en": "Could you hold for a moment while I check?",
+    "register": "polite"
+   },
+   {
+    "en": "May I place you on hold for two minutes while I look into this?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-cc-understand",
+  "bn": "আপনার কষ্টটা বুঝতে পারছি",
+  "roman": [
+   "bujhte parchi",
+   "understand",
+   "kosto"
+  ],
+  "situation": "Showing empathy",
+  "missionIds": [
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "I understand how annoying this is.",
+    "register": "polite"
+   },
+   {
+    "en": "I completely understand your frustration, and I'll do my best to fix this today.",
+    "register": "formal",
+    "note": "Empathy first, solution second. Never argue."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-cc-spell",
+  "bn": "নামের বানানটা বলবেন?",
+  "roman": [
+   "banan",
+   "spell",
+   "naam"
+  ],
+  "situation": "Asking for spelling",
+  "missionIds": [
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "Could you spell your name for me?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you spell your surname, please, letter by letter?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-cc-anything-else",
+  "bn": "আর কিছু সাহায্য করতে পারি?",
+  "roman": [
+   "ar kichu",
+   "anything else",
+   "closing"
+  ],
+  "situation": "Closing a call",
+  "missionIds": [
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "Anything else?",
+    "register": "casual"
+   },
+   {
+    "en": "Is there anything else I can help with?",
+    "register": "polite"
+   },
+   {
+    "en": "Is there anything else I can assist you with today?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-cc-callback",
+  "bn": "আপনাকে আবার ফোন করব",
+  "roman": [
+   "callback",
+   "abar phone",
+   "call back"
+  ],
+  "situation": "Promising a callback",
+  "missionIds": [
+   "call-centre",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "I'll call you back within an hour.",
+    "register": "polite"
+   },
+   {
+    "en": "I'll call you back by 4 p.m. with an update.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-cc-number",
+  "bn": "নম্বরটা আবার মিলিয়ে নিই",
+  "roman": [
+   "number",
+   "confirm",
+   "milai"
+  ],
+  "situation": "Reading a number back",
+  "missionIds": [
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "Let me read that back to you.",
+    "register": "polite"
+   },
+   {
+    "en": "Just to confirm, that's 0-1-7-1-1, double 2, 3-4-5-6?",
+    "register": "formal",
+    "note": "Say double digits as “double two”, and zero as “oh” or “zero”."
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-pres-open",
+  "bn": "আজ আমি তিনটা বিষয় নিয়ে বলব",
+  "roman": [
+   "shuru",
+   "start",
+   "today talk"
+  ],
+  "situation": "Opening a presentation",
+  "missionIds": [
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Today I'll talk about three things.",
+    "register": "polite"
+   },
+   {
+    "en": "Good morning, everyone. Today I'd like to cover three points: our results, the challenges, and next steps.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-pres-next",
+  "bn": "এবার পরের অংশে যাই",
+  "roman": [
+   "porer",
+   "next",
+   "move on"
+  ],
+  "situation": "Moving to the next point",
+  "missionIds": [
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Next…",
+    "register": "casual"
+   },
+   {
+    "en": "Let's move on to the next point.",
+    "register": "polite"
+   },
+   {
+    "en": "Moving on, let's look at the budget.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-pres-question",
+  "bn": "প্রশ্ন শেষে নেব",
+  "roman": [
+   "proshno pore",
+   "questions later"
+  ],
+  "situation": "Handling questions",
+  "missionIds": [
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "I'll take questions at the end.",
+    "register": "polite"
+   },
+   {
+    "en": "Please hold your questions until the end; I'll leave ten minutes for them.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-pres-dont-know",
+  "bn": "এ প্রশ্নের উত্তর এখন জানা নেই",
+  "roman": [
+   "jana nei",
+   "don't know",
+   "uttor"
+  ],
+  "situation": "A question you can't answer",
+  "missionIds": [
+   "presentation",
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "Good question. I'm not sure, but I'll find out.",
+    "register": "polite"
+   },
+   {
+    "en": "That's a great question. I don't have the figure with me, but I'll email it to you today.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-pres-close",
+  "bn": "শোনার জন্য ধন্যবাদ",
+  "roman": [
+   "sesh",
+   "thanks",
+   "closing"
+  ],
+  "situation": "Closing a presentation",
+  "missionIds": [
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Thanks for listening.",
+    "register": "polite"
+   },
+   {
+    "en": "Thank you for your attention. I'm happy to take any questions.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-ielts-example",
+  "bn": "যেমন ধরুন…",
+  "roman": [
+   "jemon",
+   "for example",
+   "udahoron"
+  ],
+  "situation": "Giving an example",
+  "missionIds": [
+   "ielts-speaking",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Like…",
+    "register": "casual"
+   },
+   {
+    "en": "For example…",
+    "register": "polite"
+   },
+   {
+    "en": "To give you an example, last year my cousin…",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-ielts-depends",
+  "bn": "এটা পরিস্থিতির ওপর নির্ভর করে",
+  "roman": [
+   "nirbhor kore",
+   "depends"
+  ],
+  "situation": "It depends",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "It depends on the situation.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd say it really depends on the person's age and income.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-ielts-reason",
+  "bn": "এর প্রধান কারণ হলো…",
+  "roman": [
+   "karon",
+   "reason",
+   "because"
+  ],
+  "situation": "Giving a reason",
+  "missionIds": [
+   "ielts-speaking",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "The main reason is that…",
+    "register": "polite"
+   },
+   {
+    "en": "The main reason, I think, is that people have less free time now.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-ielts-childhood",
+  "bn": "ছোটবেলায় আমি…",
+  "roman": [
+   "chotobela",
+   "childhood",
+   "when I was"
+  ],
+  "situation": "Talking about the past",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "When I was a child, I used to…",
+    "register": "polite"
+   },
+   {
+    "en": "When I was growing up in Rajshahi, I used to fly kites every evening.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-hurts",
+  "bn": "এখানে ব্যথা করছে",
+  "roman": [
+   "betha",
+   "pain",
+   "hurts"
+  ],
+  "situation": "Saying where it hurts",
+  "missionIds": [
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "It hurts here.",
+    "register": "casual"
+   },
+   {
+    "en": "I've got a pain here.",
+    "register": "polite"
+   },
+   {
+    "en": "I have a sharp pain in my lower back.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-since",
+  "bn": "তিন দিন ধরে এমন হচ্ছে",
+  "roman": [
+   "tin din",
+   "since",
+   "dhore"
+  ],
+  "situation": "How long",
+  "missionIds": [
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "It's been like this for three days.",
+    "register": "polite"
+   },
+   {
+    "en": "The symptoms started three days ago and are getting worse.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-medicine-taken",
+  "bn": "আমি প্যারাসিটামল খেয়েছি",
+  "roman": [
+   "osudh kheyechi",
+   "medicine",
+   "taken"
+  ],
+  "situation": "Medicine you've taken",
+  "missionIds": [
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "I've taken some paracetamol.",
+    "register": "polite"
+   },
+   {
+    "en": "I took two paracetamol tablets this morning, but they didn't help.",
+    "register": "formal",
+    "note": "Medicine is “taken”, not “eaten”."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-how-often",
+  "bn": "দিনে কয়বার খেতে হবে?",
+  "roman": [
+   "koybar",
+   "how often",
+   "din e"
+  ],
+  "situation": "Asking about dosage",
+  "missionIds": [
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "How often should I take it?",
+    "register": "polite"
+   },
+   {
+    "en": "How many times a day should I take this, and with food or without?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-sick-note",
+  "bn": "অফিসের জন্য একটা কাগজ লাগবে",
+  "roman": [
+   "sick note",
+   "kagoj",
+   "certificate"
+  ],
+  "situation": "Asking for a sick note",
+  "missionIds": [
+   "doctor-visit",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Could I get a sick note for work?",
+    "register": "polite"
+   },
+   {
+    "en": "Would it be possible to have a fit note for my employer?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-urgent-doctor",
+  "bn": "জরুরি ভিত্তিতে ডাক্তার দেখাতে চাই",
+  "roman": [
+   "jorur",
+   "urgent",
+   "doctor"
+  ],
+  "situation": "Urgent appointment",
+  "missionIds": [
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "I need to see a doctor today.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like an urgent appointment today, if possible; my child has a high fever.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-new-here",
+  "bn": "আমি এখানে নতুন এসেছি",
+  "roman": [
+   "notun",
+   "new here",
+   "moved"
+  ],
+  "situation": "Introducing yourself to a neighbour",
+  "missionIds": [
+   "new-neighbours",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Hi, I just moved in.",
+    "register": "casual"
+   },
+   {
+    "en": "Hi, I'm Mitu. I've just moved into number 12.",
+    "register": "polite"
+   },
+   {
+    "en": "Hello, I'm Mitu, your new neighbour at number 12.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-weather",
+  "bn": "আজ খুব ঠান্ডা, তাই না?",
+  "roman": [
+   "thanda",
+   "weather",
+   "cold"
+  ],
+  "situation": "Small talk about weather",
+  "missionIds": [
+   "new-neighbours",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Freezing today!",
+    "register": "casual"
+   },
+   {
+    "en": "It's really cold today, isn't it?",
+    "register": "polite"
+   },
+   {
+    "en": "Lovely day, isn't it? Much warmer than yesterday.",
+    "register": "formal",
+    "note": "Weather is the safest small talk in the UK."
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-where-from",
+  "bn": "আমি বাংলাদেশ থেকে এসেছি",
+  "roman": [
+   "bangladesh",
+   "where from",
+   "kotha theke"
+  ],
+  "situation": "Where you are from",
+  "missionIds": [
+   "new-neighbours",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "I'm from Bangladesh.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm from Bangladesh, from a city called Khulna.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm originally from Khulna, in the south-west of Bangladesh.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-invite-food",
+  "bn": "একদিন বাসায় খেতে আসুন",
+  "roman": [
+   "khete ashun",
+   "dawat",
+   "invite"
+  ],
+  "situation": "Inviting someone over",
+  "missionIds": [
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Come over for dinner sometime!",
+    "register": "casual"
+   },
+   {
+    "en": "Would you like to come over for dinner on Saturday?",
+    "register": "polite"
+   },
+   {
+    "en": "We'd be delighted if you joined us for dinner this weekend.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-cant-come",
+  "bn": "দুঃখিত, আসতে পারব না",
+  "roman": [
+   "ashte parbo na",
+   "can't come",
+   "decline"
+  ],
+  "situation": "Saying no to an invitation",
+  "missionIds": [
+   "new-neighbours",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Can't make it, sorry!",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, I can't make it this time.",
+    "register": "polite"
+   },
+   {
+    "en": "Thank you so much for the invitation, but I'm afraid I already have plans.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-noise",
+  "bn": "রাতে একটু শব্দ কম করলে ভালো হয়",
+  "roman": [
+   "shobdo",
+   "noise",
+   "awaj"
+  ],
+  "situation": "Complaining about noise",
+  "missionIds": [
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Could you keep the noise down after ten?",
+    "register": "polite"
+   },
+   {
+    "en": "Sorry to bother you, but would you mind keeping the music down after ten? I start work early.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-landlord-repair",
+  "bn": "বাথরুমের কল নষ্ট",
+  "roman": [
+   "kol nosto",
+   "repair",
+   "leak"
+  ],
+  "situation": "Reporting a repair",
+  "missionIds": [
+   "new-neighbours",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "The tap's broken.",
+    "register": "casual"
+   },
+   {
+    "en": "The bathroom tap is leaking. Could someone fix it?",
+    "register": "polite"
+   },
+   {
+    "en": "I'm writing to report a leaking tap in the bathroom. When could someone come to repair it?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-nice-meet",
+  "bn": "পরিচিত হয়ে ভালো লাগল",
+  "roman": [
+   "porichito",
+   "nice to meet",
+   "bhalo laglo"
+  ],
+  "situation": "After meeting someone",
+  "missionIds": [
+   "new-neighbours",
+   "job-interview",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Nice to meet you!",
+    "register": "casual"
+   },
+   {
+    "en": "It was nice meeting you.",
+    "register": "polite"
+   },
+   {
+    "en": "It was a pleasure to meet you.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-ticket",
+  "bn": "একটা রিটার্ন টিকিট দেবেন",
+  "roman": [
+   "ticket",
+   "return",
+   "jaoya asha"
+  ],
+  "situation": "Buying a ticket",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "A return to Leeds, please.",
+    "register": "casual"
+   },
+   {
+    "en": "Could I have a return ticket to Leeds, please?",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like an off-peak return to Leeds, please.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-try-on",
+  "bn": "এটা পরে দেখতে পারি?",
+  "roman": [
+   "pore dekhi",
+   "try on",
+   "trial"
+  ],
+  "situation": "Trying clothes on",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Can I try this on?",
+    "register": "casual"
+   },
+   {
+    "en": "Could I try this on, please?",
+    "register": "polite"
+   },
+   {
+    "en": "Where are the fitting rooms, please?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-card-cash",
+  "bn": "কার্ডে দিতে পারব?",
+  "roman": [
+   "card",
+   "cash",
+   "payment"
+  ],
+  "situation": "Paying",
+  "missionIds": [
+   "going-abroad",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Card okay?",
+    "register": "casual"
+   },
+   {
+    "en": "Can I pay by card?",
+    "register": "polite"
+   },
+   {
+    "en": "Do you accept contactless payment?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-lost",
+  "bn": "আমি পথ হারিয়ে ফেলেছি",
+  "roman": [
+   "poth hariye",
+   "lost",
+   "rasta"
+  ],
+  "situation": "When you are lost",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "I'm lost.",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, I think I'm lost. Where is King Street?",
+    "register": "polite"
+   },
+   {
+    "en": "Excuse me, I seem to be lost. Could you show me on the map?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-wifi",
+  "bn": "ওয়াইফাইয়ের পাসওয়ার্ড কী?",
+  "roman": [
+   "wifi",
+   "password",
+   "net"
+  ],
+  "situation": "Asking for Wi-Fi",
+  "missionIds": [
+   "going-abroad",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "What's the Wi-Fi password?",
+    "register": "casual"
+   },
+   {
+    "en": "Could I have the Wi-Fi password, please?",
+    "register": "polite"
+   },
+   {
+    "en": "Is there Wi-Fi available for guests?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-halal",
+  "bn": "এখানে হালাল খাবার আছে?",
+  "roman": [
+   "halal",
+   "khabar",
+   "food"
+  ],
+  "situation": "Asking about food",
+  "missionIds": [
+   "going-abroad",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Is this halal?",
+    "register": "casual"
+   },
+   {
+    "en": "Do you have any halal options?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you tell me which dishes are halal or vegetarian?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-slow-down",
+  "bn": "একটু আস্তে বলবেন?",
+  "roman": [
+   "aste",
+   "slow",
+   "dhire"
+  ],
+  "situation": "Asking someone to slow down",
+  "missionIds": [
+   "going-abroad",
+   "call-centre",
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "Slower, please?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you speak a little more slowly?",
+    "register": "polite"
+   },
+   {
+    "en": "Would you mind speaking a bit more slowly? English isn't my first language.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-what-word",
+  "bn": "এটাকে ইংরেজিতে কী বলে?",
+  "roman": [
+   "ingreji te ki bole",
+   "what's the word"
+  ],
+  "situation": "When you forget a word",
+  "missionIds": [
+   "ielts-speaking",
+   "going-abroad",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "What's the word…?",
+    "register": "casual"
+   },
+   {
+    "en": "What do you call this in English?",
+    "register": "polite"
+   },
+   {
+    "en": "I'm not sure of the exact word, but it's something you use to…",
+    "register": "formal",
+    "note": "Describing the thing keeps you talking instead of freezing."
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-sorry-mistake",
+  "bn": "ভুলটা আমার, দুঃখিত",
+  "roman": [
+   "bhul amar",
+   "mistake",
+   "sorry"
+  ],
+  "situation": "Admitting a mistake",
+  "missionIds": [
+   "office",
+   "client-call",
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "My bad.",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, that was my mistake.",
+    "register": "polite"
+   },
+   {
+    "en": "I apologise; that was my error. I've already corrected it.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "p-congrats",
+  "bn": "অভিনন্দন!",
+  "roman": [
+   "ovinondon",
+   "congratulations"
+  ],
+  "situation": "Congratulating someone",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Congrats!",
+    "register": "casual"
+   },
+   {
+    "en": "Congratulations on your promotion!",
+    "register": "polite"
+   },
+   {
+    "en": "Many congratulations on your well-deserved promotion.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-condolence",
+  "bn": "শুনে খুব খারাপ লাগল",
+  "roman": [
+   "kharap laglo",
+   "sorry to hear"
+  ],
+  "situation": "Bad news",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Oh no, sorry.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm so sorry to hear that.",
+    "register": "polite"
+   },
+   {
+    "en": "I was very sorry to hear about your loss.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "p-good-weekend",
+  "bn": "ছুটি ভালো কাটুক",
+  "roman": [
+   "chuti bhalo",
+   "weekend",
+   "have a good"
+  ],
+  "situation": "Saying goodbye before a weekend",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Have a good one!",
+    "register": "casual"
+   },
+   {
+    "en": "Have a nice weekend!",
+    "register": "polite"
+   },
+   {
+    "en": "Enjoy your weekend, and see you on Monday.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pa-respectfully-disagree",
+  "bn": "সম্মান রেখেই দ্বিমত করছি",
+  "roman": [
+   "dimot",
+   "disagree",
+   "ekmot na"
+  ],
+  "situation": "Disagreeing with a senior",
+  "missionIds": [
+   "office",
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "I see it differently.",
+    "register": "casual"
+   },
+   {
+    "en": "I see your point, but I'd look at it another way.",
+    "register": "polite"
+   },
+   {
+    "en": "With respect, I'd take a slightly different view on this.",
+    "register": "formal",
+    "note": "“With respect” আগে বললে দ্বিমতটা আক্রমণ মনে হয় না।"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-play-devil",
+  "bn": "উল্টো দিকটা একটু ভেবে দেখি",
+  "roman": [
+   "ulta dik",
+   "devil's advocate",
+   "onno dik"
+  ],
+  "situation": "Testing an idea",
+  "missionIds": [
+   "office",
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "Let me argue the other side.",
+    "register": "casual"
+   },
+   {
+    "en": "Just to play devil's advocate for a moment…",
+    "register": "polite"
+   },
+   {
+    "en": "If I may play devil's advocate, what happens if the client says no?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-fair-point",
+  "bn": "আপনার কথায় যুক্তি আছে, তবে…",
+  "roman": [
+   "jukti ache",
+   "fair point",
+   "tobe"
+  ],
+  "situation": "Conceding before countering",
+  "missionIds": [
+   "ielts-speaking",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Fair point, but…",
+    "register": "casual"
+   },
+   {
+    "en": "That's a fair point, although…",
+    "register": "polite"
+   },
+   {
+    "en": "You raise a valid point; however, the data suggests otherwise.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-evidence",
+  "bn": "এর পক্ষে কোনো প্রমাণ আছে?",
+  "roman": [
+   "proman",
+   "evidence",
+   "data ache"
+  ],
+  "situation": "Asking for evidence",
+  "missionIds": [
+   "office",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Where's that from?",
+    "register": "casual"
+   },
+   {
+    "en": "Do we have any data on that?",
+    "register": "polite"
+   },
+   {
+    "en": "Is there any evidence to support that, or is it still an assumption?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-nuance",
+  "bn": "ব্যাপারটা এত সোজা না",
+  "roman": [
+   "eto shoja na",
+   "complicated",
+   "simple na"
+  ],
+  "situation": "Adding nuance",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "It's not that simple.",
+    "register": "casual"
+   },
+   {
+    "en": "It's a bit more complicated than that.",
+    "register": "polite"
+   },
+   {
+    "en": "It's rather more nuanced than a simple yes or no.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-both-sides",
+  "bn": "দুই দিকেরই যুক্তি আছে",
+  "roman": [
+   "dui dik",
+   "both sides",
+   "pokkho"
+  ],
+  "situation": "Balancing an argument",
+  "missionIds": [
+   "ielts-speaking",
+   "ielts-writing"
+  ],
+  "variants": [
+   {
+    "en": "There are good arguments on both sides.",
+    "register": "polite"
+   },
+   {
+    "en": "There's merit on both sides, but on balance I'd lean towards regulation.",
+    "register": "formal",
+    "note": "“On balance” দিয়ে চূড়ান্ত মত জানান। IELTS পার্ট ৩-এ খুব কাজের।"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-correlation",
+  "bn": "এক সাথে ঘটলেই একটা আরেকটার কারণ না",
+  "roman": [
+   "karon",
+   "correlation",
+   "causation"
+  ],
+  "situation": "Challenging weak logic",
+  "missionIds": [
+   "ielts-speaking",
+   "presentation",
+   "ielts-writing"
+  ],
+  "variants": [
+   {
+    "en": "That doesn't mean one caused the other.",
+    "register": "polite"
+   },
+   {
+    "en": "Correlation doesn't imply causation; there may well be a third factor at play.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-sweeping",
+  "bn": "সবার ক্ষেত্রে এটা খাটে না",
+  "roman": [
+   "shobar khetre na",
+   "generalise",
+   "sweeping"
+  ],
+  "situation": "Avoiding generalisations",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "That's not true for everyone.",
+    "register": "casual"
+   },
+   {
+    "en": "I wouldn't say that applies to everyone.",
+    "register": "polite"
+   },
+   {
+    "en": "That's a bit of a sweeping generalisation; it varies a great deal by region.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-park-it",
+  "bn": "এটা পরে আলাদা করে আলোচনা করি",
+  "roman": [
+   "pore alochona",
+   "park",
+   "offline"
+  ],
+  "situation": "Keeping a meeting on track",
+  "missionIds": [
+   "office",
+   "lead-meetings"
+  ],
+  "variants": [
+   {
+    "en": "Let's talk about that later.",
+    "register": "casual"
+   },
+   {
+    "en": "Shall we take that offline?",
+    "register": "polite"
+   },
+   {
+    "en": "Could we park that for now and come back to it at the end?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pa-sum-up",
+  "bn": "তাহলে সারাংশটা দাঁড়াল…",
+  "roman": [
+   "sharangsho",
+   "summary",
+   "sum up"
+  ],
+  "situation": "Summing up a meeting",
+  "missionIds": [
+   "office",
+   "presentation",
+   "lead-meetings"
+  ],
+  "variants": [
+   {
+    "en": "So, to sum up…",
+    "register": "casual"
+   },
+   {
+    "en": "So, just to recap what we've agreed…",
+    "register": "polite"
+   },
+   {
+    "en": "To summarise, we've agreed on three actions, each with an owner and a date.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pa-who-owns",
+  "bn": "এই কাজটার দায়িত্ব কে নেবে?",
+  "roman": [
+   "dayitto ke",
+   "owner",
+   "ke korbe"
+  ],
+  "situation": "Assigning ownership",
+  "missionIds": [
+   "office",
+   "lead-meetings"
+  ],
+  "variants": [
+   {
+    "en": "Who's doing this?",
+    "register": "casual"
+   },
+   {
+    "en": "Who'd like to take this on?",
+    "register": "polite"
+   },
+   {
+    "en": "Who will own this action, and by when can we expect it?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pa-bandwidth",
+  "bn": "এই মুহূর্তে আমার হাতে সময় নেই",
+  "roman": [
+   "shomoy nei",
+   "bandwidth",
+   "busy"
+  ],
+  "situation": "Declining extra work politely",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I'm too busy right now.",
+    "register": "casual"
+   },
+   {
+    "en": "I don't have the bandwidth this week.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to help, but I don't have the capacity until the release is out. Could it wait until Monday?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-push-back",
+  "bn": "ডেডলাইনটা বাস্তবসম্মত না",
+  "roman": [
+   "deadline real na",
+   "push back",
+   "shomoy lagbe"
+  ],
+  "situation": "Pushing back on a deadline",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "That deadline won't work.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm worried that deadline is too tight.",
+    "register": "polite"
+   },
+   {
+    "en": "I want to flag that the deadline is unrealistic; to keep quality, we'd need two more days.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-flag-risk",
+  "bn": "একটা ঝুঁকির কথা আগেই জানিয়ে রাখি",
+  "roman": [
+   "jhuki",
+   "risk",
+   "flag"
+  ],
+  "situation": "Raising a risk early",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Heads up, there's a risk.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to flag a possible risk.",
+    "register": "polite"
+   },
+   {
+    "en": "Before we commit, I'd like to flag a risk that could affect the timeline.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-credit",
+  "bn": "এই কাজের কৃতিত্ব পুরো টিমের",
+  "roman": [
+   "kritittho",
+   "credit",
+   "team er"
+  ],
+  "situation": "Sharing credit",
+  "missionIds": [
+   "office",
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "It was a team thing.",
+    "register": "casual"
+   },
+   {
+    "en": "Credit really goes to the whole team.",
+    "register": "polite"
+   },
+   {
+    "en": "I can't take sole credit; it was very much a collective effort.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-own-mistake",
+  "bn": "ভুলটা আমার, আমি ঠিক করছি",
+  "roman": [
+   "bhul amar",
+   "mistake",
+   "accountability"
+  ],
+  "situation": "Owning a mistake",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "My bad, I'll fix it.",
+    "register": "casual"
+   },
+   {
+    "en": "That was my mistake, and I'm fixing it now.",
+    "register": "polite"
+   },
+   {
+    "en": "I take full responsibility for the error; here's what I'm doing to put it right.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-elephant",
+  "bn": "আসল সমস্যাটা নিয়ে কেউ কথা বলছে না",
+  "roman": [
+   "asol shomossa",
+   "elephant in the room"
+  ],
+  "situation": "Naming the real issue",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Can we talk about the real issue?",
+    "register": "polite"
+   },
+   {
+    "en": "I think we need to address the elephant in the room: the budget simply isn't there.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-read-room",
+  "bn": "পরিস্থিতি বুঝে কথা বলা",
+  "roman": [
+   "poristhiti bujhe",
+   "read the room"
+  ],
+  "situation": "Sensing the mood",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Let's read the room before we raise it.",
+    "register": "polite"
+   },
+   {
+    "en": "Given the mood after the layoffs, it may be wise to read the room before announcing bonuses.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-meet-halfway",
+  "bn": "মাঝামাঝি একটা জায়গায় আসি",
+  "roman": [
+   "majhamajhi",
+   "meet halfway",
+   "compromise"
+  ],
+  "situation": "Proposing a compromise",
+  "missionIds": [
+   "client-call",
+   "job-interview",
+   "salary-talk",
+   "lead-meetings"
+  ],
+  "variants": [
+   {
+    "en": "Let's meet halfway.",
+    "register": "casual"
+   },
+   {
+    "en": "Could we meet somewhere in the middle?",
+    "register": "polite"
+   },
+   {
+    "en": "Would you be open to meeting us halfway, say at a ten per cent discount?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-best-offer",
+  "bn": "এটাই আমাদের শেষ প্রস্তাব",
+  "roman": [
+   "shesh prostab",
+   "final offer",
+   "best"
+  ],
+  "situation": "Stating a final offer",
+  "missionIds": [
+   "client-call",
+   "salary-talk"
+  ],
+  "variants": [
+   {
+    "en": "That's as low as we go.",
+    "register": "casual"
+   },
+   {
+    "en": "That's the best we can do, I'm afraid.",
+    "register": "polite"
+   },
+   {
+    "en": "This is our final offer; anything lower wouldn't be sustainable for us.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-in-writing",
+  "bn": "লিখিত আকারে পাঠালে ভালো হয়",
+  "roman": [
+   "likhito",
+   "in writing",
+   "email e"
+  ],
+  "situation": "Asking for written confirmation",
+  "missionIds": [
+   "client-call",
+   "job-interview",
+   "salary-talk",
+   "lead-meetings"
+  ],
+  "variants": [
+   {
+    "en": "Can you email that?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you put that in writing?",
+    "register": "polite"
+   },
+   {
+    "en": "Would you mind confirming the terms in writing so we're aligned?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-walk-away",
+  "bn": "শর্ত না মানলে আমরা পিছিয়ে যাব",
+  "roman": [
+   "pichiye jabo",
+   "walk away",
+   "deal na"
+  ],
+  "situation": "Signalling you can walk away",
+  "missionIds": [
+   "client-call",
+   "salary-talk"
+  ],
+  "variants": [
+   {
+    "en": "If that's a deal-breaker, we may have to pass.",
+    "register": "polite"
+   },
+   {
+    "en": "If those terms are non-negotiable, I'm afraid we'll have to walk away.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-leverage",
+  "bn": "আমাদের দিকে কিছু সুবিধা আছে",
+  "roman": [
+   "shubidha",
+   "leverage",
+   "advantage"
+  ],
+  "situation": "Reminding of your value",
+  "missionIds": [
+   "client-call",
+   "salary-talk",
+   "lead-meetings"
+  ],
+  "variants": [
+   {
+    "en": "Remember, we've delivered on time every month.",
+    "register": "polite"
+   },
+   {
+    "en": "Bear in mind our track record: every release on time for two years.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-feedback-soft",
+  "bn": "একটা পরামর্শ দিতে পারি?",
+  "roman": [
+   "poramorsho",
+   "feedback",
+   "suggest"
+  ],
+  "situation": "Giving feedback gently",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Can I suggest something?",
+    "register": "casual"
+   },
+   {
+    "en": "Would you be open to a suggestion?",
+    "register": "polite"
+   },
+   {
+    "en": "Could I offer some feedback that might help with the next draft?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-feedback-receive",
+  "bn": "সমালোচনাটার জন্য ধন্যবাদ",
+  "roman": [
+   "somalochona",
+   "feedback",
+   "thanks"
+  ],
+  "situation": "Receiving criticism",
+  "missionIds": [
+   "office",
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "Thanks, that's helpful.",
+    "register": "casual"
+   },
+   {
+    "en": "Thanks for being honest with me.",
+    "register": "polite"
+   },
+   {
+    "en": "I appreciate the candour; it gives me something concrete to work on.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-condolence",
+  "bn": "আপনার ক্ষতিতে আমি গভীরভাবে দুঃখিত",
+  "roman": [
+   "shok",
+   "condolence",
+   "sorry for loss"
+  ],
+  "situation": "Offering condolences",
+  "missionIds": [
+   "new-neighbours",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I'm so sorry.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm so sorry for your loss.",
+    "register": "polite"
+   },
+   {
+    "en": "Please accept my deepest condolences; let me know if there's anything I can do.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-tactful-no",
+  "bn": "কৌশলে না বলা",
+  "roman": [
+   "na bola",
+   "decline",
+   "refuse politely"
+  ],
+  "situation": "Declining an invitation",
+  "missionIds": [
+   "new-neighbours",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I can't make it, sorry.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd love to, but I already have plans.",
+    "register": "polite"
+   },
+   {
+    "en": "Thank you so much for thinking of me; unfortunately, I have a prior commitment.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-hedge",
+  "bn": "নিশ্চিত না, তবে মনে হচ্ছে",
+  "roman": [
+   "nishchit na",
+   "maybe",
+   "hedge"
+  ],
+  "situation": "Hedging a claim",
+  "missionIds": [
+   "presentation",
+   "ielts-speaking",
+   "study-abroad",
+   "ielts-writing"
+  ],
+  "variants": [
+   {
+    "en": "It seems likely that…",
+    "register": "polite"
+   },
+   {
+    "en": "The evidence would appear to suggest, albeit tentatively, that demand will rise.",
+    "register": "formal",
+    "note": "Academic ইংরেজিতে “appear to”, “tend to”, “arguably” দিয়ে দাবি নরম করা হয়।"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-signpost",
+  "bn": "এবার পরের অংশে যাই",
+  "roman": [
+   "porer ongsho",
+   "next",
+   "move on"
+  ],
+  "situation": "Moving between sections",
+  "missionIds": [
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Next…",
+    "register": "casual"
+   },
+   {
+    "en": "Let's move on to…",
+    "register": "polite"
+   },
+   {
+    "en": "Having looked at the costs, let's now turn to the benefits.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pa-good-question",
+  "bn": "ভালো প্রশ্ন, একটু ভেবে বলি",
+  "roman": [
+   "bhalo proshno",
+   "think",
+   "question"
+  ],
+  "situation": "Buying time in Q&A",
+  "missionIds": [
+   "presentation",
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "Good question.",
+    "register": "casual"
+   },
+   {
+    "en": "That's a good question. Let me think for a second.",
+    "register": "polite"
+   },
+   {
+    "en": "That's an excellent question, and I want to give it a considered answer.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pa-dont-know",
+  "bn": "এই মুহূর্তে জানি না, পরে জানাব",
+  "roman": [
+   "jani na",
+   "follow up",
+   "pore janabo"
+  ],
+  "situation": "Admitting you don't know",
+  "missionIds": [
+   "presentation",
+   "job-interview",
+   "study-abroad",
+   "public-speaking"
+  ],
+  "variants": [
+   {
+    "en": "I'm not sure.",
+    "register": "casual"
+   },
+   {
+    "en": "I don't know offhand, but I'll find out.",
+    "register": "polite"
+   },
+   {
+    "en": "I don't have that figure to hand; I'll follow up by email this afternoon.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-key-takeaway",
+  "bn": "মূল কথাটা হলো…",
+  "roman": [
+   "mul kotha",
+   "takeaway",
+   "main point"
+  ],
+  "situation": "Stating the main message",
+  "missionIds": [
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "The main thing is…",
+    "register": "casual"
+   },
+   {
+    "en": "If you remember one thing, it's this…",
+    "register": "polite"
+   },
+   {
+    "en": "The key takeaway is simple: small daily habits outperform intensive cramming.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-caveat",
+  "bn": "একটা সতর্কতা যোগ করি",
+  "roman": [
+   "shotorkota",
+   "caveat",
+   "but"
+  ],
+  "situation": "Adding a caveat",
+  "missionIds": [
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "One caveat, though…",
+    "register": "polite"
+   },
+   {
+    "en": "I'd add one caveat: the sample was small, so we should treat these results with caution.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-depends",
+  "bn": "এটা নির্ভর করে কয়েকটা জিনিসের ওপর",
+  "roman": [
+   "nirbhor kore",
+   "depends",
+   "it depends"
+  ],
+  "situation": "Giving a conditional answer",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "It depends.",
+    "register": "casual"
+   },
+   {
+    "en": "It really depends on the situation.",
+    "register": "polite"
+   },
+   {
+    "en": "It largely depends on two factors: age and access to technology.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-in-the-long-run",
+  "bn": "দীর্ঘমেয়াদে দেখলে",
+  "roman": [
+   "dirgho meyade",
+   "long run",
+   "future"
+  ],
+  "situation": "Talking about long-term effects",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "In the long run…",
+    "register": "casual"
+   },
+   {
+    "en": "In the long term, I think…",
+    "register": "polite"
+   },
+   {
+    "en": "In the long run, the benefits are likely to outweigh the initial costs.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-double-edged",
+  "bn": "এর ভালো-খারাপ দুটোই আছে",
+  "roman": [
+   "bhalo kharap",
+   "double-edged",
+   "pros cons"
+  ],
+  "situation": "Describing mixed effects",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "It's good and bad.",
+    "register": "casual"
+   },
+   {
+    "en": "It has both upsides and downsides.",
+    "register": "polite"
+   },
+   {
+    "en": "Social media is a double-edged sword: it connects people but also polarises them.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-root-cause",
+  "bn": "মূল কারণটা আরও গভীরে",
+  "roman": [
+   "mul karon",
+   "root cause",
+   "deeper"
+  ],
+  "situation": "Going beyond symptoms",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "The real cause goes deeper.",
+    "register": "polite"
+   },
+   {
+    "en": "Traffic is merely a symptom; the root cause lies in decades of unplanned urbanisation.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-whereas",
+  "bn": "একদিকে… অন্যদিকে…",
+  "roman": [
+   "ekdike onnodike",
+   "whereas",
+   "contrast"
+  ],
+  "situation": "Contrasting two groups",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "Older people prefer TV, whereas young people…",
+    "register": "polite"
+   },
+   {
+    "en": "Whereas older generations valued job security, younger workers tend to prioritise flexibility.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-speculate",
+  "bn": "ভবিষ্যতে কী হবে, অনুমান করে বলছি",
+  "roman": [
+   "onuman",
+   "speculate",
+   "future"
+  ],
+  "situation": "Speculating about the future",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "I'd guess that in twenty years…",
+    "register": "polite"
+   },
+   {
+    "en": "I'd venture to say that within two decades, remote work will be the norm rather than the exception.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-escalate",
+  "bn": "বিষয়টা ঊর্ধ্বতনের কাছে পাঠাচ্ছি",
+  "roman": [
+   "escalate",
+   "manager ke",
+   "upore"
+  ],
+  "situation": "Escalating an issue",
+  "missionIds": [
+   "call-centre",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "I'll pass this up.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm going to escalate this to my supervisor.",
+    "register": "polite"
+   },
+   {
+    "en": "I'll escalate this to our senior team and come back to you within 24 hours.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pa-understand-frustration",
+  "bn": "আপনার বিরক্তিটা বুঝতে পারছি",
+  "roman": [
+   "birokti",
+   "frustration",
+   "bujhte parchi"
+  ],
+  "situation": "Calming an upset customer",
+  "missionIds": [
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "I get it.",
+    "register": "casual"
+   },
+   {
+    "en": "I completely understand your frustration.",
+    "register": "polite"
+   },
+   {
+    "en": "I appreciate how frustrating this must be, and I'm going to sort it out.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pa-go-extra",
+  "bn": "এর বাইরেও আমি কিছু করতে পারি",
+  "roman": [
+   "aro kichu",
+   "extra",
+   "goodwill"
+  ],
+  "situation": "Offering a goodwill gesture",
+  "missionIds": [
+   "call-centre",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "As a goodwill gesture, I can waive the fee.",
+    "register": "polite"
+   },
+   {
+    "en": "By way of apology, I've waived this month's fee and upgraded your plan.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-manage-expect",
+  "bn": "আগে থেকেই বলে রাখি, সময় লাগবে",
+  "roman": [
+   "shomoy lagbe",
+   "expectation",
+   "age theke"
+  ],
+  "situation": "Managing expectations",
+  "missionIds": [
+   "client-call",
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "It'll take a while.",
+    "register": "casual"
+   },
+   {
+    "en": "Just so you know, this could take a few days.",
+    "register": "polite"
+   },
+   {
+    "en": "To manage expectations, a full fix may take up to a week, though we'll update you daily.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-ties",
+  "bn": "দেশে আমার শক্ত বন্ধন আছে",
+  "roman": [
+   "bondhon",
+   "ties",
+   "ferot ashbo"
+  ],
+  "situation": "Showing you'll return",
+  "missionIds": [
+   "visa-interview"
+  ],
+  "variants": [
+   {
+    "en": "I have a job and family to come back to.",
+    "register": "polite"
+   },
+   {
+    "en": "I have strong ties to Bangladesh: a permanent job, property and elderly parents.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pa-sponsor",
+  "bn": "আমার খরচ বহন করবেন আমার স্পনসর",
+  "roman": [
+   "sponsor",
+   "khoroch",
+   "funding"
+  ],
+  "situation": "Explaining funding",
+  "missionIds": [
+   "visa-interview",
+   "study-abroad"
+  ],
+  "variants": [
+   {
+    "en": "My uncle is paying for the trip.",
+    "register": "polite"
+   },
+   {
+    "en": "My studies will be funded by a full scholarship, and my living costs are covered by my sponsor.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-clarify",
+  "bn": "প্রশ্নটা আরেকবার বলবেন?",
+  "roman": [
+   "abar bolben",
+   "clarify",
+   "repeat"
+  ],
+  "situation": "Asking to clarify",
+  "missionIds": [
+   "visa-interview",
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "Sorry?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you repeat the question, please?",
+    "register": "polite"
+   },
+   {
+    "en": "Would you mind rephrasing that? I want to be sure I answer accurately.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-catch-up",
+  "bn": "অনেক দিন দেখা নেই, কেমন চলছে?",
+  "roman": [
+   "onekdin",
+   "catch up",
+   "kemon"
+  ],
+  "situation": "Reconnecting with someone",
+  "missionIds": [
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Long time no see!",
+    "register": "casual"
+   },
+   {
+    "en": "It's been ages! How have you been?",
+    "register": "polite"
+   },
+   {
+    "en": "It's been far too long. What have you been up to?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pa-small-talk-weather",
+  "bn": "আবহাওয়া নিয়ে টুকটাক কথা",
+  "roman": [
+   "abohawa",
+   "weather",
+   "small talk"
+  ],
+  "situation": "Starting small talk",
+  "missionIds": [
+   "new-neighbours",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Cold today, isn't it?",
+    "register": "casual"
+   },
+   {
+    "en": "Lovely weather today, isn't it?",
+    "register": "polite"
+   },
+   {
+    "en": "Lovely weather we're having; let's hope it lasts the weekend.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pa-empathise",
+  "bn": "আপনার জায়গায় থাকলে আমিও এমন ভাবতাম",
+  "roman": [
+   "jaygay thakle",
+   "empathise",
+   "understand"
+  ],
+  "situation": "Showing empathy",
+  "missionIds": [
+   "new-neighbours",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I'd feel the same.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd probably feel the same in your shoes.",
+    "register": "polite"
+   },
+   {
+    "en": "In your position, I think anyone would feel exactly the same.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-boundary",
+  "bn": "এটা নিয়ে আমি কথা বলতে চাই না",
+  "roman": [
+   "kotha bolte chai na",
+   "boundary",
+   "private"
+  ],
+  "situation": "Setting a boundary",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "I'd rather not say.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd prefer not to talk about that, if that's okay.",
+    "register": "polite"
+   },
+   {
+    "en": "That's something I prefer to keep private, but thanks for asking.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pa-wry",
+  "bn": "যা হওয়ার তাই হলো",
+  "roman": [
+   "ja hobar",
+   "typical",
+   "ironic"
+  ],
+  "situation": "Reacting with wry humour",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Well, that's typical.",
+    "register": "polite"
+   },
+   {
+    "en": "Well, that went about as well as could be expected.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-gratitude-deep",
+  "bn": "আপনার এই ঋণ শোধ করতে পারব না",
+  "roman": [
+   "rin",
+   "grateful",
+   "kritoggo"
+  ],
+  "situation": "Expressing deep gratitude",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "I can't thank you enough.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm truly indebted to you; I don't think I could ever repay your kindness.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-reluctant-agree",
+  "bn": "অনিচ্ছা সত্ত্বেও রাজি হলাম",
+  "roman": [
+   "onichcha",
+   "reluctantly",
+   "agree"
+  ],
+  "situation": "Agreeing with reservations",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Okay, but I'm not thrilled.",
+    "register": "polite"
+   },
+   {
+    "en": "I'll go along with it, albeit with some reservations, which I'd like noted.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pa-stand-corrected",
+  "bn": "আমি ভুল ছিলাম, মানছি",
+  "roman": [
+   "bhul chilam",
+   "stand corrected",
+   "admit"
+  ],
+  "situation": "Accepting you were wrong",
+  "missionIds": [
+   "office",
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "Fair enough, I was wrong.",
+    "register": "polite"
+   },
+   {
+    "en": "I stand corrected; the figures clearly show otherwise.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-name",
+  "bn": "আমার নাম রাফি",
+  "roman": [
+   "amar nam",
+   "name",
+   "nam ki"
+  ],
+  "situation": "Saying your name",
+  "missionIds": [
+   "new-neighbours",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "I'm Rafi.",
+    "register": "casual"
+   },
+   {
+    "en": "My name is Rafi.",
+    "register": "polite"
+   },
+   {
+    "en": "My name is Rafi Ahmed. Pleased to meet you.",
+    "register": "formal"
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "px-where-from",
+  "bn": "আমি বাংলাদেশ থেকে এসেছি",
+  "roman": [
+   "kotha theke",
+   "from",
+   "desh"
+  ],
+  "situation": "Where you're from",
+  "missionIds": [
+   "going-abroad",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "I'm from Bangladesh.",
+    "register": "casual"
+   },
+   {
+    "en": "I come from Bangladesh, from Dhaka.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm originally from Dhaka, in Bangladesh.",
+    "register": "formal"
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "px-how-much",
+  "bn": "এটার দাম কত?",
+  "roman": [
+   "dam koto",
+   "price",
+   "how much"
+  ],
+  "situation": "Asking a price",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "How much?",
+    "register": "casual"
+   },
+   {
+    "en": "How much is this?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you tell me how much this costs?",
+    "register": "formal"
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "px-toilet",
+  "bn": "বাথরুম কোথায়?",
+  "roman": [
+   "bathroom kothay",
+   "toilet",
+   "washroom"
+  ],
+  "situation": "Finding the toilet",
+  "missionIds": [
+   "going-abroad",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Where's the toilet?",
+    "register": "casual"
+   },
+   {
+    "en": "Excuse me, where's the toilet?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you tell me where the restroom is, please?",
+    "register": "formal"
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "px-dont-understand",
+  "bn": "বুঝিনি",
+  "roman": [
+   "bujhini",
+   "understand",
+   "again"
+  ],
+  "situation": "When you don't understand",
+  "missionIds": [
+   "going-abroad",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Sorry?",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, I don't understand.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm sorry, I didn't quite catch that. Could you repeat it?",
+    "register": "formal"
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "px-water",
+  "bn": "একটু পানি দেবেন?",
+  "roman": [
+   "pani",
+   "water",
+   "deben"
+  ],
+  "situation": "Asking for water",
+  "missionIds": [
+   "going-abroad",
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "Water, please.",
+    "register": "casual"
+   },
+   {
+    "en": "Could I have some water, please?",
+    "register": "polite"
+   },
+   {
+    "en": "Would it be possible to get a glass of water?",
+    "register": "formal"
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "px-lost",
+  "bn": "আমি পথ হারিয়ে ফেলেছি",
+  "roman": [
+   "poth harano",
+   "lost",
+   "way"
+  ],
+  "situation": "When you are lost",
+  "missionIds": [
+   "going-abroad",
+   "settle-abroad"
+  ],
+  "variants": [
+   {
+    "en": "I'm lost.",
+    "register": "casual"
+   },
+   {
+    "en": "Excuse me, I think I'm lost.",
+    "register": "polite"
+   },
+   {
+    "en": "Excuse me, I seem to have lost my way. Could you help me?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "px-too-fast",
+  "bn": "একটু আস্তে বলবেন?",
+  "roman": [
+   "aste",
+   "slowly",
+   "slow"
+  ],
+  "situation": "Asking someone to slow down",
+  "missionIds": [
+   "going-abroad",
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "Slower, please.",
+    "register": "casual"
+   },
+   {
+    "en": "Could you speak a bit more slowly?",
+    "register": "polite"
+   },
+   {
+    "en": "Would you mind speaking a little more slowly, please?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "px-recommend-food",
+  "bn": "এখানে কী ভালো পাওয়া যায়?",
+  "roman": [
+   "ki bhalo",
+   "recommend",
+   "khabar"
+  ],
+  "situation": "Ordering in a restaurant",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "What's good here?",
+    "register": "casual"
+   },
+   {
+    "en": "What would you recommend?",
+    "register": "polite"
+   },
+   {
+    "en": "What would you recommend for someone trying it for the first time?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "px-bill",
+  "bn": "বিলটা দেবেন?",
+  "roman": [
+   "bill",
+   "check",
+   "payment"
+  ],
+  "situation": "Asking for the bill",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Bill, please.",
+    "register": "casual"
+   },
+   {
+    "en": "Could we have the bill, please?",
+    "register": "polite"
+   },
+   {
+    "en": "Could we have the bill when you have a moment?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "px-card",
+  "bn": "কার্ডে দেওয়া যাবে?",
+  "roman": [
+   "card",
+   "pay",
+   "cash"
+  ],
+  "situation": "Paying by card",
+  "missionIds": [
+   "going-abroad",
+   "settle-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Card OK?",
+    "register": "casual"
+   },
+   {
+    "en": "Can I pay by card?",
+    "register": "polite"
+   },
+   {
+    "en": "Do you accept card payments?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "px-feel-sick",
+  "bn": "আমার শরীর ভালো লাগছে না",
+  "roman": [
+   "shorir kharap",
+   "sick",
+   "unwell"
+  ],
+  "situation": "Saying you feel unwell",
+  "missionIds": [
+   "doctor-visit",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I feel sick.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm not feeling well today.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm feeling rather unwell, so I may need to leave early.",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "px-allergic",
+  "bn": "আমার চিংড়িতে অ্যালার্জি",
+  "roman": [
+   "allergy",
+   "chingri",
+   "allergic"
+  ],
+  "situation": "Telling about an allergy",
+  "missionIds": [
+   "doctor-visit",
+   "going-abroad",
+   "settle-abroad"
+  ],
+  "variants": [
+   {
+    "en": "No prawns, please.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm allergic to prawns.",
+    "register": "polite"
+   },
+   {
+    "en": "I have a severe prawn allergy, so could you check the ingredients?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "px-wifi",
+  "bn": "ওয়াইফাই পাসওয়ার্ড কী?",
+  "roman": [
+   "wifi",
+   "password",
+   "internet"
+  ],
+  "situation": "Asking for Wi-Fi",
+  "missionIds": [
+   "going-abroad",
+   "office",
+   "settle-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Wi-Fi password?",
+    "register": "casual"
+   },
+   {
+    "en": "What's the Wi-Fi password?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you tell me the Wi-Fi password, please?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "px-running-late",
+  "bn": "জ্যামে আটকে আছি, দেরি হবে",
+  "roman": [
+   "jam",
+   "traffic",
+   "deri"
+  ],
+  "situation": "Running late because of traffic",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Stuck in traffic, sorry!",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, I'm stuck in traffic. I'll be about 15 minutes late.",
+    "register": "polite"
+   },
+   {
+    "en": "My apologies, I'm caught in heavy traffic and expect to arrive about fifteen minutes late.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-day-off",
+  "bn": "কাল ছুটি নিতে চাই",
+  "roman": [
+   "chuti",
+   "leave",
+   "day off"
+  ],
+  "situation": "Asking for a day off",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Can I take tomorrow off?",
+    "register": "casual"
+   },
+   {
+    "en": "Would it be OK if I took tomorrow off?",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to request a day's leave tomorrow for a family matter.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-congrats",
+  "bn": "অভিনন্দন!",
+  "roman": [
+   "obhinondon",
+   "congratulations"
+  ],
+  "situation": "Congratulating someone",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Congrats!",
+    "register": "casual"
+   },
+   {
+    "en": "Congratulations on your promotion!",
+    "register": "polite"
+   },
+   {
+    "en": "Many congratulations on your well-deserved promotion.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-invite",
+  "bn": "আমাদের বাসায় আসুন",
+  "roman": [
+   "basay ashun",
+   "invite",
+   "dawat"
+  ],
+  "situation": "Inviting someone home",
+  "missionIds": [
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Come over sometime!",
+    "register": "casual"
+   },
+   {
+    "en": "Would you like to come over for dinner on Friday?",
+    "register": "polite"
+   },
+   {
+    "en": "We'd be delighted if you could join us for dinner on Friday.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-sorry-hear",
+  "bn": "শুনে খারাপ লাগল",
+  "roman": [
+   "kharap laglo",
+   "sorry to hear"
+  ],
+  "situation": "Responding to bad news",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Oh no, that's awful.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm so sorry to hear that.",
+    "register": "polite"
+   },
+   {
+    "en": "I was very sorry to hear the news; please let me know if I can help.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-help-offer",
+  "bn": "আমি কি সাহায্য করতে পারি?",
+  "roman": [
+   "help",
+   "sahajjo",
+   "assist"
+  ],
+  "situation": "Offering help",
+  "missionIds": [
+   "office",
+   "new-neighbours",
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "Need a hand?",
+    "register": "casual"
+   },
+   {
+    "en": "Can I help you with that?",
+    "register": "polite"
+   },
+   {
+    "en": "Is there anything I can do to help?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-no-problem",
+  "bn": "কোনো ব্যাপার না",
+  "roman": [
+   "byapar na",
+   "no problem",
+   "welcome"
+  ],
+  "situation": "Replying to thanks",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "No worries!",
+    "register": "casual"
+   },
+   {
+    "en": "No problem at all.",
+    "register": "polite"
+   },
+   {
+    "en": "You're very welcome; it was my pleasure.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-change-plan",
+  "bn": "পরিকল্পনা বদলাতে হবে",
+  "roman": [
+   "plan change",
+   "bodlano"
+  ],
+  "situation": "Changing plans",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Change of plan.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm afraid we need to change our plans.",
+    "register": "polite"
+   },
+   {
+    "en": "Unfortunately, circumstances require us to revise our plans.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-free-time",
+  "bn": "অবসরে কী করেন?",
+  "roman": [
+   "obosor",
+   "free time",
+   "hobby"
+  ],
+  "situation": "Small talk about hobbies",
+  "missionIds": [
+   "new-neighbours",
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "What do you do for fun?",
+    "register": "casual"
+   },
+   {
+    "en": "What do you like doing in your free time?",
+    "register": "polite"
+   },
+   {
+    "en": "How do you usually spend your leisure time?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-weather-hot",
+  "bn": "আজ খুব গরম",
+  "roman": [
+   "gorom",
+   "hot",
+   "weather"
+  ],
+  "situation": "Talking about the heat",
+  "missionIds": [
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "So hot today!",
+    "register": "casual"
+   },
+   {
+    "en": "It's really hot today, isn't it?",
+    "register": "polite"
+   },
+   {
+    "en": "It's unusually humid today, isn't it?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-confirm-booking",
+  "bn": "বুকিং নিশ্চিত করতে চাই",
+  "roman": [
+   "booking",
+   "confirm",
+   "reservation"
+  ],
+  "situation": "Confirming a booking",
+  "missionIds": [
+   "going-abroad",
+   "settle-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Just checking my booking.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to confirm my booking.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm calling to confirm my reservation for the 14th.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-complain-room",
+  "bn": "রুমের এসি কাজ করছে না",
+  "roman": [
+   "ac kaj korche na",
+   "room",
+   "complaint"
+  ],
+  "situation": "Complaining at a hotel",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "The AC's broken.",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, the air conditioning in my room isn't working.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm afraid the air conditioning in room 304 isn't working; could someone take a look?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-symptom-since",
+  "bn": "তিন দিন ধরে জ্বর",
+  "roman": [
+   "jor",
+   "fever",
+   "tin din"
+  ],
+  "situation": "Describing symptoms to a doctor",
+  "missionIds": [
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "Fever for three days.",
+    "register": "casual"
+   },
+   {
+    "en": "I've had a fever for three days.",
+    "register": "polite"
+   },
+   {
+    "en": "I've had a high temperature for the past three days, along with a headache.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-prescription",
+  "bn": "ওষুধ কীভাবে খাব?",
+  "roman": [
+   "oshudh",
+   "medicine",
+   "kivabe"
+  ],
+  "situation": "Asking about medicine",
+  "missionIds": [
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "How do I take these?",
+    "register": "casual"
+   },
+   {
+    "en": "How often should I take this medicine?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you explain the dosage and whether I should take it with food?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-status-update",
+  "bn": "কাজের সর্বশেষ অবস্থা জানাচ্ছি",
+  "roman": [
+   "update",
+   "status",
+   "obostha"
+  ],
+  "situation": "Giving a status update",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Quick update:",
+    "register": "casual"
+   },
+   {
+    "en": "Here's a quick update on where we are.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to give you a brief update on our progress this week.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-on-track",
+  "bn": "আমরা সময়মতো এগোচ্ছি",
+  "roman": [
+   "on track",
+   "shomoymoto"
+  ],
+  "situation": "Saying a project is on track",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "We're on track.",
+    "register": "casual"
+   },
+   {
+    "en": "We're on track to finish by Friday.",
+    "register": "polite"
+   },
+   {
+    "en": "We remain on schedule to deliver by Friday.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-behind",
+  "bn": "আমরা একটু পিছিয়ে আছি",
+  "roman": [
+   "pichiye",
+   "behind",
+   "delay"
+  ],
+  "situation": "Admitting a delay",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "We're a bit behind.",
+    "register": "casual"
+   },
+   {
+    "en": "We're running a little behind schedule.",
+    "register": "polite"
+   },
+   {
+    "en": "We're currently slightly behind schedule, but we have a plan to catch up.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-clarify-task",
+  "bn": "কাজটা ঠিক কী, একটু পরিষ্কার করবেন?",
+  "roman": [
+   "clarify",
+   "porishkar",
+   "task"
+  ],
+  "situation": "Clarifying a task",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "What exactly do you need?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you clarify what you need from me?",
+    "register": "polite"
+   },
+   {
+    "en": "Just so I'm clear, could you outline exactly what's expected?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-follow-up-email",
+  "bn": "আগের ইমেইলের ফলো আপ করছি",
+  "roman": [
+   "follow up",
+   "email",
+   "reminder"
+  ],
+  "situation": "Following up politely",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Any news on this?",
+    "register": "casual"
+   },
+   {
+    "en": "I'm just following up on my last email.",
+    "register": "polite"
+   },
+   {
+    "en": "I wanted to follow up on my previous email regarding the invoice.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-share-screen",
+  "bn": "আমি স্ক্রিন শেয়ার করছি",
+  "roman": [
+   "screen share",
+   "meeting",
+   "online"
+  ],
+  "situation": "In an online meeting",
+  "missionIds": [
+   "office",
+   "client-call",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Sharing my screen now.",
+    "register": "casual"
+   },
+   {
+    "en": "Let me share my screen.",
+    "register": "polite"
+   },
+   {
+    "en": "I'll share my screen so we can go through it together.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-mute",
+  "bn": "আপনি মিউট আছেন",
+  "roman": [
+   "mute",
+   "sound",
+   "awaj"
+  ],
+  "situation": "Telling someone they're muted",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "You're on mute.",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, I think you're on mute.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm afraid we can't hear you; you may be muted.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-connection",
+  "bn": "নেটওয়ার্ক সমস্যা হচ্ছে",
+  "roman": [
+   "network",
+   "connection",
+   "internet"
+  ],
+  "situation": "Bad connection in a call",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "You're breaking up.",
+    "register": "casual"
+   },
+   {
+    "en": "Sorry, my connection is unstable.",
+    "register": "polite"
+   },
+   {
+    "en": "Apologies, my connection seems to be unstable; I may drop out briefly.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-raise-concern",
+  "bn": "একটা বিষয়ে আমার উদ্বেগ আছে",
+  "roman": [
+   "udbeg",
+   "concern",
+   "worry"
+  ],
+  "situation": "Raising a concern",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I'm a bit worried about…",
+    "register": "casual"
+   },
+   {
+    "en": "I have a concern about the timeline.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to raise a concern regarding the proposed timeline.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-ask-feedback",
+  "bn": "আমার কাজের মতামত দেবেন?",
+  "roman": [
+   "feedback",
+   "motamot",
+   "opinion"
+  ],
+  "situation": "Asking for feedback",
+  "missionIds": [
+   "office",
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "Any thoughts?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you give me some feedback on this?",
+    "register": "polite"
+   },
+   {
+    "en": "I'd appreciate any feedback you might have on the draft.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-handover",
+  "bn": "ছুটির আগে কাজ বুঝিয়ে দিচ্ছি",
+  "roman": [
+   "handover",
+   "chuti",
+   "bujhiye"
+  ],
+  "situation": "Handing over work before leave",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Here's what's pending.",
+    "register": "casual"
+   },
+   {
+    "en": "Before I go on leave, here's what's pending.",
+    "register": "polite"
+   },
+   {
+    "en": "Ahead of my leave, I've prepared a handover note covering all open items.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-out-of-office",
+  "bn": "আমি এখন অফিসের বাইরে",
+  "roman": [
+   "out of office",
+   "auto reply"
+  ],
+  "situation": "Out-of-office message",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I'm away till Monday.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm out of the office until Monday.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm currently out of the office with limited access to email and will respond on my return.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-salary-ask",
+  "bn": "বেতন কাঠামো নিয়ে জানতে চাই",
+  "roman": [
+   "salary",
+   "beton",
+   "package"
+  ],
+  "situation": "Asking about salary",
+  "missionIds": [
+   "job-interview",
+   "salary-talk"
+  ],
+  "variants": [
+   {
+    "en": "What's the pay?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you tell me about the salary range?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you share the salary range and benefits for this position?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-notice-resign",
+  "bn": "আমি পদত্যাগ করতে চাই",
+  "roman": [
+   "resign",
+   "podottag",
+   "quit"
+  ],
+  "situation": "Resigning politely",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I'm leaving.",
+    "register": "casual"
+   },
+   {
+    "en": "I've decided to resign from my position.",
+    "register": "polite"
+   },
+   {
+    "en": "Please accept this as formal notice of my resignation, effective one month from today.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-reference",
+  "bn": "আমাকে একটা রেফারেন্স দেবেন?",
+  "roman": [
+   "reference",
+   "recommendation"
+  ],
+  "situation": "Asking for a reference",
+  "missionIds": [
+   "job-interview",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Could you be my reference?",
+    "register": "casual"
+   },
+   {
+    "en": "Would you be willing to give me a reference?",
+    "register": "polite"
+   },
+   {
+    "en": "Would you be willing to act as a referee for my application?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-strength-answer",
+  "bn": "আমার বড় শক্তি সমস্যা সমাধান",
+  "roman": [
+   "strength",
+   "shokti",
+   "problem solving"
+  ],
+  "situation": "Answering about strengths",
+  "missionIds": [
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "I'm good at solving problems.",
+    "register": "casual"
+   },
+   {
+    "en": "One of my main strengths is problem-solving.",
+    "register": "polite"
+   },
+   {
+    "en": "My key strength is analytical problem-solving, which I demonstrated by…",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-weakness-answer",
+  "bn": "আমার দুর্বলতা হলো খুঁতখুঁতে স্বভাব",
+  "roman": [
+   "weakness",
+   "durbolota"
+  ],
+  "situation": "Answering about weaknesses",
+  "missionIds": [
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "I'm a perfectionist.",
+    "register": "casual"
+   },
+   {
+    "en": "I sometimes spend too long on details, but I'm working on it.",
+    "register": "polite"
+   },
+   {
+    "en": "I tend to over-polish my work, so I now set clear time limits for each task.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-gap-explain",
+  "bn": "ক্যারিয়ারে একটা বিরতি ছিল",
+  "roman": [
+   "gap",
+   "birati",
+   "break"
+  ],
+  "situation": "Explaining a career gap",
+  "missionIds": [
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "I took a break.",
+    "register": "casual"
+   },
+   {
+    "en": "I took a year off to care for my mother.",
+    "register": "polite"
+   },
+   {
+    "en": "I took a planned career break to care for a family member, during which I also completed a course.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-quote",
+  "bn": "কাজটার খরচ কত হবে জানাচ্ছি",
+  "roman": [
+   "quote",
+   "khoroch",
+   "price"
+  ],
+  "situation": "Sending a quote",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "I'll send a price.",
+    "register": "casual"
+   },
+   {
+    "en": "I'll send you a quote by tomorrow.",
+    "register": "polite"
+   },
+   {
+    "en": "I'll prepare a detailed quotation and send it over by tomorrow.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-deposit",
+  "bn": "অগ্রিম পঞ্চাশ শতাংশ লাগবে",
+  "roman": [
+   "advance",
+   "deposit",
+   "ogrim"
+  ],
+  "situation": "Asking for an upfront payment",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Half upfront, please.",
+    "register": "casual"
+   },
+   {
+    "en": "I'll need a 50% deposit to begin.",
+    "register": "polite"
+   },
+   {
+    "en": "My terms require a 50% deposit before work commences.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-revision-limit",
+  "bn": "দুইবার সংশোধন অন্তর্ভুক্ত",
+  "roman": [
+   "revision",
+   "songshodhon"
+  ],
+  "situation": "Explaining revision limits",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Two changes included.",
+    "register": "casual"
+   },
+   {
+    "en": "The price includes two rounds of revisions.",
+    "register": "polite"
+   },
+   {
+    "en": "The fee covers two rounds of revisions; further changes are billed hourly.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-late-payment",
+  "bn": "পেমেন্ট এখনো আসেনি",
+  "roman": [
+   "payment",
+   "taka",
+   "late"
+  ],
+  "situation": "Chasing a late payment",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Payment's still pending.",
+    "register": "casual"
+   },
+   {
+    "en": "I noticed the payment hasn't come through yet.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm writing to remind you that invoice 214 is now ten days overdue.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-decline-project",
+  "bn": "এই প্রজেক্ট নিতে পারছি না",
+  "roman": [
+   "decline",
+   "project",
+   "na"
+  ],
+  "situation": "Turning down a project",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Sorry, I can't take this.",
+    "register": "casual"
+   },
+   {
+    "en": "Unfortunately, I can't take this project on right now.",
+    "register": "polite"
+   },
+   {
+    "en": "Thank you for thinking of me; regrettably, my current commitments prevent me from taking this on.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-raise-rate",
+  "bn": "আমার রেট বাড়াচ্ছি",
+  "roman": [
+   "rate",
+   "barano",
+   "price increase"
+  ],
+  "situation": "Raising your rates",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "My rates are going up.",
+    "register": "casual"
+   },
+   {
+    "en": "From next month, my rates will increase slightly.",
+    "register": "polite"
+   },
+   {
+    "en": "Effective next month, my rates will rise by 10% to reflect increased costs.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-testimonial",
+  "bn": "আমার কাজ নিয়ে একটা রিভিউ দেবেন?",
+  "roman": [
+   "review",
+   "testimonial",
+   "rating"
+  ],
+  "situation": "Asking for a testimonial",
+  "missionIds": [
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Could you leave a review?",
+    "register": "casual"
+   },
+   {
+    "en": "Would you mind writing a short review of my work?",
+    "register": "polite"
+   },
+   {
+    "en": "If you were happy with the project, I'd be grateful for a brief testimonial.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-set-direction",
+  "bn": "এই প্রান্তিকের লক্ষ্য তিনটা",
+  "roman": [
+   "target",
+   "lokkho",
+   "goal"
+  ],
+  "situation": "Setting direction for a team",
+  "missionIds": [
+   "office",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Three goals this quarter.",
+    "register": "casual"
+   },
+   {
+    "en": "We have three priorities this quarter.",
+    "register": "polite"
+   },
+   {
+    "en": "This quarter, our focus narrows to three strategic priorities.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-disagree-commit",
+  "bn": "আমি একমত না, তবে সিদ্ধান্ত মেনে নেব",
+  "roman": [
+   "ekmot na",
+   "commit",
+   "accept"
+  ],
+  "situation": "Disagreeing but committing",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I disagree, but OK.",
+    "register": "casual"
+   },
+   {
+    "en": "I see it differently, but I'll support the decision.",
+    "register": "polite"
+   },
+   {
+    "en": "While I have reservations, I'll fully commit to the team's decision.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-buy-in",
+  "bn": "সবার সমর্থন দরকার",
+  "roman": [
+   "support",
+   "buy in",
+   "sobar"
+  ],
+  "situation": "Seeking buy-in",
+  "missionIds": [
+   "office",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "We need everyone on board.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to get everyone on board before we start.",
+    "register": "polite"
+   },
+   {
+    "en": "Before we proceed, I'd like to ensure we have buy-in from all stakeholders.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-delegate",
+  "bn": "এটা তুমি সামলাবে?",
+  "roman": [
+   "delegate",
+   "shamlabe",
+   "handle"
+  ],
+  "situation": "Delegating a task",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Can you take this?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you take ownership of this?",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like you to take ownership of this; let me know what support you need.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-recognise",
+  "bn": "তোমার কাজটা অসাধারণ হয়েছে",
+  "roman": [
+   "proshongsha",
+   "praise",
+   "great job"
+  ],
+  "situation": "Recognising good work",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Great job!",
+    "register": "casual"
+   },
+   {
+    "en": "You did an excellent job on this.",
+    "register": "polite"
+   },
+   {
+    "en": "I want to acknowledge the exceptional work you put into this.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-tough-feedback",
+  "bn": "কিছু কঠিন কথা বলতে হবে",
+  "roman": [
+   "kothin kotha",
+   "feedback",
+   "tough"
+  ],
+  "situation": "Giving difficult feedback",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "We need to talk.",
+    "register": "casual"
+   },
+   {
+    "en": "There's something I need to discuss with you honestly.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to share some candid feedback that I think will help you grow.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-postmortem",
+  "bn": "কী ভুল হলো, সেটা দেখি",
+  "roman": [
+   "postmortem",
+   "bhul",
+   "review"
+  ],
+  "situation": "Running a review after failure",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "What went wrong?",
+    "register": "casual"
+   },
+   {
+    "en": "Let's look at what went wrong, without blame.",
+    "register": "polite"
+   },
+   {
+    "en": "Let's conduct a blameless review to understand what happened and prevent a recurrence.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-timebox",
+  "bn": "এর জন্য দশ মিনিট রাখি",
+  "roman": [
+   "time",
+   "das minute",
+   "limit"
+  ],
+  "situation": "Time-boxing a discussion",
+  "missionIds": [
+   "office",
+   "presentation",
+   "lead-meetings"
+  ],
+  "variants": [
+   {
+    "en": "Ten minutes on this.",
+    "register": "casual"
+   },
+   {
+    "en": "Let's spend ten minutes on this and then move on.",
+    "register": "polite"
+   },
+   {
+    "en": "Let's time-box this item to ten minutes so we stay on schedule.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-action-points",
+  "bn": "করণীয়গুলো লিখে পাঠাচ্ছি",
+  "roman": [
+   "action",
+   "koroniyo",
+   "minutes"
+  ],
+  "situation": "Sending action points",
+  "missionIds": [
+   "office",
+   "client-call",
+   "lead-meetings"
+  ],
+  "variants": [
+   {
+    "en": "I'll send the notes.",
+    "register": "casual"
+   },
+   {
+    "en": "I'll circulate the action points after the meeting.",
+    "register": "polite"
+   },
+   {
+    "en": "I'll circulate the minutes and action items, with owners and deadlines, by end of day.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-open-talk",
+  "bn": "শুরুতেই একটা প্রশ্ন করি",
+  "roman": [
+   "shurute proshno",
+   "opening",
+   "start"
+  ],
+  "situation": "Opening a talk",
+  "missionIds": [
+   "presentation",
+   "public-speaking"
+  ],
+  "variants": [
+   {
+    "en": "Quick question to start:",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to start with a question.",
+    "register": "polite"
+   },
+   {
+    "en": "Let me open with a question that I suspect many of you have asked yourselves.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-refer-slide",
+  "bn": "এই স্লাইডটা দেখুন",
+  "roman": [
+   "slide",
+   "dekhun",
+   "chart"
+  ],
+  "situation": "Referring to a slide",
+  "missionIds": [
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Look at this.",
+    "register": "casual"
+   },
+   {
+    "en": "If you look at this slide, you'll see…",
+    "register": "polite"
+   },
+   {
+    "en": "As this slide illustrates, the trend has reversed since 2020.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-anecdote",
+  "bn": "একটা ছোট গল্প বলি",
+  "roman": [
+   "golpo",
+   "story",
+   "anecdote"
+  ],
+  "situation": "Telling a story in a talk",
+  "missionIds": [
+   "presentation",
+   "ielts-speaking",
+   "public-speaking"
+  ],
+  "variants": [
+   {
+    "en": "Let me tell you a story.",
+    "register": "casual"
+   },
+   {
+    "en": "Let me share a quick story.",
+    "register": "polite"
+   },
+   {
+    "en": "Allow me to share a brief anecdote that captures the problem.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-rhetorical",
+  "bn": "ভাবুন তো, যদি…",
+  "roman": [
+   "bhabun",
+   "imagine",
+   "jodi"
+  ],
+  "situation": "Engaging the audience",
+  "missionIds": [
+   "presentation",
+   "public-speaking"
+  ],
+  "variants": [
+   {
+    "en": "Imagine if…",
+    "register": "casual"
+   },
+   {
+    "en": "Just imagine for a moment that…",
+    "register": "polite"
+   },
+   {
+    "en": "Picture, for a moment, a city where no one owns a car.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-wrap-up",
+  "bn": "শেষ করার আগে",
+  "roman": [
+   "shesh",
+   "conclusion",
+   "finish"
+  ],
+  "situation": "Closing a talk",
+  "missionIds": [
+   "presentation",
+   "public-speaking"
+  ],
+  "variants": [
+   {
+    "en": "To finish…",
+    "register": "casual"
+   },
+   {
+    "en": "Before I finish, let me summarise.",
+    "register": "polite"
+   },
+   {
+    "en": "Before I close, let me leave you with one thought.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-handle-hostile",
+  "bn": "আপনার আপত্তিটা বুঝতে পারছি",
+  "roman": [
+   "apotti",
+   "objection",
+   "hostile"
+  ],
+  "situation": "Handling a hostile question",
+  "missionIds": [
+   "presentation",
+   "public-speaking"
+  ],
+  "variants": [
+   {
+    "en": "I understand the objection, and it's a fair one.",
+    "register": "polite"
+   },
+   {
+    "en": "I appreciate the challenge, and I think it deserves a serious answer.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-call-to-action",
+  "bn": "আজই শুরু করুন",
+  "roman": [
+   "aaji",
+   "start",
+   "action"
+  ],
+  "situation": "Ending with a call to action",
+  "missionIds": [
+   "presentation",
+   "public-speaking"
+  ],
+  "variants": [
+   {
+    "en": "So I'd ask you to start today.",
+    "register": "polite"
+   },
+   {
+    "en": "So my request is simple: choose one thing, and begin tomorrow morning.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-personally",
+  "bn": "ব্যক্তিগতভাবে আমি মনে করি",
+  "roman": [
+   "personally",
+   "mone kori",
+   "opinion"
+  ],
+  "situation": "Giving your opinion",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "I think…",
+    "register": "casual"
+   },
+   {
+    "en": "Personally, I believe that…",
+    "register": "polite"
+   },
+   {
+    "en": "From my perspective, it seems clear that…",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-example",
+  "bn": "উদাহরণ হিসেবে বলা যায়",
+  "roman": [
+   "udaharon",
+   "example",
+   "for instance"
+  ],
+  "situation": "Giving an example",
+  "missionIds": [
+   "ielts-speaking",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "For example…",
+    "register": "casual"
+   },
+   {
+    "en": "For instance, in my city…",
+    "register": "polite"
+   },
+   {
+    "en": "A case in point is the recent growth of mobile banking in rural areas.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-not-sure",
+  "bn": "এ নিয়ে আগে কখনো ভাবিনি",
+  "roman": [
+   "bhabini",
+   "never thought",
+   "not sure"
+  ],
+  "situation": "Buying time on a hard question",
+  "missionIds": [
+   "ielts-speaking",
+   "job-interview"
+  ],
+  "variants": [
+   {
+    "en": "Hmm, good question.",
+    "register": "casual"
+   },
+   {
+    "en": "That's not something I've thought about before, but…",
+    "register": "polite"
+   },
+   {
+    "en": "That's an interesting question I haven't considered before; let me think it through.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-generation-gap",
+  "bn": "প্রজন্মভেদে চিন্তা আলাদা",
+  "roman": [
+   "projonmo",
+   "generation",
+   "difference"
+  ],
+  "situation": "Comparing generations",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "Older and younger people see this very differently.",
+    "register": "polite"
+   },
+   {
+    "en": "There's a marked generational divide on this issue.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-cause-effect",
+  "bn": "এর ফলে আরও সমস্যা তৈরি হয়",
+  "roman": [
+   "fole",
+   "result",
+   "cause"
+  ],
+  "situation": "Explaining consequences",
+  "missionIds": [
+   "ielts-speaking",
+   "presentation",
+   "ielts-writing"
+  ],
+  "variants": [
+   {
+    "en": "This causes more problems.",
+    "register": "casual"
+   },
+   {
+    "en": "As a result, this leads to further problems.",
+    "register": "polite"
+   },
+   {
+    "en": "This, in turn, gives rise to a host of secondary problems.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-solution-suggest",
+  "bn": "সমাধান হিসেবে প্রস্তাব করছি",
+  "roman": [
+   "somadhan",
+   "solution",
+   "propose"
+  ],
+  "situation": "Proposing a solution",
+  "missionIds": [
+   "ielts-speaking",
+   "office",
+   "ielts-writing"
+  ],
+  "variants": [
+   {
+    "en": "One fix could be…",
+    "register": "casual"
+   },
+   {
+    "en": "One possible solution would be to…",
+    "register": "polite"
+   },
+   {
+    "en": "One viable solution would be to introduce targeted subsidies.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-govt-role",
+  "bn": "সরকারের দায়িত্ব আছে",
+  "roman": [
+   "sorkar",
+   "government",
+   "responsibility"
+  ],
+  "situation": "Discussing government responsibility",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "The government should act.",
+    "register": "casual"
+   },
+   {
+    "en": "I think the government has a responsibility here.",
+    "register": "polite"
+   },
+   {
+    "en": "Arguably, the onus lies primarily with the government.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-paradox",
+  "bn": "ব্যাপারটা আপাতবিরোধী",
+  "roman": [
+   "paradox",
+   "biparit",
+   "contradiction"
+  ],
+  "situation": "Pointing out a paradox",
+  "missionIds": [
+   "ielts-speaking",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "It's a bit of a paradox, really.",
+    "register": "polite"
+   },
+   {
+    "en": "Paradoxically, the more connected we become, the lonelier many people feel.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-nuanced-view",
+  "bn": "পুরোপুরি হ্যাঁ বা না বলা যায় না",
+  "roman": [
+   "haan na",
+   "nuance",
+   "depends"
+  ],
+  "situation": "Avoiding a black-and-white answer",
+  "missionIds": [
+   "ielts-speaking",
+   "ielts-writing"
+  ],
+  "variants": [
+   {
+    "en": "I don't think it's a simple yes or no.",
+    "register": "polite"
+   },
+   {
+    "en": "It would be an oversimplification to frame this as a binary choice.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-long-term-view",
+  "bn": "দীর্ঘমেয়াদে এর প্রভাব গভীর",
+  "roman": [
+   "dirghomeyade",
+   "long term",
+   "impact"
+  ],
+  "situation": "Talking about long-term impact",
+  "missionIds": [
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "In the long run, the impact could be profound.",
+    "register": "polite"
+   },
+   {
+    "en": "The long-term ramifications are likely to be far-reaching.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-visa-purpose",
+  "bn": "পড়াশোনার জন্য যাচ্ছি",
+  "roman": [
+   "porashona",
+   "study",
+   "purpose"
+  ],
+  "situation": "Stating your purpose of travel",
+  "missionIds": [
+   "visa-interview",
+   "study-abroad"
+  ],
+  "variants": [
+   {
+    "en": "To study.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm going to study for a master's degree.",
+    "register": "polite"
+   },
+   {
+    "en": "The purpose of my visit is to pursue a master's degree in public health.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-return-plan",
+  "bn": "পড়া শেষে দেশে ফিরব",
+  "roman": [
+   "ferot",
+   "return",
+   "plan"
+  ],
+  "situation": "Saying you'll return",
+  "missionIds": [
+   "visa-interview",
+   "study-abroad"
+  ],
+  "variants": [
+   {
+    "en": "I'll come back.",
+    "register": "casual"
+   },
+   {
+    "en": "I plan to return to Bangladesh after my studies.",
+    "register": "polite"
+   },
+   {
+    "en": "Upon completing my degree, I intend to return and take up a position in Dhaka.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-documents-ready",
+  "bn": "সব কাগজ সাথে আছে",
+  "roman": [
+   "kagoj",
+   "documents",
+   "ready"
+  ],
+  "situation": "Showing your documents",
+  "missionIds": [
+   "visa-interview",
+   "going-abroad",
+   "study-abroad",
+   "settle-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Here are my papers.",
+    "register": "casual"
+   },
+   {
+    "en": "I have all my documents with me.",
+    "register": "polite"
+   },
+   {
+    "en": "I've brought all the supporting documents, including bank statements and my offer letter.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-lost-passport",
+  "bn": "আমার পাসপোর্ট হারিয়ে গেছে",
+  "roman": [
+   "passport",
+   "harano",
+   "lost"
+  ],
+  "situation": "Reporting a lost passport",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "I lost my passport.",
+    "register": "casual"
+   },
+   {
+    "en": "I've lost my passport. What should I do?",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to report a lost passport and ask about an emergency travel document.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-missed-flight",
+  "bn": "আমার ফ্লাইট মিস হয়ে গেছে",
+  "roman": [
+   "flight miss",
+   "rebook"
+  ],
+  "situation": "After missing a flight",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "I missed my flight.",
+    "register": "casual"
+   },
+   {
+    "en": "I've missed my connecting flight. Can you rebook me?",
+    "register": "polite"
+   },
+   {
+    "en": "My inbound flight was delayed, so I've missed my connection; could you rebook me on the next available flight?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-customs-declare",
+  "bn": "ঘোষণা দেওয়ার মতো কিছু আছে",
+  "roman": [
+   "declare",
+   "customs",
+   "shulko"
+  ],
+  "situation": "At customs",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "I have something to declare.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to declare some food items.",
+    "register": "polite"
+   },
+   {
+    "en": "I have some dried food items that I'd like to declare.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-appeal",
+  "bn": "সিদ্ধান্ত পুনর্বিবেচনার আবেদন",
+  "roman": [
+   "appeal",
+   "punorbibechona",
+   "review"
+  ],
+  "situation": "Appealing a decision",
+  "missionIds": [
+   "visa-interview",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Can you reconsider?",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to request that the decision be reviewed.",
+    "register": "polite"
+   },
+   {
+    "en": "I wish to formally appeal the decision and provide additional evidence.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-second-opinion",
+  "bn": "অন্য ডাক্তারের মতামত নিতে চাই",
+  "roman": [
+   "second opinion",
+   "onno daktar"
+  ],
+  "situation": "Asking for a second opinion",
+  "missionIds": [
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "I want another opinion.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to get a second opinion.",
+    "register": "polite"
+   },
+   {
+    "en": "Before deciding on surgery, I'd like to seek a second opinion.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-side-effects",
+  "bn": "এই ওষুধের পার্শ্বপ্রতিক্রিয়া কী?",
+  "roman": [
+   "side effect",
+   "parshwo"
+  ],
+  "situation": "Asking about side effects",
+  "missionIds": [
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "Any side effects?",
+    "register": "casual"
+   },
+   {
+    "en": "Are there any side effects I should know about?",
+    "register": "polite"
+   },
+   {
+    "en": "What side effects should I watch for, and when should I seek help?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-mental-health",
+  "bn": "মানসিকভাবে খুব চাপে আছি",
+  "roman": [
+   "chap",
+   "stress",
+   "mental"
+  ],
+  "situation": "Talking about mental strain",
+  "missionIds": [
+   "doctor-visit",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I'm really stressed.",
+    "register": "casual"
+   },
+   {
+    "en": "I've been under a lot of stress lately.",
+    "register": "polite"
+   },
+   {
+    "en": "I've been struggling with anxiety recently, and it's affecting my sleep and work.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-test-results",
+  "bn": "রিপোর্টের ফল বুঝিয়ে বলবেন?",
+  "roman": [
+   "report",
+   "result",
+   "test"
+  ],
+  "situation": "Discussing test results",
+  "missionIds": [
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "What do the results mean?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you explain what these results mean?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you walk me through these results and what they mean for treatment?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-verify-account",
+  "bn": "আপনার পরিচয় নিশ্চিত করতে হবে",
+  "roman": [
+   "verify",
+   "porichoy",
+   "account"
+  ],
+  "situation": "Verifying a caller",
+  "missionIds": [
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "Can I check your details?",
+    "register": "casual"
+   },
+   {
+    "en": "For security, could you confirm your date of birth?",
+    "register": "polite"
+   },
+   {
+    "en": "Before I proceed, I'll need to verify a few security details.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-escalate-supervisor",
+  "bn": "সুপারভাইজারের সাথে কথা বলতে চান?",
+  "roman": [
+   "supervisor",
+   "manager",
+   "kotha"
+  ],
+  "situation": "Offering to escalate",
+  "missionIds": [
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "Want my supervisor?",
+    "register": "casual"
+   },
+   {
+    "en": "Would you like me to transfer you to my supervisor?",
+    "register": "polite"
+   },
+   {
+    "en": "If you'd prefer, I can escalate this to a senior colleague.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-cant-promise",
+  "bn": "এখনই নিশ্চয়তা দিতে পারছি না",
+  "roman": [
+   "promise",
+   "nishchoyota",
+   "guarantee"
+  ],
+  "situation": "Avoiding false promises",
+  "missionIds": [
+   "call-centre",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "I can't promise that.",
+    "register": "casual"
+   },
+   {
+    "en": "I can't guarantee that right now, but I'll do my best.",
+    "register": "polite"
+   },
+   {
+    "en": "While I can't make any guarantees at this stage, I'll personally follow this up.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-calm-angry",
+  "bn": "আপনি রাগ করছেন, বুঝতে পারছি",
+  "roman": [
+   "rag",
+   "angry",
+   "calm"
+  ],
+  "situation": "De-escalating an angry customer",
+  "missionIds": [
+   "call-centre"
+  ],
+  "variants": [
+   {
+    "en": "I know you're upset.",
+    "register": "casual"
+   },
+   {
+    "en": "I can hear how frustrated you are, and I want to fix this.",
+    "register": "polite"
+   },
+   {
+    "en": "I completely understand your frustration, and resolving this is my priority right now.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-noise",
+  "bn": "একটু আওয়াজ কম করবেন?",
+  "roman": [
+   "awaj",
+   "noise",
+   "sound"
+  ],
+  "situation": "Asking neighbours to keep it down",
+  "missionIds": [
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Bit quieter, please?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you keep the noise down a little?",
+    "register": "polite"
+   },
+   {
+    "en": "Would you mind keeping the noise down after ten? We have a baby.",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "px-parcel",
+  "bn": "আমার পার্সেলটা রেখে দিতে পারবেন?",
+  "roman": [
+   "parcel",
+   "rekhe",
+   "package"
+  ],
+  "situation": "Asking a neighbour to take a parcel",
+  "missionIds": [
+   "new-neighbours",
+   "settle-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Can you take my parcel?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you take in a parcel for me tomorrow?",
+    "register": "polite"
+   },
+   {
+    "en": "Would you mind accepting a delivery on my behalf tomorrow?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "px-community-meeting",
+  "bn": "ভবনের মিটিংয়ে প্রস্তাব দিতে চাই",
+  "roman": [
+   "building meeting",
+   "proposal"
+  ],
+  "situation": "Speaking at a residents' meeting",
+  "missionIds": [
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "I have an idea.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to suggest we install CCTV.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to propose that we pool funds to install CCTV at the entrance.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "px-dispute-neighbour",
+  "bn": "এ বিষয়ে শান্তভাবে কথা বলি",
+  "roman": [
+   "jhogra",
+   "dispute",
+   "shanto"
+  ],
+  "situation": "Resolving a dispute with a neighbour",
+  "missionIds": [
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Can we talk about this?",
+    "register": "casual"
+   },
+   {
+    "en": "Could we talk about this calmly?",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to find a solution that works for both of us; could we sit down and discuss it?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-overwhelmed",
+  "bn": "সবকিছু একসাথে চাপ লাগছে",
+  "roman": [
+   "chap",
+   "overwhelmed",
+   "onek kaj"
+  ],
+  "situation": "Saying you feel overwhelmed",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "It's too much.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm feeling a bit overwhelmed at the moment.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm stretched rather thin right now and need to reprioritise.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-mixed-feelings",
+  "bn": "মিশ্র অনুভূতি হচ্ছে",
+  "roman": [
+   "mishro onubhuti",
+   "mixed feelings"
+  ],
+  "situation": "Expressing mixed feelings",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "I'm not sure how I feel.",
+    "register": "casual"
+   },
+   {
+    "en": "I have mixed feelings about it.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm genuinely ambivalent; there's a lot to like, but some real concerns too.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-proud",
+  "bn": "তোমার জন্য গর্বিত",
+  "roman": [
+   "gorbito",
+   "proud"
+  ],
+  "situation": "Saying you're proud of someone",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "So proud of you!",
+    "register": "casual"
+   },
+   {
+    "en": "I'm really proud of what you've achieved.",
+    "register": "polite"
+   },
+   {
+    "en": "What you've accomplished is genuinely remarkable, and I'm very proud of you.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "px-bittersweet",
+  "bn": "আনন্দ আর কষ্ট একসাথে",
+  "roman": [
+   "mishro",
+   "bittersweet",
+   "goodbye"
+  ],
+  "situation": "Describing a bittersweet moment",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "It's a bit bittersweet, really.",
+    "register": "polite"
+   },
+   {
+    "en": "It's a bittersweet moment: exciting, but hard to say goodbye.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-hindsight",
+  "bn": "এখন বুঝি, তখন বুঝিনি",
+  "roman": [
+   "pore bujhi",
+   "hindsight"
+  ],
+  "situation": "Reflecting with hindsight",
+  "missionIds": [
+   "office",
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "In hindsight, I'd do it differently.",
+    "register": "polite"
+   },
+   {
+    "en": "With the benefit of hindsight, I'd have approached it quite differently.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-understatement",
+  "bn": "ব্যাপারটা একটু কঠিন ছিল বললে কম বলা হয়",
+  "roman": [
+   "kom bola",
+   "understatement"
+  ],
+  "situation": "Using understatement",
+  "missionIds": [
+   "office",
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "That was a bit of a challenge, to put it mildly.",
+    "register": "polite"
+   },
+   {
+    "en": "To say it was challenging would be something of an understatement.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-diplomatic-no",
+  "bn": "প্রস্তাবটা এখন বিবেচনা করতে পারছি না",
+  "roman": [
+   "bibechona",
+   "decline",
+   "diplomatic"
+  ],
+  "situation": "Declining diplomatically",
+  "missionIds": [
+   "office",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "I don't think we can take that forward at the moment.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm afraid that's not something we're in a position to pursue at this time.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-concede-gracefully",
+  "bn": "আপনার কথাই ঠিক ছিল",
+  "roman": [
+   "thik chilo",
+   "concede",
+   "you were right"
+  ],
+  "situation": "Conceding gracefully",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "You were right, and I was wrong.",
+    "register": "polite"
+   },
+   {
+    "en": "I'll concede the point; your reading of the situation was more accurate than mine.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-tactful-correction",
+  "bn": "একটা ছোট সংশোধন করি",
+  "roman": [
+   "songshodhon",
+   "correction",
+   "tactful"
+  ],
+  "situation": "Correcting someone tactfully",
+  "missionIds": [
+   "office",
+   "presentation"
+  ],
+  "variants": [
+   {
+    "en": "Just a small correction, if I may.",
+    "register": "polite"
+   },
+   {
+    "en": "If I may offer a small clarification, the figure was actually 40%, not 50%.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-moral-stand",
+  "bn": "এটা নীতিগতভাবে ঠিক না",
+  "roman": [
+   "niti",
+   "ethics",
+   "not right"
+  ],
+  "situation": "Taking an ethical stand",
+  "missionIds": [
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "I'm not comfortable with this; it doesn't feel right.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm not prepared to sign off on this; it conflicts with our ethical standards.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "px-silver-lining",
+  "bn": "খারাপের মধ্যেও ভালো কিছু আছে",
+  "roman": [
+   "bhalo dik",
+   "silver lining"
+  ],
+  "situation": "Finding the positive",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "There's a silver lining, though.",
+    "register": "polite"
+   },
+   {
+    "en": "If there's a silver lining, it's that we now know exactly where the weaknesses lie.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pm-window-seat",
+  "bn": "জানালার পাশে সিট চাই",
+  "roman": [
+   "janala",
+   "window seat",
+   "sit"
+  ],
+  "situation": "Choosing a seat",
+  "missionIds": [
+   "airport-travel"
+  ],
+  "variants": [
+   {
+    "en": "Window, please.",
+    "register": "casual"
+   },
+   {
+    "en": "Could I have a window seat?",
+    "register": "polite"
+   },
+   {
+    "en": "If possible, I'd prefer a window seat.",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-gate",
+  "bn": "কোন গেট দিয়ে উঠব?",
+  "roman": [
+   "gate",
+   "kon gate",
+   "boarding"
+  ],
+  "situation": "Finding your gate",
+  "missionIds": [
+   "airport-travel"
+  ],
+  "variants": [
+   {
+    "en": "Which gate?",
+    "register": "casual"
+   },
+   {
+    "en": "Which gate does the Dubai flight leave from?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you tell me which gate the Dubai flight departs from?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-delay",
+  "bn": "ফ্লাইট কি দেরি হচ্ছে?",
+  "roman": [
+   "deri",
+   "delay",
+   "flight late"
+  ],
+  "situation": "Asking about a delay",
+  "missionIds": [
+   "airport-travel"
+  ],
+  "variants": [
+   {
+    "en": "Is it late?",
+    "register": "casual"
+   },
+   {
+    "en": "Is the flight delayed?",
+    "register": "polite"
+   },
+   {
+    "en": "Has there been any update on the delay?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-connection",
+  "bn": "আমার কানেক্টিং ফ্লাইট আছে",
+  "roman": [
+   "connecting flight",
+   "transit"
+  ],
+  "situation": "Talking about a connection",
+  "missionIds": [
+   "airport-travel"
+  ],
+  "variants": [
+   {
+    "en": "I have a connection.",
+    "register": "casual"
+   },
+   {
+    "en": "I have a connecting flight to Toronto.",
+    "register": "polite"
+   },
+   {
+    "en": "I have a tight connection to Toronto; will my bags be transferred automatically?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-overweight",
+  "bn": "ব্যাগের ওজন বেশি হয়ে গেছে",
+  "roman": [
+   "ojon beshi",
+   "overweight",
+   "bag"
+  ],
+  "situation": "When your bag is too heavy",
+  "missionIds": [
+   "airport-travel"
+  ],
+  "variants": [
+   {
+    "en": "My bag's too heavy?",
+    "register": "casual"
+   },
+   {
+    "en": "How much is it for the extra weight?",
+    "register": "polite"
+   },
+   {
+    "en": "Could I move a few items to my hand luggage instead of paying the excess?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-transit-visa",
+  "bn": "ট্রানজিট ভিসা লাগবে?",
+  "roman": [
+   "transit visa",
+   "lagbe"
+  ],
+  "situation": "Checking transit rules",
+  "missionIds": [
+   "airport-travel",
+   "visa-interview"
+  ],
+  "variants": [
+   {
+    "en": "Do I need a visa?",
+    "register": "casual"
+   },
+   {
+    "en": "Do I need a transit visa for this stop?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you confirm whether a transit visa is required for my layover?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-compensation",
+  "bn": "ক্ষতিপূরণ পাব কি?",
+  "roman": [
+   "khotipuron",
+   "compensation",
+   "delay"
+  ],
+  "situation": "Asking for compensation",
+  "missionIds": [
+   "airport-travel"
+  ],
+  "variants": [
+   {
+    "en": "Do I get anything?",
+    "register": "casual"
+   },
+   {
+    "en": "Am I entitled to any compensation?",
+    "register": "polite"
+   },
+   {
+    "en": "Given the five-hour delay, I'd like to know what compensation I'm entitled to.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-upgrade",
+  "bn": "আপগ্রেড পাওয়া যাবে?",
+  "roman": [
+   "upgrade",
+   "business class"
+  ],
+  "situation": "Asking politely for an upgrade",
+  "missionIds": [
+   "airport-travel"
+  ],
+  "variants": [
+   {
+    "en": "Any upgrades?",
+    "register": "casual"
+   },
+   {
+    "en": "Are there any upgrades available today?",
+    "register": "polite"
+   },
+   {
+    "en": "If there are any upgrades available, I'd be happy to pay the difference.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-declare-money",
+  "bn": "সাথে নগদ টাকা আছে",
+  "roman": [
+   "cash",
+   "declare",
+   "money"
+  ],
+  "situation": "Declaring cash",
+  "missionIds": [
+   "airport-travel"
+  ],
+  "variants": [
+   {
+    "en": "I have cash.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm carrying about two thousand dollars in cash.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to declare the cash I'm carrying, roughly two thousand dollars.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-hotel-late",
+  "bn": "দেরিতে চেক-ইন করব",
+  "roman": [
+   "late check in",
+   "hotel"
+  ],
+  "situation": "Arriving late at a hotel",
+  "missionIds": [
+   "airport-travel",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "I'll arrive late.",
+    "register": "casual"
+   },
+   {
+    "en": "I'll be arriving after midnight. Is that OK?",
+    "register": "polite"
+   },
+   {
+    "en": "My flight lands late, so I'll check in after midnight; could you hold the room?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-portfolio",
+  "bn": "আমার কাজের নমুনা পাঠাচ্ছি",
+  "roman": [
+   "portfolio",
+   "kaj nomuna",
+   "samples"
+  ],
+  "situation": "Sharing your portfolio",
+  "missionIds": [
+   "freelance-work"
+  ],
+  "variants": [
+   {
+    "en": "Here's my work.",
+    "register": "casual"
+   },
+   {
+    "en": "I'll send you a few samples of my work.",
+    "register": "polite"
+   },
+   {
+    "en": "I've attached a portfolio of similar projects for your reference.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-deadline-ask",
+  "bn": "কবের মধ্যে লাগবে?",
+  "roman": [
+   "kobe lagbe",
+   "deadline",
+   "timeline"
+  ],
+  "situation": "Asking about a deadline",
+  "missionIds": [
+   "freelance-work",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "When do you need it?",
+    "register": "casual"
+   },
+   {
+    "en": "When would you like this finished?",
+    "register": "polite"
+   },
+   {
+    "en": "What's your ideal timeline for delivery?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-scope-clarify",
+  "bn": "কাজের পরিধি ঠিক করে নিই",
+  "roman": [
+   "scope",
+   "poridhi",
+   "kaj"
+  ],
+  "situation": "Agreeing the scope",
+  "missionIds": [
+   "freelance-work",
+   "client-call"
+  ],
+  "variants": [
+   {
+    "en": "Let's agree what's included.",
+    "register": "casual"
+   },
+   {
+    "en": "Before we start, let's agree exactly what's included.",
+    "register": "polite"
+   },
+   {
+    "en": "To avoid misunderstandings, let's put the full scope in writing before we begin.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-hourly-fixed",
+  "bn": "ঘণ্টা হিসেবে না নির্দিষ্ট দামে?",
+  "roman": [
+   "hourly",
+   "fixed price",
+   "rate"
+  ],
+  "situation": "Discussing hourly vs fixed price",
+  "missionIds": [
+   "freelance-work"
+  ],
+  "variants": [
+   {
+    "en": "Hourly or fixed?",
+    "register": "casual"
+   },
+   {
+    "en": "Would you prefer an hourly rate or a fixed price?",
+    "register": "polite"
+   },
+   {
+    "en": "For a project like this, a fixed price with clear milestones may suit you better.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-milestone",
+  "bn": "প্রথম ধাপ শেষ হলে অর্ধেক টাকা",
+  "roman": [
+   "milestone",
+   "dhap",
+   "payment"
+  ],
+  "situation": "Setting milestones",
+  "missionIds": [
+   "freelance-work"
+  ],
+  "variants": [
+   {
+    "en": "Pay half after step one.",
+    "register": "casual"
+   },
+   {
+    "en": "Could we split payment into two milestones?",
+    "register": "polite"
+   },
+   {
+    "en": "I propose two milestones: 50% on design approval, 50% on delivery.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-availability",
+  "bn": "আগামী সপ্তাহ থেকে সময় দিতে পারব",
+  "roman": [
+   "available",
+   "shomoy",
+   "next week"
+  ],
+  "situation": "Stating your availability",
+  "missionIds": [
+   "freelance-work",
+   "remote-job"
+  ],
+  "variants": [
+   {
+    "en": "I'm free from next week.",
+    "register": "casual"
+   },
+   {
+    "en": "I can start next Monday and give 20 hours a week.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm available from Monday and can commit around 20 hours per week.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-review-request",
+  "bn": "পাঁচ তারকা রিভিউ দিলে উপকার হয়",
+  "roman": [
+   "review",
+   "five star",
+   "rating"
+  ],
+  "situation": "Asking for a review on a platform",
+  "missionIds": [
+   "freelance-work"
+  ],
+  "variants": [
+   {
+    "en": "A review would help!",
+    "register": "casual"
+   },
+   {
+    "en": "If you're happy, a review would really help me.",
+    "register": "polite"
+   },
+   {
+    "en": "If you were pleased with the work, a brief review on the platform would be greatly appreciated.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-boundary-hours",
+  "bn": "রাতে কাজ করি না",
+  "roman": [
+   "raat kaj na",
+   "hours",
+   "boundary"
+  ],
+  "situation": "Setting working hours",
+  "missionIds": [
+   "freelance-work",
+   "remote-job"
+  ],
+  "variants": [
+   {
+    "en": "I don't work nights.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm available until 7 pm my time.",
+    "register": "polite"
+   },
+   {
+    "en": "My working hours are 9 to 6 Dhaka time; urgent issues outside that can be arranged in advance.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-ongoing",
+  "bn": "দীর্ঘমেয়াদে কাজ করতে আগ্রহী",
+  "roman": [
+   "long term",
+   "ongoing",
+   "regular work"
+  ],
+  "situation": "Offering ongoing work",
+  "missionIds": [
+   "freelance-work"
+  ],
+  "variants": [
+   {
+    "en": "Happy to keep working together.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd be glad to support you on an ongoing basis.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd welcome a longer-term arrangement, perhaps a monthly retainer.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-camera",
+  "bn": "ক্যামেরা চালু করছি",
+  "roman": [
+   "camera on",
+   "video"
+  ],
+  "situation": "Turning on your camera",
+  "missionIds": [
+   "remote-job"
+  ],
+  "variants": [
+   {
+    "en": "Camera on.",
+    "register": "casual"
+   },
+   {
+    "en": "Let me turn my camera on.",
+    "register": "polite"
+   },
+   {
+    "en": "Apologies, let me switch my camera on.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-timezone",
+  "bn": "আমার এখানে এখন রাত দশটা",
+  "roman": [
+   "time zone",
+   "shomoy",
+   "raat"
+  ],
+  "situation": "Mentioning your time zone",
+  "missionIds": [
+   "remote-job",
+   "freelance-work"
+  ],
+  "variants": [
+   {
+    "en": "It's 10 pm here.",
+    "register": "casual"
+   },
+   {
+    "en": "It's 10 pm here in Dhaka.",
+    "register": "polite"
+   },
+   {
+    "en": "Just so you know, it's 10 pm in Dhaka, so I'll follow up in writing tomorrow.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-async-update",
+  "bn": "লিখিত আপডেট দিয়ে দিচ্ছি",
+  "roman": [
+   "written update",
+   "async"
+  ],
+  "situation": "Giving a written update",
+  "missionIds": [
+   "remote-job"
+  ],
+  "variants": [
+   {
+    "en": "I'll write it up.",
+    "register": "casual"
+   },
+   {
+    "en": "I'll post a written update in the channel.",
+    "register": "polite"
+   },
+   {
+    "en": "I'll share an asynchronous update so everyone can read it in their own time.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-overlap",
+  "bn": "কয়েক ঘণ্টা একসাথে কাজ করতে পারি",
+  "roman": [
+   "overlap",
+   "shomoy mil"
+  ],
+  "situation": "Agreeing overlap hours",
+  "missionIds": [
+   "remote-job"
+  ],
+  "variants": [
+   {
+    "en": "We can overlap a bit.",
+    "register": "casual"
+   },
+   {
+    "en": "I can overlap with your team from 3 to 6 pm.",
+    "register": "polite"
+   },
+   {
+    "en": "I can guarantee three hours of overlap each day, from 3 to 6 pm Dhaka time.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-equipment",
+  "bn": "কাজের জন্য ল্যাপটপ দেবেন?",
+  "roman": [
+   "equipment",
+   "laptop",
+   "setup"
+  ],
+  "situation": "Asking about equipment",
+  "missionIds": [
+   "remote-job"
+  ],
+  "variants": [
+   {
+    "en": "Do you provide a laptop?",
+    "register": "casual"
+   },
+   {
+    "en": "Will the company provide equipment?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you clarify whether equipment and an internet allowance are provided?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-visibility",
+  "bn": "আমার কাজ সবাই যেন দেখতে পায়",
+  "roman": [
+   "visibility",
+   "kaj dekha"
+  ],
+  "situation": "Making your work visible",
+  "missionIds": [
+   "remote-job"
+  ],
+  "variants": [
+   {
+    "en": "I'll share what I did.",
+    "register": "casual"
+   },
+   {
+    "en": "I'll share a weekly summary of what I've delivered.",
+    "register": "polite"
+   },
+   {
+    "en": "To keep my work visible, I'll send a short weekly summary of progress and blockers.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-isolation",
+  "bn": "একা কাজ করতে একঘেয়ে লাগে",
+  "roman": [
+   "eka",
+   "lonely",
+   "remote"
+  ],
+  "situation": "Talking about remote isolation",
+  "missionIds": [
+   "remote-job"
+  ],
+  "variants": [
+   {
+    "en": "It gets lonely.",
+    "register": "casual"
+   },
+   {
+    "en": "Working remotely can feel isolating at times.",
+    "register": "polite"
+   },
+   {
+    "en": "Remote work can be isolating, so I make a point of scheduling informal chats with colleagues.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-can-i-help",
+  "bn": "কিছু খুঁজছেন?",
+  "roman": [
+   "khujchen",
+   "help",
+   "shop"
+  ],
+  "situation": "Greeting a customer",
+  "missionIds": [
+   "sales-pitch"
+  ],
+  "variants": [
+   {
+    "en": "Need any help?",
+    "register": "casual"
+   },
+   {
+    "en": "Are you looking for anything in particular?",
+    "register": "polite"
+   },
+   {
+    "en": "Welcome; is there anything I can help you find today?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-best-seller",
+  "bn": "এটা সবচেয়ে বেশি বিক্রি হয়",
+  "roman": [
+   "best seller",
+   "beshi bikri"
+  ],
+  "situation": "Recommending a product",
+  "missionIds": [
+   "sales-pitch"
+  ],
+  "variants": [
+   {
+    "en": "This one's popular.",
+    "register": "casual"
+   },
+   {
+    "en": "This is our best-selling model.",
+    "register": "polite"
+   },
+   {
+    "en": "This is our most popular model, largely because of its battery life.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-benefit",
+  "bn": "এতে আপনার সময় বাঁচবে",
+  "roman": [
+   "shomoy bachbe",
+   "benefit",
+   "save time"
+  ],
+  "situation": "Selling the benefit",
+  "missionIds": [
+   "sales-pitch"
+  ],
+  "variants": [
+   {
+    "en": "It saves time.",
+    "register": "casual"
+   },
+   {
+    "en": "This will save you about an hour a day.",
+    "register": "polite"
+   },
+   {
+    "en": "In practical terms, this frees up roughly an hour of your team's time each day.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-trial",
+  "bn": "এক সপ্তাহ বিনা খরচে চেষ্টা করুন",
+  "roman": [
+   "free trial",
+   "bina khoroch"
+  ],
+  "situation": "Offering a trial",
+  "missionIds": [
+   "sales-pitch"
+  ],
+  "variants": [
+   {
+    "en": "Try it free.",
+    "register": "casual"
+   },
+   {
+    "en": "Why not try it free for a week?",
+    "register": "polite"
+   },
+   {
+    "en": "We'd be happy to offer a one-week trial, with no obligation.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-discount",
+  "bn": "আজ নিলে ছাড় আছে",
+  "roman": [
+   "discount",
+   "char",
+   "offer"
+  ],
+  "situation": "Offering a discount",
+  "missionIds": [
+   "sales-pitch"
+  ],
+  "variants": [
+   {
+    "en": "There's a discount today.",
+    "register": "casual"
+   },
+   {
+    "en": "If you order today, there's 10% off.",
+    "register": "polite"
+   },
+   {
+    "en": "For orders placed this week, we can offer a 10% introductory discount.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-objection",
+  "bn": "দাম নিয়ে আপনার আপত্তি বুঝতে পারছি",
+  "roman": [
+   "dam beshi",
+   "objection",
+   "price"
+  ],
+  "situation": "Handling a price objection",
+  "missionIds": [
+   "sales-pitch"
+  ],
+  "variants": [
+   {
+    "en": "I hear you on price.",
+    "register": "casual"
+   },
+   {
+    "en": "I understand the price is a concern.",
+    "register": "polite"
+   },
+   {
+    "en": "I appreciate price is a factor; let me show you how it pays for itself within three months.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-close",
+  "bn": "তাহলে কি এগিয়ে যাব?",
+  "roman": [
+   "egiye jabo",
+   "close deal"
+  ],
+  "situation": "Closing a sale",
+  "missionIds": [
+   "sales-pitch"
+  ],
+  "variants": [
+   {
+    "en": "Shall we go ahead?",
+    "register": "casual"
+   },
+   {
+    "en": "Shall I prepare the order for you?",
+    "register": "polite"
+   },
+   {
+    "en": "If everything looks right, shall we go ahead and finalise the order?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-follow-up-lead",
+  "bn": "আগের আলোচনার পর আবার যোগাযোগ করছি",
+  "roman": [
+   "follow up",
+   "lead",
+   "again"
+  ],
+  "situation": "Following up with a prospect",
+  "missionIds": [
+   "sales-pitch"
+  ],
+  "variants": [
+   {
+    "en": "Just checking in.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm following up on our conversation last week.",
+    "register": "polite"
+   },
+   {
+    "en": "I wanted to follow up on our discussion and see whether you've had a chance to review the proposal.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-extension",
+  "bn": "জমা দেওয়ার সময় বাড়ানো যাবে?",
+  "roman": [
+   "extension",
+   "deadline",
+   "assignment"
+  ],
+  "situation": "Asking for an extension",
+  "missionIds": [
+   "university-life",
+   "study-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Can I have more time?",
+    "register": "casual"
+   },
+   {
+    "en": "Could I have a few more days for the assignment?",
+    "register": "polite"
+   },
+   {
+    "en": "Due to illness, I'd like to request a short extension on the assignment.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-missed-lecture",
+  "bn": "লেকচার মিস করেছি",
+  "roman": [
+   "lecture miss",
+   "notes"
+  ],
+  "situation": "After missing a lecture",
+  "missionIds": [
+   "university-life"
+  ],
+  "variants": [
+   {
+    "en": "I missed the lecture.",
+    "register": "casual"
+   },
+   {
+    "en": "I missed yesterday's lecture. Are the slides online?",
+    "register": "polite"
+   },
+   {
+    "en": "I was unable to attend yesterday's lecture; could you point me to the materials?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-group-roles",
+  "bn": "কে কোন অংশ করবে ঠিক করি",
+  "roman": [
+   "group",
+   "role",
+   "ongsho"
+  ],
+  "situation": "Dividing group work",
+  "missionIds": [
+   "university-life"
+  ],
+  "variants": [
+   {
+    "en": "Who does what?",
+    "register": "casual"
+   },
+   {
+    "en": "Let's decide who's doing which part.",
+    "register": "polite"
+   },
+   {
+    "en": "Shall we divide the work by section and agree internal deadlines?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-cite-source",
+  "bn": "এই তথ্যের উৎস কী?",
+  "roman": [
+   "source",
+   "utsho",
+   "reference"
+  ],
+  "situation": "Asking for a source",
+  "missionIds": [
+   "university-life"
+  ],
+  "variants": [
+   {
+    "en": "Where's that from?",
+    "register": "casual"
+   },
+   {
+    "en": "What's the source for that figure?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you tell me which study that figure comes from?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-seminar-build",
+  "bn": "আগের কথার সাথে যোগ করি",
+  "roman": [
+   "add",
+   "build on",
+   "jog kori"
+  ],
+  "situation": "Building on someone's point in a seminar",
+  "missionIds": [
+   "university-life",
+   "ielts-speaking"
+  ],
+  "variants": [
+   {
+    "en": "Adding to that…",
+    "register": "casual"
+   },
+   {
+    "en": "To build on what Rafi said…",
+    "register": "polite"
+   },
+   {
+    "en": "If I could build on Rafi's point, there's also a regional dimension to consider.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-seminar-challenge",
+  "bn": "একটু দ্বিমত করি",
+  "roman": [
+   "dimot",
+   "challenge",
+   "seminar"
+  ],
+  "situation": "Challenging a point in a seminar",
+  "missionIds": [
+   "university-life"
+  ],
+  "variants": [
+   {
+    "en": "I'm not sure that's right.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd question that slightly.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to push back on that a little, because the evidence seems mixed.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-supervisor-feedback",
+  "bn": "মন্তব্যগুলো কীভাবে কাজে লাগাব?",
+  "roman": [
+   "feedback",
+   "supervisor",
+   "use"
+  ],
+  "situation": "Discussing a supervisor's comments",
+  "missionIds": [
+   "university-life",
+   "study-abroad"
+  ],
+  "variants": [
+   {
+    "en": "How do I fix this?",
+    "register": "casual"
+   },
+   {
+    "en": "How would you suggest I address these comments?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you advise how best to address your comments on the methodology chapter?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-are-you-comfortable",
+  "bn": "আরাম লাগছে তো?",
+  "roman": [
+   "aram",
+   "comfortable",
+   "patient"
+  ],
+  "situation": "Checking a patient's comfort",
+  "missionIds": [
+   "care-work"
+  ],
+  "variants": [
+   {
+    "en": "Are you OK?",
+    "register": "casual"
+   },
+   {
+    "en": "Are you comfortable?",
+    "register": "polite"
+   },
+   {
+    "en": "Are you comfortable, or would you like another pillow?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-pain-scale",
+  "bn": "ব্যথা কতটা, এক থেকে দশে?",
+  "roman": [
+   "betha",
+   "pain",
+   "scale"
+  ],
+  "situation": "Asking about pain",
+  "missionIds": [
+   "care-work",
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "How bad is the pain?",
+    "register": "casual"
+   },
+   {
+    "en": "On a scale of one to ten, how bad is the pain?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you rate your pain from one to ten for me?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-medication-time",
+  "bn": "ওষুধ খাওয়ার সময় হয়েছে",
+  "roman": [
+   "oshudh",
+   "medication",
+   "time"
+  ],
+  "situation": "Medication time",
+  "missionIds": [
+   "care-work"
+  ],
+  "variants": [
+   {
+    "en": "Medicine time.",
+    "register": "casual"
+   },
+   {
+    "en": "It's time for your medication.",
+    "register": "polite"
+   },
+   {
+    "en": "It's time for your afternoon medication; shall I bring you some water?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-help-stand",
+  "bn": "উঠতে সাহায্য করি",
+  "roman": [
+   "uthte",
+   "stand up",
+   "help"
+  ],
+  "situation": "Helping someone stand",
+  "missionIds": [
+   "care-work"
+  ],
+  "variants": [
+   {
+    "en": "Let me help you up.",
+    "register": "casual"
+   },
+   {
+    "en": "Let me help you stand up slowly.",
+    "register": "polite"
+   },
+   {
+    "en": "I'll help you up; take my arm and we'll go slowly.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-report-change",
+  "bn": "রোগীর অবস্থার পরিবর্তন জানাচ্ছি",
+  "roman": [
+   "change",
+   "report",
+   "condition"
+  ],
+  "situation": "Reporting a change in condition",
+  "missionIds": [
+   "care-work"
+  ],
+  "variants": [
+   {
+    "en": "Something's changed.",
+    "register": "casual"
+   },
+   {
+    "en": "I've noticed a change in Mrs. Begum's breathing.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to report that Mrs. Begum seems more breathless than this morning.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-dignity",
+  "bn": "আপনার গোপনীয়তার খেয়াল রাখছি",
+  "roman": [
+   "privacy",
+   "dignity",
+   "gopon"
+  ],
+  "situation": "Respecting privacy and dignity",
+  "missionIds": [
+   "care-work"
+  ],
+  "variants": [
+   {
+    "en": "I'll close the curtain.",
+    "register": "casual"
+   },
+   {
+    "en": "I'll close the curtain to give you some privacy.",
+    "register": "polite"
+   },
+   {
+    "en": "I'll draw the curtain so you have privacy while I help you change.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-family-update",
+  "bn": "আপনার মায়ের অবস্থা জানাচ্ছি",
+  "roman": [
+   "update",
+   "family",
+   "condition"
+  ],
+  "situation": "Updating a relative",
+  "missionIds": [
+   "care-work"
+  ],
+  "variants": [
+   {
+    "en": "Here's how she is.",
+    "register": "casual"
+   },
+   {
+    "en": "I wanted to update you on how your mother is doing.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to give you an update on your mother's condition and our plan for the week.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-cheers",
+  "bn": "চিয়ার্স!",
+  "roman": [
+   "cheers",
+   "toast"
+  ],
+  "situation": "Making a toast",
+  "missionIds": [
+   "social-events"
+  ],
+  "variants": [
+   {
+    "en": "Cheers!",
+    "register": "casual"
+   },
+   {
+    "en": "Here's to you!",
+    "register": "polite"
+   },
+   {
+    "en": "Let's raise a glass to the happy couple.",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-great-party",
+  "bn": "অনুষ্ঠানটা দারুণ হয়েছে",
+  "roman": [
+   "darun",
+   "great party",
+   "thanks"
+  ],
+  "situation": "Thanking the host",
+  "missionIds": [
+   "social-events"
+  ],
+  "variants": [
+   {
+    "en": "Great party!",
+    "register": "casual"
+   },
+   {
+    "en": "Thanks for having us. It was a lovely evening.",
+    "register": "polite"
+   },
+   {
+    "en": "Thank you for a wonderful evening; everything was perfect.",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-what-do-you-do",
+  "bn": "আপনি কী করেন?",
+  "roman": [
+   "ki koren",
+   "job",
+   "work"
+  ],
+  "situation": "Asking what someone does",
+  "missionIds": [
+   "social-events"
+  ],
+  "variants": [
+   {
+    "en": "What do you do?",
+    "register": "casual"
+   },
+   {
+    "en": "So, what do you do?",
+    "register": "polite"
+   },
+   {
+    "en": "What line of work are you in?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-gift",
+  "bn": "আপনার জন্য একটা ছোট উপহার",
+  "roman": [
+   "upohar",
+   "gift"
+  ],
+  "situation": "Giving a gift",
+  "missionIds": [
+   "social-events"
+  ],
+  "variants": [
+   {
+    "en": "This is for you.",
+    "register": "casual"
+   },
+   {
+    "en": "I brought you a little something.",
+    "register": "polite"
+   },
+   {
+    "en": "Just a small token of thanks for having us.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-leave-party",
+  "bn": "এবার আমাকে উঠতে হবে",
+  "roman": [
+   "uthte hobe",
+   "leave",
+   "go"
+  ],
+  "situation": "Leaving a gathering politely",
+  "missionIds": [
+   "social-events"
+  ],
+  "variants": [
+   {
+    "en": "I'd better go.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm afraid I need to head off now.",
+    "register": "polite"
+   },
+   {
+    "en": "I'm afraid I have to make a move; thank you so much for tonight.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-join-group",
+  "bn": "আমি কি যোগ দিতে পারি?",
+  "roman": [
+   "join",
+   "jog dite",
+   "group"
+  ],
+  "situation": "Joining a group conversation",
+  "missionIds": [
+   "social-events"
+  ],
+  "variants": [
+   {
+    "en": "Mind if I join?",
+    "register": "casual"
+   },
+   {
+    "en": "Mind if I join you?",
+    "register": "polite"
+   },
+   {
+    "en": "Do you mind if I join you? I couldn't help overhearing you mention Sylhet.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-exit-convo",
+  "bn": "আরেকজনের সাথে দেখা করে আসি",
+  "roman": [
+   "exit",
+   "conversation",
+   "go"
+  ],
+  "situation": "Leaving a conversation politely",
+  "missionIds": [
+   "social-events"
+  ],
+  "variants": [
+   {
+    "en": "Excuse me a moment.",
+    "register": "casual"
+   },
+   {
+    "en": "It's been great talking; I should say hello to the host.",
+    "register": "polite"
+   },
+   {
+    "en": "It's been lovely chatting; I must catch the host before she leaves.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-introduce-two",
+  "bn": "দুজনকে পরিচয় করিয়ে দিই",
+  "roman": [
+   "introduce",
+   "porichoy"
+  ],
+  "situation": "Introducing two people",
+  "missionIds": [
+   "social-events",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "This is Rafi.",
+    "register": "casual"
+   },
+   {
+    "en": "Rafi, I'd like you to meet Tina; she also works in design.",
+    "register": "polite"
+   },
+   {
+    "en": "Rafi, have you met Tina? You two should talk; you're both passionate about design.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-condolence-event",
+  "bn": "আপনার শোকে সমব্যথী",
+  "roman": [
+   "shok",
+   "funeral",
+   "condolence"
+  ],
+  "situation": "At a funeral or memorial",
+  "missionIds": [
+   "social-events",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "I'm so sorry.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm so sorry for your loss. He was a wonderful man.",
+    "register": "polite"
+   },
+   {
+    "en": "Please accept my heartfelt condolences; your father touched so many lives.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-call-police",
+  "bn": "পুলিশ ডাকুন!",
+  "roman": [
+   "police",
+   "help",
+   "emergency"
+  ],
+  "situation": "Emergency",
+  "missionIds": [
+   "police-legal",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Call the police!",
+    "register": "casual"
+   },
+   {
+    "en": "Please call the police!",
+    "register": "polite"
+   },
+   {
+    "en": "Could someone call the police immediately?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-stolen",
+  "bn": "আমার ব্যাগ চুরি হয়েছে",
+  "roman": [
+   "churi",
+   "stolen",
+   "bag"
+  ],
+  "situation": "Reporting a theft",
+  "missionIds": [
+   "police-legal"
+  ],
+  "variants": [
+   {
+    "en": "My bag was stolen.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to report a stolen bag.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to report a theft; my bag was taken from a café about an hour ago.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-reference-number",
+  "bn": "অভিযোগের নম্বরটা দেবেন?",
+  "roman": [
+   "reference number",
+   "complaint"
+  ],
+  "situation": "Getting a reference number",
+  "missionIds": [
+   "police-legal"
+  ],
+  "variants": [
+   {
+    "en": "Can I have a number?",
+    "register": "casual"
+   },
+   {
+    "en": "Could I have a reference number for my insurance?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you provide a crime reference number for my insurance claim?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-interpreter",
+  "bn": "আমার দোভাষী লাগবে",
+  "roman": [
+   "interpreter",
+   "dobhashi"
+  ],
+  "situation": "Asking for an interpreter",
+  "missionIds": [
+   "police-legal",
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "I need an interpreter.",
+    "register": "casual"
+   },
+   {
+    "en": "Could I have a Bangla interpreter, please?",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to request a Bangla interpreter so I understand everything correctly.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-witness",
+  "bn": "আমি ঘটনাটা দেখেছি",
+  "roman": [
+   "witness",
+   "dekhechi",
+   "saw"
+  ],
+  "situation": "Giving a witness statement",
+  "missionIds": [
+   "police-legal"
+  ],
+  "variants": [
+   {
+    "en": "I saw it.",
+    "register": "casual"
+   },
+   {
+    "en": "I saw what happened. Can I give a statement?",
+    "register": "polite"
+   },
+   {
+    "en": "I witnessed the incident and I'm happy to give a statement.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-rights",
+  "bn": "আমার অধিকার কী?",
+  "roman": [
+   "odhikar",
+   "rights",
+   "legal"
+  ],
+  "situation": "Asking about your rights",
+  "missionIds": [
+   "police-legal"
+  ],
+  "variants": [
+   {
+    "en": "What are my rights?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you explain my rights here?",
+    "register": "polite"
+   },
+   {
+    "en": "Before I answer, could you explain my rights and whether I'm entitled to legal advice?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-lawyer",
+  "bn": "আইনজীবীর সাথে কথা বলতে চাই",
+  "roman": [
+   "lawyer",
+   "ainjibi"
+  ],
+  "situation": "Requesting a lawyer",
+  "missionIds": [
+   "police-legal"
+  ],
+  "variants": [
+   {
+    "en": "I want a lawyer.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to speak to a lawyer first.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd prefer not to say anything further until I've spoken to a solicitor.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-tenant-rights",
+  "bn": "চুক্তিতে এটা লেখা নেই",
+  "roman": [
+   "contract",
+   "tenant",
+   "rights"
+  ],
+  "situation": "Disputing a charge with a landlord",
+  "missionIds": [
+   "police-legal",
+   "settle-abroad"
+  ],
+  "variants": [
+   {
+    "en": "That's not in the contract.",
+    "register": "casual"
+   },
+   {
+    "en": "That charge isn't in our tenancy agreement.",
+    "register": "polite"
+   },
+   {
+    "en": "With respect, that deduction isn't permitted under our tenancy agreement.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-good-morning",
+  "bn": "শুভ সকাল",
+  "roman": [
+   "shuvo shokal",
+   "good morning"
+  ],
+  "situation": "Greeting in the morning",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "Morning!",
+    "register": "casual"
+   },
+   {
+    "en": "Good morning! How are you?",
+    "register": "polite"
+   },
+   {
+    "en": "Good morning; I hope you're well.",
+    "register": "formal"
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "pm-see-you",
+  "bn": "পরে দেখা হবে",
+  "roman": [
+   "pore dekha",
+   "see you",
+   "bye"
+  ],
+  "situation": "Saying goodbye",
+  "missionIds": [
+   "office",
+   "new-neighbours"
+  ],
+  "variants": [
+   {
+    "en": "See you!",
+    "register": "casual"
+   },
+   {
+    "en": "See you tomorrow!",
+    "register": "polite"
+   },
+   {
+    "en": "It was good to see you; until next time.",
+    "register": "formal"
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "pm-thank-you",
+  "bn": "অনেক ধন্যবাদ",
+  "roman": [
+   "dhonnobad",
+   "thank you"
+  ],
+  "situation": "Thanking someone",
+  "missionIds": [
+   "office",
+   "new-neighbours",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Thanks!",
+    "register": "casual"
+   },
+   {
+    "en": "Thank you so much.",
+    "register": "polite"
+   },
+   {
+    "en": "Thank you very much; I really appreciate it.",
+    "register": "formal"
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "pm-excuse-me",
+  "bn": "মাফ করবেন",
+  "roman": [
+   "maf korben",
+   "excuse me"
+  ],
+  "situation": "Getting someone's attention",
+  "missionIds": [
+   "going-abroad",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Excuse me!",
+    "register": "casual"
+   },
+   {
+    "en": "Excuse me, could you help me?",
+    "register": "polite"
+   },
+   {
+    "en": "Excuse me, sorry to bother you.",
+    "register": "formal"
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "pm-how-are-you",
+  "bn": "কেমন আছেন?",
+  "roman": [
+   "kemon achen",
+   "how are you"
+  ],
+  "situation": "Asking how someone is",
+  "missionIds": [
+   "new-neighbours",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "How are you?",
+    "register": "casual"
+   },
+   {
+    "en": "How are you doing?",
+    "register": "polite"
+   },
+   {
+    "en": "How have you been keeping?",
+    "register": "formal"
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "pm-what-time",
+  "bn": "কয়টা বাজে?",
+  "roman": [
+   "koyta baje",
+   "time"
+  ],
+  "situation": "Asking the time",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "What time is it?",
+    "register": "casual"
+   },
+   {
+    "en": "Excuse me, do you know what time it is?",
+    "register": "polite"
+   },
+   {
+    "en": "Sorry to bother you, do you have the time?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-take-photo",
+  "bn": "একটা ছবি তুলে দেবেন?",
+  "roman": [
+   "chobi tule",
+   "photo"
+  ],
+  "situation": "Asking someone to take a photo",
+  "missionIds": [
+   "airport-travel",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Photo, please?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you take a photo of us?",
+    "register": "polite"
+   },
+   {
+    "en": "Would you mind taking a photo of us, please?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-cash-only",
+  "bn": "শুধু নগদ?",
+  "roman": [
+   "cash only",
+   "nogod"
+  ],
+  "situation": "Asking about payment",
+  "missionIds": [
+   "going-abroad",
+   "airport-travel"
+  ],
+  "variants": [
+   {
+    "en": "Cash only?",
+    "register": "casual"
+   },
+   {
+    "en": "Do you only take cash?",
+    "register": "polite"
+   },
+   {
+    "en": "Do you accept cards, or is it cash only?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-near-here",
+  "bn": "কাছে কোনো ফার্মেসি আছে?",
+  "roman": [
+   "kache",
+   "near",
+   "pharmacy"
+  ],
+  "situation": "Finding a place nearby",
+  "missionIds": [
+   "going-abroad",
+   "doctor-visit"
+  ],
+  "variants": [
+   {
+    "en": "Pharmacy near here?",
+    "register": "casual"
+   },
+   {
+    "en": "Is there a pharmacy near here?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you tell me where the nearest pharmacy is?",
+    "register": "formal"
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "pm-recommend-place",
+  "bn": "দেখার মতো জায়গা কোনটা?",
+  "roman": [
+   "jayga",
+   "place",
+   "visit"
+  ],
+  "situation": "Asking for recommendations",
+  "missionIds": [
+   "airport-travel",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "What should I see?",
+    "register": "casual"
+   },
+   {
+    "en": "What places would you recommend visiting?",
+    "register": "polite"
+   },
+   {
+    "en": "If I only had a day, what would you say is a must-see?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-return-item",
+  "bn": "এটা ফেরত দিতে চাই",
+  "roman": [
+   "ferot",
+   "return",
+   "shop"
+  ],
+  "situation": "Returning an item",
+  "missionIds": [
+   "going-abroad",
+   "sales-pitch"
+  ],
+  "variants": [
+   {
+    "en": "I want to return this.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to return this; it doesn't fit.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to return this item; I have the receipt here.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-repair",
+  "bn": "মেরামত করতে কতদিন লাগবে?",
+  "roman": [
+   "meramot",
+   "repair",
+   "how long"
+  ],
+  "situation": "At a repair shop",
+  "missionIds": [
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "How long to fix it?",
+    "register": "casual"
+   },
+   {
+    "en": "How long will the repair take?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you give me an estimate of the cost and how long the repair will take?",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-cancel-subscription",
+  "bn": "সাবস্ক্রিপশন বাতিল করতে চাই",
+  "roman": [
+   "cancel",
+   "subscription",
+   "batil"
+  ],
+  "situation": "Cancelling a service",
+  "missionIds": [
+   "call-centre",
+   "settle-abroad"
+  ],
+  "variants": [
+   {
+    "en": "I want to cancel.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to cancel my subscription.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to cancel my subscription with effect from the end of this month.",
+    "register": "formal"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pm-overcharged",
+  "bn": "আমার কাছ থেকে বেশি টাকা নেওয়া হয়েছে",
+  "roman": [
+   "beshi taka",
+   "overcharged",
+   "bill"
+  ],
+  "situation": "Querying a bill",
+  "missionIds": [
+   "call-centre",
+   "settle-abroad"
+  ],
+  "variants": [
+   {
+    "en": "I was overcharged.",
+    "register": "casual"
+   },
+   {
+    "en": "I think I've been charged twice for this.",
+    "register": "polite"
+   },
+   {
+    "en": "I've noticed a duplicate charge on my statement and would like it refunded.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-speak-manager",
+  "bn": "ম্যানেজারের সাথে কথা বলতে চাই",
+  "roman": [
+   "manager",
+   "kotha"
+  ],
+  "situation": "Asking for a manager",
+  "missionIds": [
+   "call-centre",
+   "going-abroad"
+  ],
+  "variants": [
+   {
+    "en": "Can I speak to the manager?",
+    "register": "casual"
+   },
+   {
+    "en": "Could I speak to a manager, please?",
+    "register": "polite"
+   },
+   {
+    "en": "I'd appreciate it if I could speak to someone more senior about this.",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-in-writing",
+  "bn": "লিখিত নিশ্চয়তা চাই",
+  "roman": [
+   "likhito",
+   "confirm in writing"
+  ],
+  "situation": "Asking for written confirmation",
+  "missionIds": [
+   "call-centre",
+   "police-legal"
+  ],
+  "variants": [
+   {
+    "en": "Can you email that?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you confirm that in writing?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you send me written confirmation of what we've agreed?",
+    "register": "formal"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "pm-not-satisfied",
+  "bn": "সমাধানে সন্তুষ্ট নই",
+  "roman": [
+   "shontushto na",
+   "not satisfied"
+  ],
+  "situation": "Rejecting a weak solution",
+  "missionIds": [
+   "call-centre",
+   "sales-pitch"
+  ],
+  "variants": [
+   {
+    "en": "That's not good enough.",
+    "register": "casual"
+   },
+   {
+    "en": "I'm afraid that doesn't resolve the problem.",
+    "register": "polite"
+   },
+   {
+    "en": "I appreciate the offer, but it doesn't address the underlying issue.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-escalate-formal",
+  "bn": "আনুষ্ঠানিক অভিযোগ করব",
+  "roman": [
+   "formal complaint",
+   "ovijog"
+  ],
+  "situation": "Making a formal complaint",
+  "missionIds": [
+   "call-centre",
+   "police-legal"
+  ],
+  "variants": [
+   {
+    "en": "I'll complain formally.",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to make a formal complaint.",
+    "register": "polite"
+   },
+   {
+    "en": "If this isn't resolved within seven days, I'll escalate it to the ombudsman.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-flexible-working",
+  "bn": "নমনীয় সময়ে কাজ করতে চাই",
+  "roman": [
+   "flexible",
+   "shomoy",
+   "working hours"
+  ],
+  "situation": "Requesting flexible working",
+  "missionIds": [
+   "office",
+   "remote-job"
+  ],
+  "variants": [
+   {
+    "en": "Can I work flexible hours?",
+    "register": "casual"
+   },
+   {
+    "en": "I'd like to request flexible working hours.",
+    "register": "polite"
+   },
+   {
+    "en": "I'd like to submit a formal request for flexible working, starting at 8 and finishing at 4.",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-maternity",
+  "bn": "মাতৃত্বকালীন ছুটির নিয়ম জানতে চাই",
+  "roman": [
+   "maternity leave",
+   "chuti"
+  ],
+  "situation": "Asking about parental leave",
+  "missionIds": [
+   "office",
+   "settle-abroad"
+  ],
+  "variants": [
+   {
+    "en": "What's the leave policy?",
+    "register": "casual"
+   },
+   {
+    "en": "Could you explain the maternity leave policy?",
+    "register": "polite"
+   },
+   {
+    "en": "Could you walk me through the maternity leave entitlement and return-to-work options?",
+    "register": "formal"
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "pm-gravitas-thanks",
+  "bn": "আপনার অবদান অমূল্য",
+  "roman": [
+   "obodan",
+   "contribution",
+   "thanks"
+  ],
+  "situation": "Thanking someone formally",
+  "missionIds": [
+   "office",
+   "social-events"
+  ],
+  "variants": [
+   {
+    "en": "Your contribution has been invaluable.",
+    "register": "polite"
+   },
+   {
+    "en": "It's hard to overstate how much your contribution has meant to all of us.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pm-gracious-loss",
+  "bn": "আমরা হারলাম, তবে শিখলাম",
+  "roman": [
+   "harlam",
+   "lost",
+   "learnt"
+  ],
+  "situation": "Losing gracefully",
+  "missionIds": [
+   "office",
+   "sales-pitch"
+  ],
+  "variants": [
+   {
+    "en": "We didn't win this time, but we learnt a lot.",
+    "register": "polite"
+   },
+   {
+    "en": "We fell short this time, but the lessons will serve us well next round.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pm-firm-boundary",
+  "bn": "এটা আমি মেনে নেব না",
+  "roman": [
+   "mene nebo na",
+   "refuse",
+   "firm"
+  ],
+  "situation": "Holding a firm line",
+  "missionIds": [
+   "office",
+   "police-legal"
+  ],
+  "variants": [
+   {
+    "en": "That's not something I'm willing to accept.",
+    "register": "polite"
+   },
+   {
+    "en": "Let me be clear: that is a line I'm not prepared to cross.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pm-acknowledge-complexity",
+  "bn": "বিষয়টা যতটা মনে হয় তার চেয়ে জটিল",
+  "roman": [
+   "jotil",
+   "complex"
+  ],
+  "situation": "Acknowledging complexity",
+  "missionIds": [
+   "ielts-speaking",
+   "university-life"
+  ],
+  "variants": [
+   {
+    "en": "It's more complex than it first appears.",
+    "register": "polite"
+   },
+   {
+    "en": "The issue is considerably more nuanced than the headlines suggest.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "pm-wry-humour",
+  "bn": "সব প্ল্যান মাফিক হয়নি, বলাই বাহুল্য",
+  "roman": [
+   "plan",
+   "humour",
+   "wry"
+  ],
+  "situation": "Wry humour about a mishap",
+  "missionIds": [
+   "social-events",
+   "office"
+  ],
+  "variants": [
+   {
+    "en": "Needless to say, it didn't go to plan.",
+    "register": "polite"
+   },
+   {
+    "en": "Needless to say, things didn't unfold quite as the brochure promised.",
+    "register": "formal"
+   }
+  ],
+  "level": "C2"
+ }
+]

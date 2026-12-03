@@ -1,0 +1,754 @@
+[
+ {
+  "id": "vw-1",
+  "contrast": "v / w",
+  "a": "vest",
+  "b": "west",
+  "bnTip": "v: ওপরের দাঁত নিচের ঠোঁটে। w: দুই ঠোঁট গোল করে “উ”-এর মতো।",
+  "level": "A2"
+ },
+ {
+  "id": "vw-2",
+  "contrast": "v / w",
+  "a": "vine",
+  "b": "wine",
+  "bnTip": "v: ওপরের দাঁত নিচের ঠোঁটে। w: দুই ঠোঁট গোল করে “উ”-এর মতো।",
+  "level": "A2"
+ },
+ {
+  "id": "vw-3",
+  "contrast": "v / w",
+  "a": "vet",
+  "b": "wet",
+  "bnTip": "v: ওপরের দাঁত নিচের ঠোঁটে। w: দুই ঠোঁট গোল করে “উ”-এর মতো।",
+  "level": "A2"
+ },
+ {
+  "id": "ssh-1",
+  "contrast": "s / sh",
+  "a": "sip",
+  "b": "ship",
+  "bnTip": "s: হাসির মতো জিভ সামনে, “স”। sh: ঠোঁট একটু সামনে ঠেলে “শ”।",
+  "level": "A2"
+ },
+ {
+  "id": "ssh-2",
+  "contrast": "s / sh",
+  "a": "seat",
+  "b": "sheet",
+  "bnTip": "s: হাসির মতো জিভ সামনে, “স”। sh: ঠোঁট একটু সামনে ঠেলে “শ”।",
+  "level": "A2"
+ },
+ {
+  "id": "ssh-3",
+  "contrast": "s / sh",
+  "a": "sell",
+  "b": "shell",
+  "bnTip": "s: হাসির মতো জিভ সামনে, “স”। sh: ঠোঁট একটু সামনে ঠেলে “শ”।",
+  "level": "A2"
+ },
+ {
+  "id": "pf-1",
+  "contrast": "p / f",
+  "a": "pan",
+  "b": "fan",
+  "bnTip": "f বাংলা “ফ” নয়: ওপরের দাঁত নিচের ঠোঁটে রেখে বাতাস ছাড়ুন।",
+  "level": "A2"
+ },
+ {
+  "id": "pf-2",
+  "contrast": "p / f",
+  "a": "pull",
+  "b": "full",
+  "bnTip": "f বাংলা “ফ” নয়: ওপরের দাঁত নিচের ঠোঁটে রেখে বাতাস ছাড়ুন।",
+  "level": "A2"
+ },
+ {
+  "id": "tth-1",
+  "contrast": "t / th",
+  "a": "tin",
+  "b": "thin",
+  "bnTip": "th: জিভের ডগা দুই পাটি দাঁতের মাঝে রেখে বাতাস। বাংলা “থ” নয়।",
+  "level": "A2"
+ },
+ {
+  "id": "tth-2",
+  "contrast": "t / th",
+  "a": "tree",
+  "b": "three",
+  "bnTip": "th: জিভের ডগা দুই পাটি দাঁতের মাঝে রেখে বাতাস। বাংলা “থ” নয়।",
+  "level": "A2"
+ },
+ {
+  "id": "zj-1",
+  "contrast": "z / j",
+  "a": "zest",
+  "b": "jest",
+  "bnTip": "z: মৌমাছির গুনগুনের মতো “জ়”। j: বাংলা “জ”-এর কাছাকাছি।",
+  "level": "A2"
+ },
+ {
+  "id": "sp1",
+  "contrast": "v / w",
+  "a": "vary",
+  "b": "wary",
+  "bnTip": "v: ওপরের দাঁত নিচের ঠোঁটে। w: দুই ঠোঁট গোল করে “উ”-এর মতো।",
+  "level": "A2"
+ },
+ {
+  "id": "sp2",
+  "contrast": "v / w",
+  "a": "veil",
+  "b": "whale",
+  "bnTip": "v: ওপরের দাঁত নিচের ঠোঁটে। w: দুই ঠোঁট গোল করে “উ”-এর মতো।",
+  "level": "A2"
+ },
+ {
+  "id": "sp3",
+  "contrast": "v / w",
+  "a": "vile",
+  "b": "while",
+  "bnTip": "v: ওপরের দাঁত নিচের ঠোঁটে। w: দুই ঠোঁট গোল করে “উ”-এর মতো।",
+  "level": "A2"
+ },
+ {
+  "id": "sp4",
+  "contrast": "s / sh",
+  "a": "sort",
+  "b": "short",
+  "bnTip": "s: হাসির মতো জিভ সামনে, “স”। sh: ঠোঁট একটু সামনে ঠেলে “শ”।",
+  "level": "A2"
+ },
+ {
+  "id": "sp5",
+  "contrast": "s / sh",
+  "a": "sign",
+  "b": "shine",
+  "bnTip": "s: হাসির মতো জিভ সামনে, “স”। sh: ঠোঁট একটু সামনে ঠেলে “শ”।",
+  "level": "A2"
+ },
+ {
+  "id": "sp6",
+  "contrast": "s / sh",
+  "a": "save",
+  "b": "shave",
+  "bnTip": "s: হাসির মতো জিভ সামনে, “স”। sh: ঠোঁট একটু সামনে ঠেলে “শ”।",
+  "level": "A2"
+ },
+ {
+  "id": "sp7",
+  "contrast": "p / f",
+  "a": "pine",
+  "b": "fine",
+  "bnTip": "f বাংলা “ফ” নয়: ওপরের দাঁত নিচের ঠোঁটে রেখে বাতাস ছাড়ুন।",
+  "level": "A2"
+ },
+ {
+  "id": "sp8",
+  "contrast": "p / f",
+  "a": "past",
+  "b": "fast",
+  "bnTip": "f বাংলা “ফ” নয়: ওপরের দাঁত নিচের ঠোঁটে রেখে বাতাস ছাড়ুন।",
+  "level": "A2"
+ },
+ {
+  "id": "sp9",
+  "contrast": "p / f",
+  "a": "copy",
+  "b": "coffee",
+  "bnTip": "f বাংলা “ফ” নয়: ওপরের দাঁত নিচের ঠোঁটে রেখে বাতাস ছাড়ুন।",
+  "level": "A2"
+ },
+ {
+  "id": "sp10",
+  "contrast": "t / th",
+  "a": "tank",
+  "b": "thank",
+  "bnTip": "th: জিভের ডগা দুই পাটি দাঁতের মাঝে রেখে বাতাস। বাংলা “থ” নয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp11",
+  "contrast": "t / th",
+  "a": "tie",
+  "b": "thigh",
+  "bnTip": "th: জিভের ডগা দুই পাটি দাঁতের মাঝে রেখে বাতাস। বাংলা “থ” নয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp12",
+  "contrast": "t / th",
+  "a": "true",
+  "b": "through",
+  "bnTip": "th: জিভের ডগা দুই পাটি দাঁতের মাঝে রেখে বাতাস। বাংলা “থ” নয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp13",
+  "contrast": "d / th",
+  "a": "day",
+  "b": "they",
+  "bnTip": "voiced th (this, they): জিভ দাঁতের মাঝে, গলায় কম্পন। বাংলা “দ” নয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp14",
+  "contrast": "d / th",
+  "a": "den",
+  "b": "then",
+  "bnTip": "voiced th (this, they): জিভ দাঁতের মাঝে, গলায় কম্পন। বাংলা “দ” নয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp15",
+  "contrast": "d / th",
+  "a": "dare",
+  "b": "there",
+  "bnTip": "voiced th (this, they): জিভ দাঁতের মাঝে, গলায় কম্পন। বাংলা “দ” নয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp16",
+  "contrast": "z / j",
+  "a": "zinc",
+  "b": "jinx",
+  "bnTip": "z: মৌমাছির গুনগুনের মতো “জ়”। j: বাংলা “জ”-এর কাছাকাছি।",
+  "level": "B1"
+ },
+ {
+  "id": "sp17",
+  "contrast": "b / v",
+  "a": "berry",
+  "b": "very",
+  "bnTip": "b: দুই ঠোঁট বন্ধ করে খুলুন। v: ঠোঁট বন্ধ হয় না, দাঁত ঠোঁট ছোঁয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp18",
+  "contrast": "b / v",
+  "a": "ban",
+  "b": "van",
+  "bnTip": "b: দুই ঠোঁট বন্ধ করে খুলুন। v: ঠোঁট বন্ধ হয় না, দাঁত ঠোঁট ছোঁয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp19",
+  "contrast": "b / v",
+  "a": "best",
+  "b": "vest",
+  "bnTip": "b: দুই ঠোঁট বন্ধ করে খুলুন। v: ঠোঁট বন্ধ হয় না, দাঁত ঠোঁট ছোঁয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp20",
+  "contrast": "ee / i",
+  "a": "sheep",
+  "b": "ship",
+  "bnTip": "ee (sheep): লম্বা, ঠোঁট হাসির মতো ছড়ানো। i (ship): ছোট, ঢিলা।",
+  "level": "B1"
+ },
+ {
+  "id": "sp21",
+  "contrast": "ee / i",
+  "a": "leave",
+  "b": "live",
+  "bnTip": "ee (sheep): লম্বা, ঠোঁট হাসির মতো ছড়ানো। i (ship): ছোট, ঢিলা।",
+  "level": "B1"
+ },
+ {
+  "id": "sp22",
+  "contrast": "ee / i",
+  "a": "seat",
+  "b": "sit",
+  "bnTip": "ee (sheep): লম্বা, ঠোঁট হাসির মতো ছড়ানো। i (ship): ছোট, ঢিলা।",
+  "level": "B1"
+ },
+ {
+  "id": "sp23",
+  "contrast": "a / e",
+  "a": "bad",
+  "b": "bed",
+  "bnTip": "a (bad): মুখ বেশি খোলা, “অ্যা”। e (bed): মুখ কম খোলা, “এ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp24",
+  "contrast": "a / e",
+  "a": "man",
+  "b": "men",
+  "bnTip": "a (bad): মুখ বেশি খোলা, “অ্যা”। e (bed): মুখ কম খোলা, “এ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp25",
+  "contrast": "a / e",
+  "a": "sat",
+  "b": "set",
+  "bnTip": "a (bad): মুখ বেশি খোলা, “অ্যা”। e (bed): মুখ কম খোলা, “এ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp26",
+  "contrast": "l / r",
+  "a": "light",
+  "b": "right",
+  "bnTip": "l: জিভের ডগা ওপরের দাঁতের পেছনে ছুঁয়ে। r: জিভ কোথাও ছোঁয় না, পেছনে গুটানো।",
+  "level": "B1"
+ },
+ {
+  "id": "sp27",
+  "contrast": "l / r",
+  "a": "collect",
+  "b": "correct",
+  "bnTip": "l: জিভের ডগা ওপরের দাঁতের পেছনে ছুঁয়ে। r: জিভ কোথাও ছোঁয় না, পেছনে গুটানো।",
+  "level": "B1"
+ },
+ {
+  "id": "sp28",
+  "contrast": "l / r",
+  "a": "glass",
+  "b": "grass",
+  "bnTip": "l: জিভের ডগা ওপরের দাঁতের পেছনে ছুঁয়ে। r: জিভ কোথাও ছোঁয় না, পেছনে গুটানো।",
+  "level": "B1"
+ },
+ {
+  "id": "sp29",
+  "contrast": "l / r",
+  "a": "fly",
+  "b": "fry",
+  "bnTip": "l: জিভের ডগা ওপরের দাঁতের পেছনে ছুঁয়ে। r: জিভ কোথাও ছোঁয় না, পেছনে গুটানো।",
+  "level": "B1"
+ },
+ {
+  "id": "sp30",
+  "contrast": "oo / u",
+  "a": "pool",
+  "b": "pull",
+  "bnTip": "oo (pool): লম্বা, ঠোঁট গোল। u (pull): ছোট, ঢিলা ঠোঁট।",
+  "level": "B1"
+ },
+ {
+  "id": "sp31",
+  "contrast": "oo / u",
+  "a": "fool",
+  "b": "full",
+  "bnTip": "oo (pool): লম্বা, ঠোঁট গোল। u (pull): ছোট, ঢিলা ঠোঁট।",
+  "level": "B1"
+ },
+ {
+  "id": "sp32",
+  "contrast": "oo / u",
+  "a": "Luke",
+  "b": "look",
+  "bnTip": "oo (pool): লম্বা, ঠোঁট গোল। u (pull): ছোট, ঢিলা ঠোঁট।",
+  "level": "B1"
+ },
+ {
+  "id": "sp33",
+  "contrast": "o / u",
+  "a": "cot",
+  "b": "cut",
+  "bnTip": "o (cot): মুখ গোল করে খোলা। u (cut): মুখ আধখোলা, ঢিলা “আ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp34",
+  "contrast": "o / u",
+  "a": "shot",
+  "b": "shut",
+  "bnTip": "o (cot): মুখ গোল করে খোলা। u (cut): মুখ আধখোলা, ঢিলা “আ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp35",
+  "contrast": "o / u",
+  "a": "lock",
+  "b": "luck",
+  "bnTip": "o (cot): মুখ গোল করে খোলা। u (cut): মুখ আধখোলা, ঢিলা “আ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp36",
+  "contrast": "ar / a",
+  "a": "heart",
+  "b": "hat",
+  "bnTip": "ar (heart): লম্বা “আ”, ব্রিটিশে r উচ্চারিত হয় না। a (hat): ছোট “অ্যা”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp37",
+  "contrast": "ar / a",
+  "a": "cart",
+  "b": "cat",
+  "bnTip": "ar (heart): লম্বা “আ”, ব্রিটিশে r উচ্চারিত হয় না। a (hat): ছোট “অ্যা”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp38",
+  "contrast": "ar / a",
+  "a": "march",
+  "b": "match",
+  "bnTip": "ar (heart): লম্বা “আ”, ব্রিটিশে r উচ্চারিত হয় না। a (hat): ছোট “অ্যা”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp39",
+  "contrast": "ng / n",
+  "a": "sing",
+  "b": "sin",
+  "bnTip": "ng (sing): জিভের পেছন তালুতে, “ঙ”; শেষে g শোনাবেন না। n (sin): জিভের ডগা দাঁতের পেছনে।",
+  "level": "B1"
+ },
+ {
+  "id": "sp40",
+  "contrast": "ng / n",
+  "a": "thing",
+  "b": "thin",
+  "bnTip": "ng (sing): জিভের পেছন তালুতে, “ঙ”; শেষে g শোনাবেন না। n (sin): জিভের ডগা দাঁতের পেছনে।",
+  "level": "B1"
+ },
+ {
+  "id": "sp41",
+  "contrast": "ng / n",
+  "a": "rang",
+  "b": "ran",
+  "bnTip": "ng (sing): জিভের পেছন তালুতে, “ঙ”; শেষে g শোনাবেন না। n (sin): জিভের ডগা দাঁতের পেছনে।",
+  "level": "B1"
+ },
+ {
+  "id": "sp42",
+  "contrast": "ch / sh",
+  "a": "chip",
+  "b": "ship",
+  "bnTip": "ch (chip): “চ” কিন্তু বাতাসসহ। sh (ship): টানা “শ”, থামে না।",
+  "level": "B1"
+ },
+ {
+  "id": "sp43",
+  "contrast": "ch / sh",
+  "a": "cheap",
+  "b": "sheep",
+  "bnTip": "ch (chip): “চ” কিন্তু বাতাসসহ। sh (ship): টানা “শ”, থামে না।",
+  "level": "B1"
+ },
+ {
+  "id": "sp44",
+  "contrast": "ch / sh",
+  "a": "watch",
+  "b": "wash",
+  "bnTip": "ch (chip): “চ” কিন্তু বাতাসসহ। sh (ship): টানা “শ”, থামে না।",
+  "level": "B1"
+ },
+ {
+  "id": "sp45",
+  "contrast": "final g / k",
+  "a": "bag",
+  "b": "back",
+  "bnTip": "শব্দের শেষ ব্যঞ্জন স্পষ্ট বলুন: bag আর back আলাদা। বাংলায় শেষ ধ্বনি প্রায়ই গিলে ফেলি।",
+  "level": "B1"
+ },
+ {
+  "id": "sp46",
+  "contrast": "final d / t",
+  "a": "bed",
+  "b": "bet",
+  "bnTip": "শব্দের শেষ ব্যঞ্জন স্পষ্ট বলুন: bag আর back আলাদা। বাংলায় শেষ ধ্বনি প্রায়ই গিলে ফেলি।",
+  "level": "B1"
+ },
+ {
+  "id": "sp47",
+  "contrast": "final v / f",
+  "a": "leave",
+  "b": "leaf",
+  "bnTip": "শব্দের শেষ ব্যঞ্জন স্পষ্ট বলুন: bag আর back আলাদা। বাংলায় শেষ ধ্বনি প্রায়ই গিলে ফেলি।",
+  "level": "B1"
+ },
+ {
+  "id": "sp48",
+  "contrast": "v / w",
+  "a": "vest",
+  "b": "west",
+  "bnTip": "v: ওপরের দাঁত নিচের ঠোঁটে। w: দুই ঠোঁট গোল করে “উ”-এর মতো।",
+  "level": "B1"
+ },
+ {
+  "id": "sp49",
+  "contrast": "s / sh",
+  "a": "sell",
+  "b": "shell",
+  "bnTip": "s: হাসির মতো জিভ সামনে, “স”। sh: ঠোঁট একটু সামনে ঠেলে “শ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp50",
+  "contrast": "ee / i",
+  "a": "feel",
+  "b": "fill",
+  "bnTip": "ee (sheep): লম্বা, ঠোঁট হাসির মতো ছড়ানো। i (ship): ছোট, ঢিলা।",
+  "level": "B1"
+ },
+ {
+  "id": "sp51",
+  "contrast": "e / ai",
+  "a": "pen",
+  "b": "pain",
+  "bnTip": "e (pen): ছোট “এ”। ai (pain): “এই”, শেষে জিভ ওপরে ওঠে।",
+  "level": "B1"
+ },
+ {
+  "id": "sp52",
+  "contrast": "e / ai",
+  "a": "wet",
+  "b": "wait",
+  "bnTip": "e (pen): ছোট “এ”। ai (pain): “এই”, শেষে জিভ ওপরে ওঠে।",
+  "level": "B1"
+ },
+ {
+  "id": "sp53",
+  "contrast": "e / ai",
+  "a": "sell",
+  "b": "sail",
+  "bnTip": "e (pen): ছোট “এ”। ai (pain): “এই”, শেষে জিভ ওপরে ওঠে।",
+  "level": "B1"
+ },
+ {
+  "id": "sp54",
+  "contrast": "o / ou",
+  "a": "cost",
+  "b": "coast",
+  "bnTip": "o (cost): ছোট গোল “অ”। ou (coast): “ওউ”, ঠোঁট গোল হতে হতে শেষ হয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp55",
+  "contrast": "o / ou",
+  "a": "not",
+  "b": "note",
+  "bnTip": "o (cost): ছোট গোল “অ”। ou (coast): “ওউ”, ঠোঁট গোল হতে হতে শেষ হয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp56",
+  "contrast": "o / ou",
+  "a": "rod",
+  "b": "road",
+  "bnTip": "o (cost): ছোট গোল “অ”। ou (coast): “ওউ”, ঠোঁট গোল হতে হতে শেষ হয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp57",
+  "contrast": "er / ar",
+  "a": "fur",
+  "b": "far",
+  "bnTip": "er (fur, bird): ঠোঁট ঢিলা, মাঝের “আ-অ”। ar (far): মুখ বড় করে খোলা লম্বা “আ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp58",
+  "contrast": "er / ar",
+  "a": "heard",
+  "b": "hard",
+  "bnTip": "er (fur, bird): ঠোঁট ঢিলা, মাঝের “আ-অ”। ar (far): মুখ বড় করে খোলা লম্বা “আ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp59",
+  "contrast": "er / ar",
+  "a": "firm",
+  "b": "farm",
+  "bnTip": "er (fur, bird): ঠোঁট ঢিলা, মাঝের “আ-অ”। ar (far): মুখ বড় করে খোলা লম্বা “আ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp60",
+  "contrast": "s / z",
+  "a": "price",
+  "b": "prize",
+  "bnTip": "শেষের s (price): শুধু বাতাস। z (prize): গলায় কম্পন, “জ়”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp61",
+  "contrast": "s / z",
+  "a": "bus",
+  "b": "buzz",
+  "bnTip": "শেষের s (price): শুধু বাতাস। z (prize): গলায় কম্পন, “জ়”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp62",
+  "contrast": "s / z",
+  "a": "place",
+  "b": "plays",
+  "bnTip": "শেষের s (price): শুধু বাতাস। z (prize): গলায় কম্পন, “জ়”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp63",
+  "contrast": "j / y",
+  "a": "jet",
+  "b": "yet",
+  "bnTip": "j (jet): “জ”। y (yet): “ইয়”, জিভ কোথাও ঠেকে না।",
+  "level": "B1"
+ },
+ {
+  "id": "sp64",
+  "contrast": "j / y",
+  "a": "jam",
+  "b": "yam",
+  "bnTip": "j (jet): “জ”। y (yet): “ইয়”, জিভ কোথাও ঠেকে না।",
+  "level": "B1"
+ },
+ {
+  "id": "sp65",
+  "contrast": "j / y",
+  "a": "joke",
+  "b": "yolk",
+  "bnTip": "j (jet): “জ”। y (yet): “ইয়”, জিভ কোথাও ঠেকে না।",
+  "level": "B1"
+ },
+ {
+  "id": "sp66",
+  "contrast": "h / no h",
+  "a": "heat",
+  "b": "eat",
+  "bnTip": "h: হালকা বাতাস ছাড়ুন (heat)। h না থাকলে সরাসরি স্বর (eat)। বাড়তি h বা h বাদ দেওয়া, দুটোই ভুল।",
+  "level": "B1"
+ },
+ {
+  "id": "sp67",
+  "contrast": "h / no h",
+  "a": "hair",
+  "b": "air",
+  "bnTip": "h: হালকা বাতাস ছাড়ুন (heat)। h না থাকলে সরাসরি স্বর (eat)। বাড়তি h বা h বাদ দেওয়া, দুটোই ভুল।",
+  "level": "B1"
+ },
+ {
+  "id": "sp68",
+  "contrast": "h / no h",
+  "a": "hold",
+  "b": "old",
+  "bnTip": "h: হালকা বাতাস ছাড়ুন (heat)। h না থাকলে সরাসরি স্বর (eat)। বাড়তি h বা h বাদ দেওয়া, দুটোই ভুল।",
+  "level": "B1"
+ },
+ {
+  "id": "sp69",
+  "contrast": "p / b",
+  "a": "pack",
+  "b": "back",
+  "bnTip": "p: ঠোঁট খুলে বাতাসের ঝাপটা, গলা চুপ। b: গলায় কম্পন, বাতাস কম।",
+  "level": "B1"
+ },
+ {
+  "id": "sp70",
+  "contrast": "p / b",
+  "a": "pin",
+  "b": "bin",
+  "bnTip": "p: ঠোঁট খুলে বাতাসের ঝাপটা, গলা চুপ। b: গলায় কম্পন, বাতাস কম।",
+  "level": "B1"
+ },
+ {
+  "id": "sp71",
+  "contrast": "p / b",
+  "a": "cap",
+  "b": "cab",
+  "bnTip": "p: ঠোঁট খুলে বাতাসের ঝাপটা, গলা চুপ। b: গলায় কম্পন, বাতাস কম।",
+  "level": "B1"
+ },
+ {
+  "id": "sp72",
+  "contrast": "k / g",
+  "a": "coat",
+  "b": "goat",
+  "bnTip": "k: বাতাসের ঝাপটা, গলা চুপ। g: গলায় কম্পন।",
+  "level": "B1"
+ },
+ {
+  "id": "sp73",
+  "contrast": "k / g",
+  "a": "cold",
+  "b": "gold",
+  "bnTip": "k: বাতাসের ঝাপটা, গলা চুপ। g: গলায় কম্পন।",
+  "level": "B1"
+ },
+ {
+  "id": "sp74",
+  "contrast": "k / g",
+  "a": "back",
+  "b": "bag",
+  "bnTip": "k: বাতাসের ঝাপটা, গলা চুপ। g: গলায় কম্পন।",
+  "level": "B1"
+ },
+ {
+  "id": "sp75",
+  "contrast": "t / d",
+  "a": "try",
+  "b": "dry",
+  "bnTip": "t, d: জিভের ডগা দাঁতের পেছনের মাড়িতে, বাংলা “ট/ড”-এর মতো উল্টে নয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp76",
+  "contrast": "t / d",
+  "a": "town",
+  "b": "down",
+  "bnTip": "t, d: জিভের ডগা দাঁতের পেছনের মাড়িতে, বাংলা “ট/ড”-এর মতো উল্টে নয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp77",
+  "contrast": "t / d",
+  "a": "write",
+  "b": "ride",
+  "bnTip": "t, d: জিভের ডগা দাঁতের পেছনের মাড়িতে, বাংলা “ট/ড”-এর মতো উল্টে নয়।",
+  "level": "B1"
+ },
+ {
+  "id": "sp78",
+  "contrast": "ch / j",
+  "a": "cheap",
+  "b": "jeep",
+  "bnTip": "ch (cheap): বাতাসসহ “চ”, গলা চুপ। j (jeep): গলায় কম্পন, “জ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp79",
+  "contrast": "ch / j",
+  "a": "choke",
+  "b": "joke",
+  "bnTip": "ch (cheap): বাতাসসহ “চ”, গলা চুপ। j (jeep): গলায় কম্পন, “জ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp80",
+  "contrast": "ch / j",
+  "a": "rich",
+  "b": "ridge",
+  "bnTip": "ch (cheap): বাতাসসহ “চ”, গলা চুপ। j (jeep): গলায় কম্পন, “জ”।",
+  "level": "B1"
+ },
+ {
+  "id": "sp81",
+  "contrast": "f / v",
+  "a": "fan",
+  "b": "van",
+  "bnTip": "f: বাতাস, গলা চুপ। v: একই ঠোঁট-দাঁত, কিন্তু গলায় কম্পন।",
+  "level": "B1"
+ },
+ {
+  "id": "sp82",
+  "contrast": "f / v",
+  "a": "fine",
+  "b": "vine",
+  "bnTip": "f: বাতাস, গলা চুপ। v: একই ঠোঁট-দাঁত, কিন্তু গলায় কম্পন।",
+  "level": "B1"
+ },
+ {
+  "id": "sp83",
+  "contrast": "f / v",
+  "a": "safe",
+  "b": "save",
+  "bnTip": "f: বাতাস, গলা চুপ। v: একই ঠোঁট-দাঁত, কিন্তু গলায় কম্পন।",
+  "level": "B1"
+ }
+]

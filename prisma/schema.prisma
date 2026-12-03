@@ -119,6 +119,19 @@ enum GrammarExerciseType {
   TRANSLATE_BN_TO_EN
 }
 
+/// Learning content that is stored as a JSON document and edited from the admin panel.
+enum ContentType {
+  MISSION
+  PHRASE
+  REHEARSAL
+  FIX
+  STORY
+  STORY_SERIES
+  SOUND_PAIR
+  GRAMMAR_LESSON
+  PLACEMENT
+}
+
 enum ImportStatus {
   PENDING
   RUNNING
@@ -213,6 +226,9 @@ model Word {
   frequencyRank       Int?          @map("frequency_rank")
   /// Common mistakes Bangla speakers make with this word (rule-curated note).
   bnLearnerNote       String?       @map("bn_learner_note")
+  /// Extra learner-facing fields used by the web app: stress, chunks, memory hook, sound trap,
+  /// look-alikes, the story sentence it was first met in, and example answers for gap-fill.
+  extra               Json?
   status              ContentStatus @default(DRAFT)
   createdAt           DateTime      @default(now()) @map("created_at")
   updatedAt           DateTime      @updatedAt @map("updated_at")
@@ -557,4 +573,29 @@ model ContentImport {
 
   @@index([kind, createdAt])
   @@map("content_imports")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Life content (missions, phrases, practice calls, stories…), edited in the admin panel
+// ─────────────────────────────────────────────────────────────────────────────
+
+/// One piece of learning content. `data` holds the full document in the shape the web app
+/// renders; its structure is validated per `type` in code (see modules/content/content.schemas.ts).
+model ContentItem {
+  id        String        @id @default(cuid())
+  type      ContentType
+  /// Stable id used by the app and in links, e.g. "hr-interview" or "office-3".
+  slug      String        @db.VarChar(160)
+  /// Short label for lists in the admin panel.
+  title     String        @db.VarChar(300)
+  level     CefrLevel?
+  position  Int           @default(0)
+  data      Json
+  status    ContentStatus @default(PUBLISHED)
+  createdAt DateTime      @default(now()) @map("created_at")
+  updatedAt DateTime      @updatedAt @map("updated_at")
+
+  @@unique([type, slug])
+  @@index([type, status, level, position])
+  @@map("content_items")
 }

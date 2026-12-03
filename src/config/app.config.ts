@@ -16,6 +16,7 @@ export const appConfig = registerAs('app', () => {
     logLevel: env.LOG_LEVEL,
     bodySizeLimit: env.BODY_SIZE_LIMIT,
     throttle: { ttl: env.THROTTLE_TTL_MS, limit: env.THROTTLE_LIMIT },
+    adminApiKey: env.ADMIN_API_KEY,
   };
 });
 

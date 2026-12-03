@@ -1,0 +1,394 @@
+[
+ {
+  "id": "g1",
+  "slug": "present-simple-vs-continuous",
+  "title": "I work vs I am working",
+  "bnTitle": "সাধারণ বর্তমান বনাম চলমান বর্তমান",
+  "level": "A2"
+ },
+ {
+  "id": "g2",
+  "slug": "questions-word-order",
+  "title": "Word order in questions",
+  "bnTitle": "প্রশ্নে শব্দের ক্রম",
+  "level": "A2"
+ },
+ {
+  "id": "g3",
+  "slug": "articles",
+  "title": "A, an and the",
+  "bnTitle": "আর্টিকেল: কখন কোনটা",
+  "level": "A2"
+ },
+ {
+  "id": "g4",
+  "slug": "present-perfect",
+  "title": "I have done vs I did",
+  "bnTitle": "প্রেজেন্ট পারফেক্ট",
+  "level": "B1"
+ },
+ {
+  "id": "g5",
+  "slug": "polite-requests",
+  "title": "Could you… / Would you mind…",
+  "bnTitle": "ভদ্রভাবে অনুরোধ",
+  "level": "B1"
+ },
+ {
+  "id": "g6",
+  "slug": "prepositions-time",
+  "title": "In, on and at for time",
+  "bnTitle": "সময়ের প্রিপোজিশন",
+  "level": "A2"
+ },
+ {
+  "id": "g7",
+  "slug": "conditionals",
+  "title": "If I had… I would…",
+  "bnTitle": "শর্তসাপেক্ষ বাক্য",
+  "level": "B2"
+ },
+ {
+  "id": "g8",
+  "slug": "reported-speech",
+  "title": "He said that…",
+  "bnTitle": "পরোক্ষ উক্তি",
+  "level": "B2"
+ },
+ {
+  "id": "gm1",
+  "slug": "be-verb",
+  "title": "I am, you are, he is",
+  "bnTitle": "am, is, are কখন",
+  "level": "A1"
+ },
+ {
+  "id": "gm2",
+  "slug": "plurals-uncountable",
+  "title": "Information, advice, furniture",
+  "bnTitle": "যেসব শব্দ গোনা যায় না",
+  "level": "A2"
+ },
+ {
+  "id": "gm3",
+  "slug": "do-does-questions",
+  "title": "Do you…? Does she…?",
+  "bnTitle": "do/does দিয়ে প্রশ্ন",
+  "level": "A1"
+ },
+ {
+  "id": "gm4",
+  "slug": "past-simple",
+  "title": "I went, I saw, I did",
+  "bnTitle": "সাধারণ অতীত",
+  "level": "A2"
+ },
+ {
+  "id": "gm5",
+  "slug": "past-continuous",
+  "title": "I was working when…",
+  "bnTitle": "চলমান অতীত",
+  "level": "B1"
+ },
+ {
+  "id": "gm6",
+  "slug": "future-will-going-to",
+  "title": "I'll vs I'm going to",
+  "bnTitle": "ভবিষ্যৎ: will না going to",
+  "level": "A2"
+ },
+ {
+  "id": "gm7",
+  "slug": "present-perfect-since-for",
+  "title": "Since vs for",
+  "bnTitle": "since আর for",
+  "level": "B1"
+ },
+ {
+  "id": "gm8",
+  "slug": "modals-ability",
+  "title": "Can, could, be able to",
+  "bnTitle": "পারা বোঝানো",
+  "level": "A2"
+ },
+ {
+  "id": "gm9",
+  "slug": "modals-advice",
+  "title": "Should, ought to, had better",
+  "bnTitle": "পরামর্শ দেওয়া",
+  "level": "B1"
+ },
+ {
+  "id": "gm10",
+  "slug": "comparatives",
+  "title": "Bigger, more expensive, better",
+  "bnTitle": "তুলনা করা",
+  "level": "A2"
+ },
+ {
+  "id": "gm11",
+  "slug": "superlatives",
+  "title": "The biggest, the best",
+  "bnTitle": "সবচেয়ে বোঝানো",
+  "level": "A2"
+ },
+ {
+  "id": "gm12",
+  "slug": "prepositions-place",
+  "title": "In, on, at for places",
+  "bnTitle": "জায়গার প্রিপোজিশন",
+  "level": "A2"
+ },
+ {
+  "id": "gm13",
+  "slug": "gerund-infinitive",
+  "title": "I enjoy reading / I want to read",
+  "bnTitle": "-ing না to",
+  "level": "B1"
+ },
+ {
+  "id": "gm14",
+  "slug": "passive-voice",
+  "title": "It was built in 1971",
+  "bnTitle": "কর্মবাচ্য",
+  "level": "B1"
+ },
+ {
+  "id": "gm15",
+  "slug": "relative-clauses",
+  "title": "The man who called…",
+  "bnTitle": "who, which, that",
+  "level": "B1"
+ },
+ {
+  "id": "gm16",
+  "slug": "linking-words",
+  "title": "However, although, because",
+  "bnTitle": "বাক্য জোড়ার শব্দ",
+  "level": "B1"
+ },
+ {
+  "id": "gm17",
+  "slug": "question-tags",
+  "title": "It's cold, isn't it?",
+  "bnTitle": "প্রশ্নের লেজ",
+  "level": "B2"
+ },
+ {
+  "id": "gm18",
+  "slug": "indirect-questions",
+  "title": "Could you tell me where…?",
+  "bnTitle": "ভদ্রভাবে প্রশ্ন",
+  "level": "B2"
+ },
+ {
+  "id": "gm19",
+  "slug": "used-to",
+  "title": "I used to live in Khulna",
+  "bnTitle": "আগে করতাম",
+  "level": "B1"
+ },
+ {
+  "id": "gm20",
+  "slug": "phrasal-verbs-work",
+  "title": "Follow up, set up, carry on",
+  "bnTitle": "অফিসের ফ্রেজাল ভার্ব",
+  "level": "B2"
+ },
+ {
+  "id": "gm21",
+  "slug": "second-conditional",
+  "title": "If I had more time, I would…",
+  "bnTitle": "কাল্পনিক শর্ত",
+  "level": "B2"
+ },
+ {
+  "id": "gm22",
+  "slug": "third-conditional",
+  "title": "If I had known, I would have…",
+  "bnTitle": "অতীতের আফসোস",
+  "level": "C1"
+ },
+ {
+  "id": "gl1",
+  "slug": "narrative-tenses",
+  "title": "Telling a story in the past",
+  "bnTitle": "গল্প বলার কাল",
+  "level": "B2"
+ },
+ {
+  "id": "gl2",
+  "slug": "future-continuous-perfect",
+  "title": "I'll be working / I'll have finished",
+  "bnTitle": "ভবিষ্যতের চলমান ও পূর্ণ কাল",
+  "level": "B2"
+ },
+ {
+  "id": "gl3",
+  "slug": "modal-perfects",
+  "title": "Must have, should have, could have",
+  "bnTitle": "অতীত নিয়ে অনুমান ও আফসোস",
+  "level": "B2"
+ },
+ {
+  "id": "gl4",
+  "slug": "wish-if-only",
+  "title": "I wish / If only",
+  "bnTitle": "ইচ্ছা ও আফসোস",
+  "level": "B2"
+ },
+ {
+  "id": "gl5",
+  "slug": "causative",
+  "title": "I had my hair cut",
+  "bnTitle": "অন্যকে দিয়ে করানো",
+  "level": "B2"
+ },
+ {
+  "id": "gl6",
+  "slug": "so-such-too-enough",
+  "title": "So, such, too, enough",
+  "bnTitle": "মাত্রা বোঝানো",
+  "level": "B2"
+ },
+ {
+  "id": "gl7",
+  "slug": "quantifiers",
+  "title": "Few, a few, little, a little",
+  "bnTitle": "পরিমাণের সূক্ষ্মতা",
+  "level": "B2"
+ },
+ {
+  "id": "gl8",
+  "slug": "dependent-prepositions",
+  "title": "Interested in, good at, depend on",
+  "bnTitle": "নির্দিষ্ট প্রিপোজিশন",
+  "level": "B2"
+ },
+ {
+  "id": "gl9",
+  "slug": "reporting-verbs",
+  "title": "She advised me to… / He denied…",
+  "bnTitle": "উদ্ধৃতির ক্রিয়ার কাঠামো",
+  "level": "C1"
+ },
+ {
+  "id": "gl10",
+  "slug": "participle-clauses",
+  "title": "Having finished, she left",
+  "bnTitle": "পার্টিসিপল দিয়ে বাক্য ছোট করা",
+  "level": "C1"
+ },
+ {
+  "id": "gl11",
+  "slug": "advanced-passive",
+  "title": "It is said that… / He is believed to…",
+  "bnTitle": "নৈর্ব্যক্তিক কর্মবাচ্য",
+  "level": "C1"
+ },
+ {
+  "id": "gl12",
+  "slug": "mixed-conditionals",
+  "title": "If I had studied, I would be…",
+  "bnTitle": "মিশ্র শর্ত",
+  "level": "C1"
+ },
+ {
+  "id": "gl13",
+  "slug": "inversion",
+  "title": "Never have I seen… / Not only…",
+  "bnTitle": "জোর দিতে উল্টো ক্রম",
+  "level": "C1"
+ },
+ {
+  "id": "gl14",
+  "slug": "cleft-sentences",
+  "title": "What I need is… / It was Rafi who…",
+  "bnTitle": "জোর দেওয়ার বাক্য",
+  "level": "C1"
+ },
+ {
+  "id": "gl15",
+  "slug": "unreal-past",
+  "title": "It's time we… / I'd rather you…",
+  "bnTitle": "অবাস্তব অতীত কাল",
+  "level": "C1"
+ },
+ {
+  "id": "gl16",
+  "slug": "subjunctive",
+  "title": "I suggest that he be…",
+  "bnTitle": "আনুষ্ঠানিক সাবজাংটিভ",
+  "level": "C1"
+ },
+ {
+  "id": "gl17",
+  "slug": "discourse-markers",
+  "title": "Furthermore, nevertheless, in contrast",
+  "bnTitle": "যুক্তির সংযোজক",
+  "level": "C1"
+ },
+ {
+  "id": "gl18",
+  "slug": "hedging-language",
+  "title": "It seems that… / tends to…",
+  "bnTitle": "দাবি নরম করা",
+  "level": "C1"
+ },
+ {
+  "id": "gl19",
+  "slug": "nominalisation",
+  "title": "The decision, the reduction",
+  "bnTitle": "বিশেষ্যকরণ",
+  "level": "C1"
+ },
+ {
+  "id": "gl20",
+  "slug": "articles-advanced",
+  "title": "The rich, a Mr Khan, the 1990s",
+  "bnTitle": "আর্টিকেলের সূক্ষ্ম নিয়ম",
+  "level": "C1"
+ },
+ {
+  "id": "gl21",
+  "slug": "ellipsis-substitution",
+  "title": "So do I / I hope so / I'd love to",
+  "bnTitle": "পুনরাবৃত্তি এড়ানো",
+  "level": "C1"
+ },
+ {
+  "id": "gl22",
+  "slug": "fronting",
+  "title": "This I cannot accept",
+  "bnTitle": "সামনে এনে জোর দেওয়া",
+  "level": "C2"
+ },
+ {
+  "id": "gl23",
+  "slug": "verb-patterns-advanced",
+  "title": "Remember doing vs remember to do",
+  "bnTitle": "অর্থ বদলানো ক্রিয়ার ধরন",
+  "level": "C2"
+ },
+ {
+  "id": "gl24",
+  "slug": "collocations",
+  "title": "Make a decision, heavy rain",
+  "bnTitle": "শব্দজোড়ের স্বাভাবিকতা",
+  "level": "C2"
+ },
+ {
+  "id": "gl25",
+  "slug": "word-formation",
+  "title": "Happy, unhappiness, happily",
+  "bnTitle": "শব্দ গঠন",
+  "level": "C2"
+ },
+ {
+  "id": "gl26",
+  "slug": "register-formality",
+  "title": "Get vs obtain, ask vs inquire",
+  "bnTitle": "আনুষ্ঠানিকতার মাত্রা",
+  "level": "C2"
+ }
+]
