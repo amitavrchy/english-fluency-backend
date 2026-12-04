@@ -1,0 +1,4302 @@
+[
+ {
+  "slug": "be-verb",
+  "title": "I am, you are, he is",
+  "bnTitle": "am, is, are কখন",
+  "level": "A1",
+  "intro": "বাংলায় “আমি ছাত্র” বলতে ক্রিয়া লাগে না, কিন্তু ইংরেজিতে am/is/are লাগবেই। এটা বাদ দেওয়া সবচেয়ে প্রচলিত ভুল।",
+  "rules": [
+   {
+    "en": "I → am; he, she, it → is; you, we, they → are",
+    "bn": "আমি = am; সে/এটা = is; তুমি/আমরা/তারা = are"
+   },
+   {
+    "en": "Use be before nouns, adjectives and places",
+    "bn": "পরিচয়, অবস্থা বা জায়গা বোঝাতে be লাগে"
+   },
+   {
+    "en": "Negative: add not (isn't, aren't, I'm not)",
+    "bn": "না বোঝাতে not; “I amn't” হয় না"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I am a student.",
+    "bn": "আমি একজন ছাত্র।"
+   },
+   {
+    "en": "She is tired today.",
+    "bn": "সে আজ ক্লান্ত।"
+   },
+   {
+    "en": "They are at the office.",
+    "bn": "তারা অফিসে আছে।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He a doctor.",
+    "right": "He is a doctor.",
+    "bnWhy": "বাংলার মতো ক্রিয়া বাদ দেওয়া যাবে না।"
+   },
+   {
+    "wrong": "I am agree.",
+    "right": "I agree.",
+    "bnWhy": "agree নিজেই ক্রিয়া; সাথে am লাগে না।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "My parents ___ in Sylhet.",
+    "options": [
+     "is",
+     "are",
+     "am"
+    ],
+    "answer": "are"
+   },
+   {
+    "prompt": "The meeting ___ at ten.",
+    "options": [
+     "are",
+     "is",
+     "am"
+    ],
+    "answer": "is"
+   },
+   {
+    "prompt": "I ___ not hungry.",
+    "options": [
+     "is",
+     "am",
+     "are"
+    ],
+    "answer": "am"
+   }
+  ]
+ },
+ {
+  "slug": "do-does-questions",
+  "title": "Do you…? Does she…?",
+  "bnTitle": "do/does দিয়ে প্রশ্ন",
+  "level": "A1",
+  "intro": "বাংলায় প্রশ্ন বানাতে শুধু সুর বদলাই। ইংরেজিতে সাধারণ বর্তমানে do/does সামনে আনতে হয়।",
+  "rules": [
+   {
+    "en": "Do + I/you/we/they + base verb?",
+    "bn": "আমি/তুমি/আমরা/তারা হলে do"
+   },
+   {
+    "en": "Does + he/she/it + base verb (no -s)?",
+    "bn": "সে/এটা হলে does, আর ক্রিয়ায় -s থাকবে না"
+   },
+   {
+    "en": "Short answers: Yes, I do. / No, she doesn't.",
+    "bn": "ছোট উত্তরে do/does ফিরে আসে"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Do you work on Saturdays?",
+    "bn": "আপনি কি শনিবারে কাজ করেন?"
+   },
+   {
+    "en": "Does she speak English?",
+    "bn": "সে কি ইংরেজি বলে?"
+   },
+   {
+    "en": "Where does he live?",
+    "bn": "সে কোথায় থাকে?"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Does she speaks English?",
+    "right": "Does she speak English?",
+    "bnWhy": "does থাকলে ক্রিয়ায় আর -s নয়।"
+   },
+   {
+    "wrong": "You like tea?",
+    "right": "Do you like tea?",
+    "bnWhy": "আনুষ্ঠানিক প্রশ্নে do লাগবে।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "___ your brother live in Dhaka?",
+    "options": [
+     "Do",
+     "Does",
+     "Is"
+    ],
+    "answer": "Does"
+   },
+   {
+    "prompt": "Does the shop ___ at nine?",
+    "options": [
+     "opens",
+     "open",
+     "opening"
+    ],
+    "answer": "open"
+   },
+   {
+    "prompt": "Where ___ you study?",
+    "options": [
+     "does",
+     "do",
+     "are"
+    ],
+    "answer": "do"
+   }
+  ]
+ },
+ {
+  "slug": "present-simple-vs-continuous",
+  "title": "I work vs I am working",
+  "bnTitle": "সাধারণ বর্তমান বনাম চলমান বর্তমান",
+  "level": "A2",
+  "intro": "অভ্যাস না এখনকার কাজ? বাংলায় “করি” আর “করছি” আলাদা, ইংরেজিতেও তাই, কিন্তু কিছু ক্রিয়া কখনো -ing নেয় না।",
+  "rules": [
+   {
+    "en": "Present simple for habits, routines and facts",
+    "bn": "অভ্যাস, রুটিন আর চিরসত্য"
+   },
+   {
+    "en": "Present continuous for now and temporary situations",
+    "bn": "এই মুহূর্তে বা সাময়িকভাবে চলছে"
+   },
+   {
+    "en": "State verbs (know, want, like, need) rarely take -ing",
+    "bn": "জানা, চাওয়া, পছন্দ: এগুলো সাধারণত -ing নেয় না"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I work in a bank.",
+    "bn": "আমি ব্যাংকে কাজ করি।"
+   },
+   {
+    "en": "I'm working from home this week.",
+    "bn": "এই সপ্তাহে বাসা থেকে কাজ করছি।"
+   },
+   {
+    "en": "Water boils at 100 degrees.",
+    "bn": "পানি ১০০ ডিগ্রিতে ফোটে।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I am knowing the answer.",
+    "right": "I know the answer.",
+    "bnWhy": "know অবস্থাবাচক; -ing হয় না।"
+   },
+   {
+    "wrong": "She is going to office every day.",
+    "right": "She goes to the office every day.",
+    "bnWhy": "প্রতিদিন = অভ্যাস = present simple।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "Listen! Someone ___ at the door.",
+    "options": [
+     "knocks",
+     "is knocking",
+     "knock"
+    ],
+    "answer": "is knocking"
+   },
+   {
+    "prompt": "I ___ coffee every morning.",
+    "options": [
+     "am drinking",
+     "drink",
+     "drinks"
+    ],
+    "answer": "drink"
+   },
+   {
+    "prompt": "I ___ what you mean.",
+    "options": [
+     "understand",
+     "am understanding",
+     "understanding"
+    ],
+    "answer": "understand"
+   }
+  ]
+ },
+ {
+  "slug": "questions-word-order",
+  "title": "Word order in questions",
+  "bnTitle": "প্রশ্নে শব্দের ক্রম",
+  "level": "A2",
+  "intro": "বাংলায় প্রশ্নশব্দ বাক্যের যেকোনো জায়গায় বসে। ইংরেজিতে ক্রম নির্দিষ্ট: প্রশ্নশব্দ, সহায়ক ক্রিয়া, কর্তা, মূল ক্রিয়া।",
+  "rules": [
+   {
+    "en": "Question word + auxiliary + subject + verb",
+    "bn": "Wh-word → সাহায্যকারী ক্রিয়া → কর্তা → মূল ক্রিয়া"
+   },
+   {
+    "en": "With be: question word + be + subject",
+    "bn": "be থাকলে সরাসরি উল্টে দাও"
+   },
+   {
+    "en": "Subject questions need no do: Who called?",
+    "bn": "কর্তা নিজেই প্রশ্ন হলে do লাগে না"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Where do you work?",
+    "bn": "আপনি কোথায় কাজ করেন?"
+   },
+   {
+    "en": "What time is the meeting?",
+    "bn": "মিটিং কয়টায়?"
+   },
+   {
+    "en": "Who sent this email?",
+    "bn": "এই ইমেইল কে পাঠিয়েছে?"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Where you are going?",
+    "right": "Where are you going?",
+    "bnWhy": "are কর্তার আগে বসবে।"
+   },
+   {
+    "wrong": "What you said?",
+    "right": "What did you say?",
+    "bnWhy": "অতীতে did লাগবে, ক্রিয়া মূল রূপে।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "How long ___ you lived here?",
+    "options": [
+     "did",
+     "have",
+     "are"
+    ],
+    "answer": "have"
+   },
+   {
+    "prompt": "Why ___ late yesterday?",
+    "options": [
+     "you were",
+     "were you",
+     "did you"
+    ],
+    "answer": "were you"
+   },
+   {
+    "prompt": "Who ___ the window?",
+    "options": [
+     "did break",
+     "broke",
+     "breaked"
+    ],
+    "answer": "broke"
+   }
+  ]
+ },
+ {
+  "slug": "articles",
+  "title": "A, an and the",
+  "bnTitle": "আর্টিকেল: কখন কোনটা",
+  "level": "A2",
+  "intro": "বাংলায় আর্টিকেল নেই, তাই আমরা প্রায়ই বাদ দিই বা ভুল জায়গায় দিই। নিয়মগুলো সহজ।",
+  "rules": [
+   {
+    "en": "A/an for one thing mentioned for the first time",
+    "bn": "প্রথমবার উল্লেখ করা একটা কিছু"
+   },
+   {
+    "en": "An before a vowel sound: an hour, a university",
+    "bn": "স্বরধ্বনির আগে an; বানান নয়, উচ্চারণ দেখো"
+   },
+   {
+    "en": "The for something specific or already known",
+    "bn": "নির্দিষ্ট বা আগে উল্লেখ করা জিনিস"
+   },
+   {
+    "en": "No article for general plurals and most names",
+    "bn": "সাধারণভাবে বহুবচন আর নামের আগে আর্টিকেল নয়"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I bought a phone. The phone is great.",
+    "bn": "একটা ফোন কিনলাম। ফোনটা দারুণ।"
+   },
+   {
+    "en": "She's an engineer.",
+    "bn": "সে একজন প্রকৌশলী।"
+   },
+   {
+    "en": "Dogs are loyal.",
+    "bn": "কুকুর বিশ্বস্ত হয়।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He is engineer.",
+    "right": "He is an engineer.",
+    "bnWhy": "পেশার আগে a/an লাগে।"
+   },
+   {
+    "wrong": "I'm going to the Bangladesh.",
+    "right": "I'm going to Bangladesh.",
+    "bnWhy": "দেশের নামে the নয় (ব্যতিক্রম: the UK, the USA)।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "She waited for ___ hour.",
+    "options": [
+     "a",
+     "an",
+     "the"
+    ],
+    "answer": "an"
+   },
+   {
+    "prompt": "___ sun rises in the east.",
+    "options": [
+     "A",
+     "The",
+     "An"
+    ],
+    "answer": "The"
+   },
+   {
+    "prompt": "I love ___ music.",
+    "options": [
+     "the",
+     "a",
+     "(no article)"
+    ],
+    "answer": "(no article)"
+   }
+  ]
+ },
+ {
+  "slug": "prepositions-time",
+  "title": "In, on and at for time",
+  "bnTitle": "সময়ের প্রিপোজিশন",
+  "level": "A2",
+  "intro": "বাংলায় সব জায়গায় “-এ” বা “তে”। ইংরেজিতে সময়ের মাপ অনুযায়ী in, on, at।",
+  "rules": [
+   {
+    "en": "At for clock times and exact points: at 5, at night",
+    "bn": "নির্দিষ্ট সময়"
+   },
+   {
+    "en": "On for days and dates: on Monday, on 26 March",
+    "bn": "দিন আর তারিখ"
+   },
+   {
+    "en": "In for months, years, seasons and parts of the day",
+    "bn": "মাস, বছর, ঋতু, সকাল/বিকেল"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The class starts at nine.",
+    "bn": "ক্লাস নয়টায় শুরু।"
+   },
+   {
+    "en": "I was born on 3 May.",
+    "bn": "আমি ৩ মে জন্মেছি।"
+   },
+   {
+    "en": "We'll travel in December.",
+    "bn": "আমরা ডিসেম্বরে ভ্রমণ করব।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "See you in Friday.",
+    "right": "See you on Friday.",
+    "bnWhy": "দিনের আগে on।"
+   },
+   {
+    "wrong": "I'll call you on the morning.",
+    "right": "I'll call you in the morning.",
+    "bnWhy": "সকাল/বিকেল = in the morning।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "The shop closes ___ 10 pm.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": "at"
+   },
+   {
+    "prompt": "Eid is ___ Thursday this year.",
+    "options": [
+     "at",
+     "on",
+     "in"
+    ],
+    "answer": "on"
+   },
+   {
+    "prompt": "I started this job ___ 2022.",
+    "options": [
+     "on",
+     "at",
+     "in"
+    ],
+    "answer": "in"
+   }
+  ]
+ },
+ {
+  "slug": "plurals-uncountable",
+  "title": "Information, advice, furniture",
+  "bnTitle": "যেসব শব্দ গোনা যায় না",
+  "level": "A2",
+  "intro": "কিছু শব্দ ইংরেজিতে গোনা যায় না, তাই -s বা a/an নেয় না। বাংলায় এগুলো স্বাভাবিকভাবে বহুবচন হয় বলে ভুল হয়।",
+  "rules": [
+   {
+    "en": "Uncountable nouns have no plural: information, advice, furniture, luggage, news",
+    "bn": "এগুলোর বহুবচন নেই"
+   },
+   {
+    "en": "Use some, much, a lot of, or a piece of",
+    "bn": "পরিমাণ বোঝাতে some/much/a piece of"
+   },
+   {
+    "en": "News is singular: The news is good.",
+    "bn": "news একবচন"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can you give me some advice?",
+    "bn": "কিছু পরামর্শ দেবেন?"
+   },
+   {
+    "en": "I have two pieces of luggage.",
+    "bn": "আমার দুটো ব্যাগ আছে।"
+   },
+   {
+    "en": "The equipment is new.",
+    "bn": "যন্ত্রপাতি নতুন।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Please send me the informations.",
+    "right": "Please send me the information.",
+    "bnWhy": "information-এ -s হয় না।"
+   },
+   {
+    "wrong": "She gave me an advice.",
+    "right": "She gave me some advice / a piece of advice.",
+    "bnWhy": "a/an বসে না।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "How much ___ do you have?",
+    "options": [
+     "luggages",
+     "luggage",
+     "a luggage"
+    ],
+    "answer": "luggage"
+   },
+   {
+    "prompt": "The news ___ shocking.",
+    "options": [
+     "are",
+     "were",
+     "was"
+    ],
+    "answer": "was"
+   },
+   {
+    "prompt": "I need ___ information.",
+    "options": [
+     "an",
+     "some",
+     "many"
+    ],
+    "answer": "some"
+   }
+  ]
+ },
+ {
+  "slug": "past-simple",
+  "title": "I went, I saw, I did",
+  "bnTitle": "সাধারণ অতীত",
+  "level": "A2",
+  "intro": "শেষ হয়ে যাওয়া কাজ, নির্দিষ্ট অতীত সময়ে। নিয়মিত ক্রিয়ায় -ed, অনিয়মিতগুলো মুখস্থ করতে হয়।",
+  "rules": [
+   {
+    "en": "Regular verbs add -ed: worked, played",
+    "bn": "নিয়মিত ক্রিয়ায় -ed"
+   },
+   {
+    "en": "Irregular verbs change: go → went, see → saw",
+    "bn": "অনিয়মিত ক্রিয়ার রূপ বদলায়"
+   },
+   {
+    "en": "Questions and negatives use did + base verb",
+    "bn": "প্রশ্ন আর না-বাচকে did, ক্রিয়া মূল রূপে"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I visited Cox's Bazar last year.",
+    "bn": "গত বছর কক্সবাজার গিয়েছিলাম।"
+   },
+   {
+    "en": "She didn't come yesterday.",
+    "bn": "সে গতকাল আসেনি।"
+   },
+   {
+    "en": "Did you finish the report?",
+    "bn": "রিপোর্ট শেষ করেছ?"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I didn't went.",
+    "right": "I didn't go.",
+    "bnWhy": "did-এর পরে মূল রূপ।"
+   },
+   {
+    "wrong": "Yesterday I go to the market.",
+    "right": "Yesterday I went to the market.",
+    "bnWhy": "অতীত সময় = অতীত রূপ।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "We ___ the film last night.",
+    "options": [
+     "see",
+     "saw",
+     "seen"
+    ],
+    "answer": "saw"
+   },
+   {
+    "prompt": "Did she ___ the bus?",
+    "options": [
+     "missed",
+     "miss",
+     "misses"
+    ],
+    "answer": "miss"
+   },
+   {
+    "prompt": "They ___ to Sylhet in 2019.",
+    "options": [
+     "move",
+     "moved",
+     "moving"
+    ],
+    "answer": "moved"
+   }
+  ]
+ },
+ {
+  "slug": "future-will-going-to",
+  "title": "I'll vs I'm going to",
+  "bnTitle": "ভবিষ্যৎ: will না going to",
+  "level": "A2",
+  "intro": "দুটোই ভবিষ্যৎ, কিন্তু অর্থে পার্থক্য আছে: হঠাৎ সিদ্ধান্ত বনাম আগের পরিকল্পনা।",
+  "rules": [
+   {
+    "en": "Will for instant decisions, promises and offers",
+    "bn": "হঠাৎ সিদ্ধান্ত, প্রতিশ্রুতি, প্রস্তাব"
+   },
+   {
+    "en": "Going to for plans already made",
+    "bn": "আগে থেকে ঠিক করা পরিকল্পনা"
+   },
+   {
+    "en": "Going to for predictions with evidence",
+    "bn": "চোখের সামনে লক্ষণ দেখে অনুমান"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The phone's ringing. I'll get it.",
+    "bn": "ফোন বাজছে। আমি ধরছি।"
+   },
+   {
+    "en": "I'm going to study in Canada next year.",
+    "bn": "আগামী বছর কানাডায় পড়তে যাচ্ছি।"
+   },
+   {
+    "en": "Look at those clouds. It's going to rain.",
+    "bn": "মেঘ দেখো। বৃষ্টি হবে।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I will marry next month.",
+    "right": "I'm getting married next month.",
+    "bnWhy": "ঠিক করা আয়োজনে present continuous বা going to।"
+   },
+   {
+    "wrong": "I'm going to help you with that bag!",
+    "right": "I'll help you with that bag!",
+    "bnWhy": "তাৎক্ষণিক প্রস্তাবে will।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "I've decided. I ___ learn French.",
+    "options": [
+     "will",
+     "am going to",
+     "going"
+    ],
+    "answer": "am going to"
+   },
+   {
+    "prompt": "Don't worry, I ___ tell anyone.",
+    "options": [
+     "won't",
+     "am not going",
+     "not"
+    ],
+    "answer": "won't"
+   },
+   {
+    "prompt": "Watch out! You ___ fall!",
+    "options": [
+     "will",
+     "are going to",
+     "go"
+    ],
+    "answer": "are going to"
+   }
+  ]
+ },
+ {
+  "slug": "modals-ability",
+  "title": "Can, could, be able to",
+  "bnTitle": "পারা বোঝানো",
+  "level": "A2",
+  "intro": "ক্ষমতা বোঝাতে can, অতীতে could, আর অন্য কালের জন্য be able to।",
+  "rules": [
+   {
+    "en": "Can for present ability",
+    "bn": "এখন পারি"
+   },
+   {
+    "en": "Could for general past ability",
+    "bn": "অতীতে সাধারণভাবে পারতাম"
+   },
+   {
+    "en": "Was able to for one specific success in the past",
+    "bn": "অতীতে একবার সফলভাবে পেরেছিলাম"
+   },
+   {
+    "en": "Will be able to for future",
+    "bn": "ভবিষ্যতে পারব"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I can speak three languages.",
+    "bn": "আমি তিনটা ভাষা বলতে পারি।"
+   },
+   {
+    "en": "She could swim when she was five.",
+    "bn": "পাঁচ বছর বয়সে সে সাঁতার জানত।"
+   },
+   {
+    "en": "We were able to catch the last train.",
+    "bn": "আমরা শেষ ট্রেনটা ধরতে পেরেছিলাম।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I will can come.",
+    "right": "I will be able to come.",
+    "bnWhy": "দুটো মোডাল একসাথে বসে না।"
+   },
+   {
+    "wrong": "He cans drive.",
+    "right": "He can drive.",
+    "bnWhy": "can-এ -s হয় না।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "After months of practice, I ___ pass the test.",
+    "options": [
+     "could",
+     "was able to",
+     "can"
+    ],
+    "answer": "was able to"
+   },
+   {
+    "prompt": "___ you help me, please?",
+    "options": [
+     "Can",
+     "Able",
+     "Do"
+    ],
+    "answer": "Can"
+   },
+   {
+    "prompt": "She ___ finish it by Friday.",
+    "options": [
+     "will can",
+     "will be able to",
+     "cans"
+    ],
+    "answer": "will be able to"
+   }
+  ]
+ },
+ {
+  "slug": "comparatives",
+  "title": "Bigger, more expensive, better",
+  "bnTitle": "তুলনা করা",
+  "level": "A2",
+  "intro": "দুটো জিনিসের তুলনায় ছোট বিশেষণে -er, বড়গুলোতে more, আর কিছু অনিয়মিত।",
+  "rules": [
+   {
+    "en": "Short adjectives add -er + than: cheaper than",
+    "bn": "ছোট শব্দে -er"
+   },
+   {
+    "en": "Long adjectives use more: more comfortable than",
+    "bn": "বড় শব্দে more"
+   },
+   {
+    "en": "Irregular: good → better, bad → worse, far → further",
+    "bn": "অনিয়মিত রূপ"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Dhaka is bigger than Khulna.",
+    "bn": "ঢাকা খুলনার চেয়ে বড়।"
+   },
+   {
+    "en": "This hotel is more expensive than that one.",
+    "bn": "এই হোটেলটা ওটার চেয়ে দামি।"
+   },
+   {
+    "en": "My English is better now.",
+    "bn": "আমার ইংরেজি এখন ভালো।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "more better",
+    "right": "better",
+    "bnWhy": "better নিজেই তুলনামূলক; more লাগে না।"
+   },
+   {
+    "wrong": "She is taller from me.",
+    "right": "She is taller than me.",
+    "bnWhy": "তুলনায় than, from নয়।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "Trains are ___ than buses.",
+    "options": [
+     "more fast",
+     "faster",
+     "fastest"
+    ],
+    "answer": "faster"
+   },
+   {
+    "prompt": "Today is ___ than yesterday.",
+    "options": [
+     "worse",
+     "more bad",
+     "badder"
+    ],
+    "answer": "worse"
+   },
+   {
+    "prompt": "This chair is ___ than that one.",
+    "options": [
+     "comfortabler",
+     "more comfortable",
+     "most comfortable"
+    ],
+    "answer": "more comfortable"
+   }
+  ]
+ },
+ {
+  "slug": "superlatives",
+  "title": "The biggest, the best",
+  "bnTitle": "সবচেয়ে বোঝানো",
+  "level": "A2",
+  "intro": "তিন বা তার বেশির মধ্যে সর্বোচ্চ বোঝাতে the + -est বা the most।",
+  "rules": [
+   {
+    "en": "The + adjective-est for short words: the tallest",
+    "bn": "ছোট শব্দে the …est"
+   },
+   {
+    "en": "The most + long adjective: the most beautiful",
+    "bn": "বড় শব্দে the most"
+   },
+   {
+    "en": "Use in for places and groups, of for periods",
+    "bn": "জায়গা বা দলে in, সময়ে of"
+   }
+  ],
+  "examples": [
+   {
+    "en": "It's the tallest building in Dhaka.",
+    "bn": "এটা ঢাকার সবচেয়ে উঁচু ভবন।"
+   },
+   {
+    "en": "She's the most talented player in the team.",
+    "bn": "সে দলের সবচেয়ে প্রতিভাবান খেলোয়াড়।"
+   },
+   {
+    "en": "It was the best day of my life.",
+    "bn": "এটা আমার জীবনের সেরা দিন।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He is most smart student.",
+    "right": "He is the smartest student.",
+    "bnWhy": "the লাগবে, আর smart ছোট শব্দ।"
+   },
+   {
+    "wrong": "the best of the world",
+    "right": "the best in the world",
+    "bnWhy": "জায়গায় in।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "That was ___ meal I've ever had.",
+    "options": [
+     "the best",
+     "the better",
+     "best"
+    ],
+    "answer": "the best"
+   },
+   {
+    "prompt": "She is the ___ person I know.",
+    "options": [
+     "kindest",
+     "most kind",
+     "kinder"
+    ],
+    "answer": "kindest"
+   },
+   {
+    "prompt": "It's the busiest month ___ the year.",
+    "options": [
+     "in",
+     "of",
+     "at"
+    ],
+    "answer": "of"
+   }
+  ]
+ },
+ {
+  "slug": "prepositions-place",
+  "title": "In, on, at for places",
+  "bnTitle": "জায়গার প্রিপোজিশন",
+  "level": "A2",
+  "intro": "জায়গা বোঝাতেও in, on, at আলাদা। বাংলার “-এ” সবকটার কাজ করে, তাই গুলিয়ে যায়।",
+  "rules": [
+   {
+    "en": "In for enclosed spaces, cities and countries",
+    "bn": "ভেতরে, শহর, দেশ"
+   },
+   {
+    "en": "On for surfaces, floors and streets",
+    "bn": "উপরিতলে, তলায়, রাস্তায়"
+   },
+   {
+    "en": "At for points and addresses: at the bus stop, at home",
+    "bn": "নির্দিষ্ট বিন্দু বা ঠিকানা"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The keys are in my bag.",
+    "bn": "চাবি আমার ব্যাগের ভেতরে।"
+   },
+   {
+    "en": "Our office is on the third floor.",
+    "bn": "আমাদের অফিস তিনতলায়।"
+   },
+   {
+    "en": "I'll meet you at the gate.",
+    "bn": "গেটে দেখা করব।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I live at Dhaka.",
+    "right": "I live in Dhaka.",
+    "bnWhy": "শহরে in।"
+   },
+   {
+    "wrong": "He is in the bus stop.",
+    "right": "He is at the bus stop.",
+    "bnWhy": "নির্দিষ্ট বিন্দুতে at।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "The picture is ___ the wall.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": "on"
+   },
+   {
+    "prompt": "She's ___ home today.",
+    "options": [
+     "in",
+     "at",
+     "on"
+    ],
+    "answer": "at"
+   },
+   {
+    "prompt": "My cousin lives ___ Canada.",
+    "options": [
+     "on",
+     "at",
+     "in"
+    ],
+    "answer": "in"
+   }
+  ]
+ },
+ {
+  "slug": "present-perfect",
+  "title": "I have done vs I did",
+  "bnTitle": "প্রেজেন্ট পারফেক্ট",
+  "level": "B1",
+  "intro": "বাংলায় “করেছি” দুই কালেই চলে। ইংরেজিতে সময় উল্লেখ থাকলে past simple, ফলাফল বা অভিজ্ঞতায় present perfect।",
+  "rules": [
+   {
+    "en": "Present perfect for experience: Have you ever…?",
+    "bn": "জীবনের অভিজ্ঞতা"
+   },
+   {
+    "en": "Present perfect for a past action with a result now",
+    "bn": "অতীতের কাজ, ফল এখনো আছে"
+   },
+   {
+    "en": "Past simple with a finished time: yesterday, in 2020",
+    "bn": "নির্দিষ্ট শেষ হওয়া সময় থাকলে past simple"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I've been to India twice.",
+    "bn": "আমি দুবার ভারত গিয়েছি।"
+   },
+   {
+    "en": "She has lost her phone.",
+    "bn": "সে ফোন হারিয়েছে (এখনো পায়নি)।"
+   },
+   {
+    "en": "I visited Agra in 2019.",
+    "bn": "২০১৯ সালে আগ্রা গিয়েছিলাম।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I have seen him yesterday.",
+    "right": "I saw him yesterday.",
+    "bnWhy": "yesterday থাকলে present perfect নয়।"
+   },
+   {
+    "wrong": "Did you ever eat sushi?",
+    "right": "Have you ever eaten sushi?",
+    "bnWhy": "অভিজ্ঞতায় present perfect।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "I ___ my homework. Can I go out?",
+    "options": [
+     "finished",
+     "have finished",
+     "finish"
+    ],
+    "answer": "have finished"
+   },
+   {
+    "prompt": "She ___ to London last summer.",
+    "options": [
+     "has gone",
+     "went",
+     "has been"
+    ],
+    "answer": "went"
+   },
+   {
+    "prompt": "___ you ever met a celebrity?",
+    "options": [
+     "Did",
+     "Have",
+     "Do"
+    ],
+    "answer": "Have"
+   }
+  ]
+ },
+ {
+  "slug": "past-continuous",
+  "title": "I was working when…",
+  "bnTitle": "চলমান অতীত",
+  "level": "B1",
+  "intro": "অতীতে কিছু চলছিল, তখন আরেকটা কিছু ঘটল। গল্প বলায় এটা খুব কাজের।",
+  "rules": [
+   {
+    "en": "Was/were + -ing for an action in progress in the past",
+    "bn": "অতীতে চলছিল"
+   },
+   {
+    "en": "Past continuous + when + past simple for an interruption",
+    "bn": "চলার মাঝে হঠাৎ কিছু ঘটা"
+   },
+   {
+    "en": "While + past continuous for two actions at the same time",
+    "bn": "একই সময়ে দুটো কাজ"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I was cooking when the lights went out.",
+    "bn": "রান্না করছিলাম, তখন বিদ্যুৎ চলে গেল।"
+   },
+   {
+    "en": "While she was studying, he was watching TV.",
+    "bn": "সে পড়ছিল, আর ও টিভি দেখছিল।"
+   },
+   {
+    "en": "What were you doing at eight last night?",
+    "bn": "কাল রাত আটটায় কী করছিলে?"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I was knowing him then.",
+    "right": "I knew him then.",
+    "bnWhy": "অবস্থাবাচক ক্রিয়া -ing নেয় না।"
+   },
+   {
+    "wrong": "When I walked home, it started to rain.",
+    "right": "While I was walking home, it started to rain.",
+    "bnWhy": "চলমান কাজ বোঝাতে past continuous।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "We ___ dinner when you called.",
+    "options": [
+     "had",
+     "were having",
+     "have"
+    ],
+    "answer": "were having"
+   },
+   {
+    "prompt": "She ___ while I was talking.",
+    "options": [
+     "was leaving",
+     "left",
+     "leaves"
+    ],
+    "answer": "left"
+   },
+   {
+    "prompt": "What ___ at midnight?",
+    "options": [
+     "did you do",
+     "were you doing",
+     "you were doing"
+    ],
+    "answer": "were you doing"
+   }
+  ]
+ },
+ {
+  "slug": "present-perfect-since-for",
+  "title": "Since vs for",
+  "bnTitle": "since আর for",
+  "level": "B1",
+  "intro": "কতদিন ধরে? দৈর্ঘ্য বোঝাতে for, শুরুর বিন্দু বোঝাতে since। দুটোই present perfect চায়।",
+  "rules": [
+   {
+    "en": "For + a length of time: for three years",
+    "bn": "সময়ের দৈর্ঘ্য"
+   },
+   {
+    "en": "Since + a starting point: since 2020, since Monday",
+    "bn": "শুরুর সময়"
+   },
+   {
+    "en": "Use present perfect, not present simple",
+    "bn": "“I am here since…” নয়, “I have been here since…”"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I've lived here for ten years.",
+    "bn": "দশ বছর ধরে এখানে থাকি।"
+   },
+   {
+    "en": "She's worked at the bank since 2018.",
+    "bn": "সে ২০১৮ থেকে ব্যাংকে কাজ করছে।"
+   },
+   {
+    "en": "How long have you known him?",
+    "bn": "ওকে কতদিন ধরে চেনো?"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I am working here since two years.",
+    "right": "I have been working here for two years.",
+    "bnWhy": "কাল আর প্রিপোজিশন দুটোই ঠিক করতে হবে।"
+   },
+   {
+    "wrong": "since three months",
+    "right": "for three months",
+    "bnWhy": "দৈর্ঘ্যে for।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "I've had this phone ___ last year.",
+    "options": [
+     "for",
+     "since",
+     "from"
+    ],
+    "answer": "since"
+   },
+   {
+    "prompt": "They've been married ___ a long time.",
+    "options": [
+     "since",
+     "for",
+     "during"
+    ],
+    "answer": "for"
+   },
+   {
+    "prompt": "How long ___ you been waiting?",
+    "options": [
+     "are",
+     "have",
+     "did"
+    ],
+    "answer": "have"
+   }
+  ]
+ },
+ {
+  "slug": "modals-advice",
+  "title": "Should, ought to, had better",
+  "bnTitle": "পরামর্শ দেওয়া",
+  "level": "B1",
+  "intro": "পরামর্শের জোর আলাদা: should নরম, had better জোরালো সতর্কতা।",
+  "rules": [
+   {
+    "en": "Should / ought to for general advice",
+    "bn": "সাধারণ পরামর্শ"
+   },
+   {
+    "en": "Had better for strong advice with a warning",
+    "bn": "না করলে বিপদ, এমন জোরালো পরামর্শ"
+   },
+   {
+    "en": "Shouldn't for advising against",
+    "bn": "না করার পরামর্শ"
+   }
+  ],
+  "examples": [
+   {
+    "en": "You should drink more water.",
+    "bn": "তোমার আরও পানি খাওয়া উচিত।"
+   },
+   {
+    "en": "You'd better leave now, or you'll miss the flight.",
+    "bn": "এখনই রওনা দাও, নইলে ফ্লাইট মিস করবে।"
+   },
+   {
+    "en": "You shouldn't skip breakfast.",
+    "bn": "নাস্তা বাদ দেওয়া উচিত না।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "You should to see a doctor.",
+    "right": "You should see a doctor.",
+    "bnWhy": "should-এর পরে to নয়।"
+   },
+   {
+    "wrong": "You had better to hurry.",
+    "right": "You had better hurry.",
+    "bnWhy": "had better-এর পরেও to নয়।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "You look tired. You ___ rest.",
+    "options": [
+     "should",
+     "should to",
+     "ought"
+    ],
+    "answer": "should"
+   },
+   {
+    "prompt": "We'd better ___ a taxi.",
+    "options": [
+     "take",
+     "to take",
+     "taking"
+    ],
+    "answer": "take"
+   },
+   {
+    "prompt": "You ___ eat so much sugar.",
+    "options": [
+     "shouldn't",
+     "don't should",
+     "hadn't"
+    ],
+    "answer": "shouldn't"
+   }
+  ]
+ },
+ {
+  "slug": "gerund-infinitive",
+  "title": "I enjoy reading / I want to read",
+  "bnTitle": "-ing না to",
+  "level": "B1",
+  "intro": "কিছু ক্রিয়ার পরে -ing, কিছুর পরে to। বাংলায় এমন পার্থক্য নেই, তাই মুখস্থ জোড়া শিখতে হয়।",
+  "rules": [
+   {
+    "en": "Enjoy, avoid, finish, mind, suggest + -ing",
+    "bn": "এগুলোর পরে -ing"
+   },
+   {
+    "en": "Want, decide, hope, plan, agree + to",
+    "bn": "এগুলোর পরে to"
+   },
+   {
+    "en": "After prepositions, always -ing: interested in learning",
+    "bn": "প্রিপোজিশনের পরে সবসময় -ing"
+   },
+   {
+    "en": "Stop, remember, try change meaning",
+    "bn": "কিছু ক্রিয়ায় দুটোই চলে, অর্থ বদলায়"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I enjoy cooking.",
+    "bn": "রান্না করতে ভালো লাগে।"
+   },
+   {
+    "en": "She decided to quit.",
+    "bn": "সে ছেড়ে দেওয়ার সিদ্ধান্ত নিল।"
+   },
+   {
+    "en": "I'm looking forward to meeting you.",
+    "bn": "আপনার সাথে দেখা হওয়ার অপেক্ষায় আছি।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I look forward to meet you.",
+    "right": "I look forward to meeting you.",
+    "bnWhy": "এখানে to প্রিপোজিশন, তাই -ing।"
+   },
+   {
+    "wrong": "He suggested to go.",
+    "right": "He suggested going.",
+    "bnWhy": "suggest-এর পরে -ing।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "Would you mind ___ the window?",
+    "options": [
+     "to close",
+     "closing",
+     "close"
+    ],
+    "answer": "closing"
+   },
+   {
+    "prompt": "We hope ___ you soon.",
+    "options": [
+     "seeing",
+     "to see",
+     "see"
+    ],
+    "answer": "to see"
+   },
+   {
+    "prompt": "She's good at ___ people.",
+    "options": [
+     "to manage",
+     "managing",
+     "manage"
+    ],
+    "answer": "managing"
+   }
+  ]
+ },
+ {
+  "slug": "passive-voice",
+  "title": "It was built in 1971",
+  "bnTitle": "কর্মবাচ্য",
+  "level": "B1",
+  "intro": "কে করেছে তা গুরুত্বপূর্ণ নয়, কী হয়েছে সেটা মুখ্য। খবর আর অফিসের লেখায় খুব প্রচলিত।",
+  "rules": [
+   {
+    "en": "be + past participle: is made, was built, has been sent",
+    "bn": "be + ক্রিয়ার তৃতীয় রূপ"
+   },
+   {
+    "en": "Add by + agent only if it matters",
+    "bn": "কে করেছে জরুরি হলে by"
+   },
+   {
+    "en": "Use passive when the doer is unknown or obvious",
+    "bn": "কর্তা অজানা বা স্পষ্ট হলে"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The bridge was opened in 2022.",
+    "bn": "সেতুটা ২০২২ সালে খোলা হয়।"
+   },
+   {
+    "en": "Your order has been shipped.",
+    "bn": "আপনার অর্ডার পাঠানো হয়েছে।"
+   },
+   {
+    "en": "English is spoken in many countries.",
+    "bn": "অনেক দেশে ইংরেজি বলা হয়।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "The email was send yesterday.",
+    "right": "The email was sent yesterday.",
+    "bnWhy": "তৃতীয় রূপ sent।"
+   },
+   {
+    "wrong": "My bag stolen.",
+    "right": "My bag was stolen.",
+    "bnWhy": "be বাদ দেওয়া যাবে না।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "The results ___ next week.",
+    "options": [
+     "will announce",
+     "will be announced",
+     "announced"
+    ],
+    "answer": "will be announced"
+   },
+   {
+    "prompt": "This house ___ by my grandfather.",
+    "options": [
+     "built",
+     "was built",
+     "was build"
+    ],
+    "answer": "was built"
+   },
+   {
+    "prompt": "The report ___ already been checked.",
+    "options": [
+     "is",
+     "has",
+     "was"
+    ],
+    "answer": "has"
+   }
+  ]
+ },
+ {
+  "slug": "relative-clauses",
+  "title": "The man who called…",
+  "bnTitle": "who, which, that",
+  "level": "B1",
+  "intro": "দুটো বাক্য জোড়া দিয়ে কারও বা কিছুর পরিচয় দিতে who, which, that।",
+  "rules": [
+   {
+    "en": "Who for people, which for things, that for both",
+    "bn": "মানুষে who, জিনিসে which, দুটোতেই that"
+   },
+   {
+    "en": "Whose for possession",
+    "bn": "কারও মালিকানায় whose"
+   },
+   {
+    "en": "Commas mean extra information; then no that",
+    "bn": "কমা দিয়ে বাড়তি তথ্য দিলে that চলে না"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The woman who interviewed me was kind.",
+    "bn": "যিনি আমার ইন্টারভিউ নিলেন, তিনি সদয় ছিলেন।"
+   },
+   {
+    "en": "This is the laptop that I bought.",
+    "bn": "এটা সেই ল্যাপটপ যেটা কিনেছি।"
+   },
+   {
+    "en": "My father, who is a teacher, lives in Rajshahi.",
+    "bn": "আমার বাবা, যিনি শিক্ষক, রাজশাহী থাকেন।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "The man which called you",
+    "right": "The man who called you",
+    "bnWhy": "মানুষের জন্য who।"
+   },
+   {
+    "wrong": "The book that I bought it",
+    "right": "The book that I bought",
+    "bnWhy": "it আবার লাগে না।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "That's the girl ___ brother works with me.",
+    "options": [
+     "who",
+     "whose",
+     "which"
+    ],
+    "answer": "whose"
+   },
+   {
+    "prompt": "The film ___ we saw was boring.",
+    "options": [
+     "who",
+     "which",
+     "whose"
+    ],
+    "answer": "which"
+   },
+   {
+    "prompt": "Dhaka, ___ is the capital, is very crowded.",
+    "options": [
+     "that",
+     "which",
+     "who"
+    ],
+    "answer": "which"
+   }
+  ]
+ },
+ {
+  "slug": "linking-words",
+  "title": "However, although, because",
+  "bnTitle": "বাক্য জোড়ার শব্দ",
+  "level": "B1",
+  "intro": "সংযোজক শব্দ ভাবনাকে স্পষ্ট করে। কোনটা বাক্যের মাঝে বসে, কোনটা নতুন বাক্য শুরু করে, সেটাই আসল খেলা।",
+  "rules": [
+   {
+    "en": "Although / even though + clause, in the same sentence",
+    "bn": "একই বাক্যে বৈপরীত্য"
+   },
+   {
+    "en": "However starts a new sentence, followed by a comma",
+    "bn": "However নতুন বাক্যের শুরুতে, পরে কমা"
+   },
+   {
+    "en": "Because + clause; because of + noun",
+    "bn": "ক্রিয়াসহ বাক্যে because, বিশেষ্যে because of"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Although it rained, we went out.",
+    "bn": "বৃষ্টি হলেও আমরা বের হলাম।"
+   },
+   {
+    "en": "The plan is good. However, it's expensive.",
+    "bn": "পরিকল্পনা ভালো। তবে খরচ বেশি।"
+   },
+   {
+    "en": "The flight was delayed because of fog.",
+    "bn": "কুয়াশার কারণে ফ্লাইট দেরি হলো।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Although it was late, but we stayed.",
+    "right": "Although it was late, we stayed.",
+    "bnWhy": "although আর but একসাথে নয়।"
+   },
+   {
+    "wrong": "because of it was raining",
+    "right": "because it was raining",
+    "bnWhy": "ক্রিয়াসহ বাক্যে because।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "___ he was tired, he kept working.",
+    "options": [
+     "However",
+     "Although",
+     "Because of"
+    ],
+    "answer": "Although"
+   },
+   {
+    "prompt": "We cancelled the trip ___ the storm.",
+    "options": [
+     "because",
+     "because of",
+     "although"
+    ],
+    "answer": "because of"
+   },
+   {
+    "prompt": "The job pays well. ___, the hours are long.",
+    "options": [
+     "Although",
+     "However",
+     "Because"
+    ],
+    "answer": "However"
+   }
+  ]
+ },
+ {
+  "slug": "used-to",
+  "title": "I used to live in Khulna",
+  "bnTitle": "আগে করতাম",
+  "level": "B1",
+  "intro": "অতীতের অভ্যাস বা অবস্থা, যা এখন আর নেই। বাংলার “আগে করতাম”।",
+  "rules": [
+   {
+    "en": "Used to + base verb for past habits and states",
+    "bn": "অতীতের অভ্যাস বা অবস্থা"
+   },
+   {
+    "en": "Negative and question: didn't use to, did you use to",
+    "bn": "না আর প্রশ্নে use, used নয়"
+   },
+   {
+    "en": "Be used to + -ing means to be familiar with",
+    "bn": "be used to + -ing = অভ্যস্ত থাকা"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I used to play cricket every afternoon.",
+    "bn": "আগে প্রতি বিকেলে ক্রিকেট খেলতাম।"
+   },
+   {
+    "en": "There used to be a cinema here.",
+    "bn": "এখানে আগে একটা সিনেমা হল ছিল।"
+   },
+   {
+    "en": "I'm used to working late.",
+    "bn": "রাত পর্যন্ত কাজ করতে আমি অভ্যস্ত।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I use to live there.",
+    "right": "I used to live there.",
+    "bnWhy": "অতীতে used।"
+   },
+   {
+    "wrong": "I'm used to work late.",
+    "right": "I'm used to working late.",
+    "bnWhy": "be used to-এর পরে -ing।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "She ___ be shy, but now she's confident.",
+    "options": [
+     "used to",
+     "use to",
+     "is used to"
+    ],
+    "answer": "used to"
+   },
+   {
+    "prompt": "Did you ___ walk to school?",
+    "options": [
+     "used to",
+     "use to",
+     "using"
+    ],
+    "answer": "use to"
+   },
+   {
+    "prompt": "I'm used to ___ up early.",
+    "options": [
+     "get",
+     "getting",
+     "got"
+    ],
+    "answer": "getting"
+   }
+  ]
+ },
+ {
+  "slug": "polite-requests",
+  "title": "Could you… / Would you mind…",
+  "bnTitle": "ভদ্রভাবে অনুরোধ",
+  "level": "B1",
+  "intro": "“Give me the file” বাংলায় স্বাভাবিক শোনালেও ইংরেজিতে রূঢ়। ভদ্র কাঠামোগুলো শেখা খুব জরুরি।",
+  "rules": [
+   {
+    "en": "Could you + verb? is polite and safe",
+    "bn": "Could you সবচেয়ে নিরাপদ ভদ্রতা"
+   },
+   {
+    "en": "Would you mind + -ing? is even softer",
+    "bn": "আরও নরম; উত্তর “No” মানে রাজি"
+   },
+   {
+    "en": "I was wondering if you could… for big favours",
+    "bn": "বড় অনুরোধে আরও বিনয়"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Could you send me the file?",
+    "bn": "ফাইলটা পাঠাবেন?"
+   },
+   {
+    "en": "Would you mind closing the door?",
+    "bn": "দরজাটা বন্ধ করবেন কি?"
+   },
+   {
+    "en": "I was wondering if you could help me with this.",
+    "bn": "ভাবছিলাম আপনি যদি এতে একটু সাহায্য করতেন।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Give me the report.",
+    "right": "Could you give me the report?",
+    "bnWhy": "আদেশ নয়, অনুরোধ।"
+   },
+   {
+    "wrong": "Would you mind to wait?",
+    "right": "Would you mind waiting?",
+    "bnWhy": "mind-এর পরে -ing।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "___ you pass the salt, please?",
+    "options": [
+     "Could",
+     "Do",
+     "Will to"
+    ],
+    "answer": "Could"
+   },
+   {
+    "prompt": "Would you mind ___ a bit louder?",
+    "options": [
+     "speak",
+     "to speak",
+     "speaking"
+    ],
+    "answer": "speaking"
+   },
+   {
+    "prompt": "I was wondering if you ___ lend me your notes.",
+    "options": [
+     "can",
+     "could",
+     "would to"
+    ],
+    "answer": "could"
+   }
+  ]
+ },
+ {
+  "slug": "question-tags",
+  "title": "It's cold, isn't it?",
+  "bnTitle": "প্রশ্নের লেজ",
+  "level": "B2",
+  "intro": "বাংলার “তাই না?” ইংরেজিতে প্রতিবার বদলায়: বাক্যের সহায়ক ক্রিয়া আর হ্যাঁ/না উল্টে।",
+  "rules": [
+   {
+    "en": "Positive sentence → negative tag; negative → positive tag",
+    "bn": "হ্যাঁ-বাক্যে না-লেজ, না-বাক্যে হ্যাঁ-লেজ"
+   },
+   {
+    "en": "Repeat the auxiliary; use do/does/did if there is none",
+    "bn": "একই সহায়ক ক্রিয়া, না থাকলে do"
+   },
+   {
+    "en": "I am → aren't I?; Let's → shall we?",
+    "bn": "বিশেষ রূপ মনে রাখো"
+   }
+  ],
+  "examples": [
+   {
+    "en": "You're from Barishal, aren't you?",
+    "bn": "তুমি বরিশালের, তাই না?"
+   },
+   {
+    "en": "She didn't call, did she?",
+    "bn": "সে ফোন করেনি, তাই না?"
+   },
+   {
+    "en": "Let's start, shall we?",
+    "bn": "শুরু করি, কেমন?"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "You are coming, no?",
+    "right": "You're coming, aren't you?",
+    "bnWhy": "“no?” বাংলার অনুবাদ; লেজ বানাতে হয়।"
+   },
+   {
+    "wrong": "He works here, isn't it?",
+    "right": "He works here, doesn't he?",
+    "bnWhy": "“isn't it” সব জায়গায় চলে না।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "It was a great film, ___?",
+    "options": [
+     "wasn't it",
+     "isn't it",
+     "didn't it"
+    ],
+    "answer": "wasn't it"
+   },
+   {
+    "prompt": "You haven't met him, ___?",
+    "options": [
+     "have you",
+     "haven't you",
+     "did you"
+    ],
+    "answer": "have you"
+   },
+   {
+    "prompt": "I'm late, ___?",
+    "options": [
+     "amn't I",
+     "aren't I",
+     "isn't it"
+    ],
+    "answer": "aren't I"
+   }
+  ]
+ },
+ {
+  "slug": "indirect-questions",
+  "title": "Could you tell me where…?",
+  "bnTitle": "ভদ্রভাবে প্রশ্ন",
+  "level": "B2",
+  "intro": "সরাসরি প্রশ্ন অনেক সময় রূঢ় শোনায়। ভদ্র প্রশ্নের ভেতরে প্রশ্নটা সাধারণ বাক্যের ক্রমে বসে।",
+  "rules": [
+   {
+    "en": "Could you tell me / Do you know + question word + subject + verb",
+    "bn": "ভেতরের অংশ বাক্যের ক্রমে"
+   },
+   {
+    "en": "No do/does/did in the inner question",
+    "bn": "ভেতরে do/does/did বাদ"
+   },
+   {
+    "en": "Use if/whether for yes/no questions",
+    "bn": "হ্যাঁ/না প্রশ্নে if বা whether"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Could you tell me where the station is?",
+    "bn": "স্টেশন কোথায় বলতে পারবেন?"
+   },
+   {
+    "en": "Do you know what time it starts?",
+    "bn": "জানেন কয়টায় শুরু হবে?"
+   },
+   {
+    "en": "I'd like to know if the room is available.",
+    "bn": "জানতে চাই রুমটা খালি আছে কি না।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Can you tell me where is the bank?",
+    "right": "Can you tell me where the bank is?",
+    "bnWhy": "ভেতরে is শেষে।"
+   },
+   {
+    "wrong": "Do you know what time does it open?",
+    "right": "Do you know what time it opens?",
+    "bnWhy": "ভেতরে does নয়।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "Could you tell me how much ___?",
+    "options": [
+     "does it cost",
+     "it costs",
+     "costs it"
+    ],
+    "answer": "it costs"
+   },
+   {
+    "prompt": "I wonder ___ he'll come.",
+    "options": [
+     "that",
+     "if",
+     "what does"
+    ],
+    "answer": "if"
+   },
+   {
+    "prompt": "Do you know where ___?",
+    "options": [
+     "she lives",
+     "does she live",
+     "lives she"
+    ],
+    "answer": "she lives"
+   }
+  ]
+ },
+ {
+  "slug": "phrasal-verbs-work",
+  "title": "Follow up, set up, carry on",
+  "bnTitle": "অফিসের ফ্রেজাল ভার্ব",
+  "level": "B2",
+  "intro": "অফিসের ইংরেজিতে phrasal verb ছাড়া চলে না। এগুলো স্বাভাবিক আর কম আনুষ্ঠানিক শোনায়।",
+  "rules": [
+   {
+    "en": "Follow up = check again later",
+    "bn": "পরে খোঁজ নেওয়া"
+   },
+   {
+    "en": "Set up = arrange or organise",
+    "bn": "আয়োজন করা"
+   },
+   {
+    "en": "Carry on = continue",
+    "bn": "চালিয়ে যাওয়া"
+   },
+   {
+    "en": "Put off = postpone; call off = cancel",
+    "bn": "পিছিয়ে দেওয়া; বাতিল করা"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'll follow up with the client tomorrow.",
+    "bn": "কাল ক্লায়েন্টের সাথে আবার যোগাযোগ করব।"
+   },
+   {
+    "en": "Can you set up a meeting for Monday?",
+    "bn": "সোমবার একটা মিটিং ঠিক করবেন?"
+   },
+   {
+    "en": "They called off the event because of the rain.",
+    "bn": "বৃষ্টির কারণে অনুষ্ঠান বাতিল করল।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Let's postpone it off.",
+    "right": "Let's put it off.",
+    "bnWhy": "postpone একাই যথেষ্ট, বা put off।"
+   },
+   {
+    "wrong": "I will follow the client up later.",
+    "right": "I'll follow up with the client later.",
+    "bnWhy": "follow up with someone।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "Please ___ working; I'll be back soon.",
+    "options": [
+     "carry on",
+     "set up",
+     "call off"
+    ],
+    "answer": "carry on"
+   },
+   {
+    "prompt": "We had to ___ the launch until May.",
+    "options": [
+     "put off",
+     "carry on",
+     "set up"
+    ],
+    "answer": "put off"
+   },
+   {
+    "prompt": "I'll ___ the projector before the talk.",
+    "options": [
+     "follow up",
+     "set up",
+     "call off"
+    ],
+    "answer": "set up"
+   }
+  ]
+ },
+ {
+  "slug": "conditionals",
+  "title": "If I had… I would…",
+  "bnTitle": "শর্তসাপেক্ষ বাক্য",
+  "level": "B2",
+  "intro": "সত্যিকারের সম্ভাবনা আর কাল্পনিক ইচ্ছার কাঠামো আলাদা। বাংলায় এক ধরনে বলি বলে গুলিয়ে যায়।",
+  "rules": [
+   {
+    "en": "Zero: if + present, present (facts)",
+    "bn": "চিরসত্য"
+   },
+   {
+    "en": "First: if + present, will (real future)",
+    "bn": "বাস্তব ভবিষ্যৎ সম্ভাবনা"
+   },
+   {
+    "en": "Second: if + past, would (imagined present)",
+    "bn": "কাল্পনিক বর্তমান"
+   },
+   {
+    "en": "Never will in the if-clause",
+    "bn": "if-এর অংশে will নয়"
+   }
+  ],
+  "examples": [
+   {
+    "en": "If you heat ice, it melts.",
+    "bn": "বরফ গরম করলে গলে যায়।"
+   },
+   {
+    "en": "If it rains, we'll stay in.",
+    "bn": "বৃষ্টি হলে ঘরে থাকব।"
+   },
+   {
+    "en": "If I had a car, I'd drive to work.",
+    "bn": "গাড়ি থাকলে অফিসে চালিয়ে যেতাম।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "If it will rain, I will stay home.",
+    "right": "If it rains, I'll stay home.",
+    "bnWhy": "if-এর পরে will নয়।"
+   },
+   {
+    "wrong": "If I would have money, I would buy it.",
+    "right": "If I had money, I would buy it.",
+    "bnWhy": "কাল্পনিক শর্তে past simple।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "If you ___ hard, you'll pass.",
+    "options": [
+     "will study",
+     "study",
+     "studied"
+    ],
+    "answer": "study"
+   },
+   {
+    "prompt": "If I ___ you, I'd apologise.",
+    "options": [
+     "am",
+     "were",
+     "will be"
+    ],
+    "answer": "were"
+   },
+   {
+    "prompt": "She would travel more if she ___ more time.",
+    "options": [
+     "has",
+     "had",
+     "will have"
+    ],
+    "answer": "had"
+   }
+  ]
+ },
+ {
+  "slug": "second-conditional",
+  "title": "If I had more time, I would…",
+  "bnTitle": "কাল্পনিক শর্ত",
+  "level": "B2",
+  "intro": "যা এখন সত্য নয়, তা কল্পনা করা। ইন্টারভিউ আর আইইএলটিএসে খুব প্রচলিত।",
+  "rules": [
+   {
+    "en": "If + past simple, would + base verb",
+    "bn": "if + অতীত রূপ, would + মূল ক্রিয়া"
+   },
+   {
+    "en": "Use were for all persons in formal English: If I were…",
+    "bn": "আনুষ্ঠানিকভাবে সবার সাথে were"
+   },
+   {
+    "en": "Could and might are softer than would",
+    "bn": "could/might দিয়ে নরম সম্ভাবনা"
+   }
+  ],
+  "examples": [
+   {
+    "en": "If I won the lottery, I'd open a school.",
+    "bn": "লটারি জিতলে একটা স্কুল খুলতাম।"
+   },
+   {
+    "en": "If I were the manager, I'd change the hours.",
+    "bn": "আমি ম্যানেজার হলে সময় বদলাতাম।"
+   },
+   {
+    "en": "If we had more staff, we could finish faster.",
+    "bn": "আরও কর্মী থাকলে দ্রুত শেষ করতে পারতাম।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "If I will be rich, I would travel.",
+    "right": "If I were rich, I would travel.",
+    "bnWhy": "কাল্পনিক শর্তে were।"
+   },
+   {
+    "wrong": "If I had time, I will help.",
+    "right": "If I had time, I would help.",
+    "bnWhy": "দ্বিতীয় অংশে would।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "What would you do if you ___ a million dollars?",
+    "options": [
+     "have",
+     "had",
+     "will have"
+    ],
+    "answer": "had"
+   },
+   {
+    "prompt": "If she lived closer, we ___ meet more often.",
+    "options": [
+     "will",
+     "would",
+     "are"
+    ],
+    "answer": "would"
+   },
+   {
+    "prompt": "If I ___ taller, I'd play basketball.",
+    "options": [
+     "am",
+     "were",
+     "will be"
+    ],
+    "answer": "were"
+   }
+  ]
+ },
+ {
+  "slug": "third-conditional",
+  "title": "If I had known, I would have…",
+  "bnTitle": "অতীতের আফসোস",
+  "level": "C1",
+  "intro": "অতীতে যা ঘটেনি, তা কল্পনা করা: আফসোস, সমালোচনা বা স্বস্তি।",
+  "rules": [
+   {
+    "en": "If + had + past participle, would have + past participle",
+    "bn": "if + had + তৃতীয় রূপ, would have + তৃতীয় রূপ"
+   },
+   {
+    "en": "Could have / might have for possibility",
+    "bn": "সম্ভাবনায় could/might have"
+   },
+   {
+    "en": "Contractions in speech: I'd have, wouldn't have",
+    "bn": "কথায় সংক্ষিপ্ত রূপ"
+   }
+  ],
+  "examples": [
+   {
+    "en": "If I had known, I would have called you.",
+    "bn": "জানলে তোমাকে ফোন করতাম।"
+   },
+   {
+    "en": "If we hadn't left early, we would have missed the flight.",
+    "bn": "আগে না বের হলে ফ্লাইট মিস করতাম।"
+   },
+   {
+    "en": "She might have won if she had trained harder.",
+    "bn": "আরও পরিশ্রম করলে সে হয়তো জিতত।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "If I would have known, I would have come.",
+    "right": "If I had known, I would have come.",
+    "bnWhy": "if-এর অংশে would নয়।"
+   },
+   {
+    "wrong": "If he had studied, he would pass.",
+    "right": "If he had studied, he would have passed.",
+    "bnWhy": "অতীতের ফলে would have।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "If you ___ me, I would have helped.",
+    "options": [
+     "asked",
+     "had asked",
+     "would ask"
+    ],
+    "answer": "had asked"
+   },
+   {
+    "prompt": "We ___ have been late if the taxi hadn't come.",
+    "options": [
+     "will",
+     "would",
+     "had"
+    ],
+    "answer": "would"
+   },
+   {
+    "prompt": "If she hadn't stayed up, she ___ so tired.",
+    "options": [
+     "wouldn't have been",
+     "wasn't",
+     "won't be"
+    ],
+    "answer": "wouldn't have been"
+   }
+  ]
+ },
+ {
+  "slug": "reported-speech",
+  "title": "He said that…",
+  "bnTitle": "পরোক্ষ উক্তি",
+  "level": "B2",
+  "intro": "কারও কথা অন্যকে জানাতে সময় এক ধাপ পিছিয়ে যায়, আর সর্বনাম বদলায়।",
+  "rules": [
+   {
+    "en": "Tenses usually move back: am → was, will → would",
+    "bn": "কাল এক ধাপ পিছায়"
+   },
+   {
+    "en": "Say + that; tell + person + that",
+    "bn": "say-এর পরে সরাসরি that, tell-এর পরে ব্যক্তি"
+   },
+   {
+    "en": "Questions become statements: He asked where I lived",
+    "bn": "প্রশ্ন সাধারণ বাক্যের ক্রমে"
+   }
+  ],
+  "examples": [
+   {
+    "en": "She said that she was tired.",
+    "bn": "সে বলল সে ক্লান্ত।"
+   },
+   {
+    "en": "He told me that the meeting had been cancelled.",
+    "bn": "সে জানাল মিটিং বাতিল হয়েছে।"
+   },
+   {
+    "en": "They asked if I could start on Monday.",
+    "bn": "তারা জিজ্ঞেস করল সোমবার শুরু করতে পারব কি না।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He said me that he was busy.",
+    "right": "He told me that he was busy.",
+    "bnWhy": "ব্যক্তি থাকলে tell।"
+   },
+   {
+    "wrong": "She asked where did I live.",
+    "right": "She asked where I lived.",
+    "bnWhy": "ভেতরে প্রশ্নের ক্রম নয়।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "He ___ me he would be late.",
+    "options": [
+     "said",
+     "told",
+     "asked"
+    ],
+    "answer": "told"
+   },
+   {
+    "prompt": "She asked me what time ___.",
+    "options": [
+     "was it",
+     "it was",
+     "is it"
+    ],
+    "answer": "it was"
+   },
+   {
+    "prompt": "\"I will help.\" → He said he ___ help.",
+    "options": [
+     "will",
+     "would",
+     "can"
+    ],
+    "answer": "would"
+   }
+  ]
+ },
+ {
+  "slug": "narrative-tenses",
+  "title": "Telling a story in the past",
+  "bnTitle": "গল্প বলার কাল",
+  "level": "B2",
+  "intro": "গল্প বলতে তিনটা অতীত কাল মিশিয়ে ব্যবহার করতে হয়। এতে ঘটনার ক্রম স্পষ্ট হয়।",
+  "rules": [
+   {
+    "en": "Past simple for the main events in order",
+    "bn": "মূল ঘটনাগুলো ক্রমানুসারে"
+   },
+   {
+    "en": "Past continuous for the background scene",
+    "bn": "পটভূমির চলমান দৃশ্য"
+   },
+   {
+    "en": "Past perfect for something that happened earlier",
+    "bn": "আগে ঘটে যাওয়া ঘটনা"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The sun was setting when we reached the beach.",
+    "bn": "আমরা সৈকতে পৌঁছালাম, তখন সূর্য ডুবছিল।"
+   },
+   {
+    "en": "By the time I arrived, the meeting had started.",
+    "bn": "আমি পৌঁছানোর আগেই মিটিং শুরু হয়ে গিয়েছিল।"
+   },
+   {
+    "en": "She realised she had left her passport at home.",
+    "bn": "সে বুঝল পাসপোর্ট বাসায় ফেলে এসেছে।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "When I reached, the train already left.",
+    "right": "When I arrived, the train had already left.",
+    "bnWhy": "আগের ঘটনায় past perfect; reach-এর পরে জায়গা লাগে।"
+   },
+   {
+    "wrong": "I was knowing she lied.",
+    "right": "I knew she had lied.",
+    "bnWhy": "অবস্থাবাচক ক্রিয়া, আর আগের ঘটনা।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "When we got there, everyone ___ home.",
+    "options": [
+     "went",
+     "had gone",
+     "was going"
+    ],
+    "answer": "had gone"
+   },
+   {
+    "prompt": "It ___ heavily as we left the house.",
+    "options": [
+     "rained",
+     "was raining",
+     "had rained"
+    ],
+    "answer": "was raining"
+   },
+   {
+    "prompt": "She ___ the door and walked in.",
+    "options": [
+     "was opening",
+     "opened",
+     "had opened"
+    ],
+    "answer": "opened"
+   }
+  ]
+ },
+ {
+  "slug": "future-continuous-perfect",
+  "title": "I'll be working / I'll have finished",
+  "bnTitle": "ভবিষ্যতের চলমান ও পূর্ণ কাল",
+  "level": "B2",
+  "intro": "ভবিষ্যতের কোনো মুহূর্তে কী চলবে, আর কোন সময়ের মধ্যে কী শেষ হবে: অফিস আর পরিকল্পনায় খুব কাজের।",
+  "rules": [
+   {
+    "en": "Will be + -ing for an action in progress at a future time",
+    "bn": "ভবিষ্যতের নির্দিষ্ট সময়ে চলবে"
+   },
+   {
+    "en": "Will have + past participle for something finished before a future time",
+    "bn": "নির্দিষ্ট সময়ের আগেই শেষ হবে"
+   },
+   {
+    "en": "By + time is a strong signal for future perfect",
+    "bn": "by + সময় থাকলে future perfect"
+   }
+  ],
+  "examples": [
+   {
+    "en": "This time tomorrow, I'll be flying to Dubai.",
+    "bn": "কাল এই সময়ে দুবাই উড়ে যাব।"
+   },
+   {
+    "en": "By Friday, we'll have finished the design.",
+    "bn": "শুক্রবারের মধ্যে ডিজাইন শেষ হয়ে যাবে।"
+   },
+   {
+    "en": "Will you be using the car tonight?",
+    "bn": "আজ রাতে কি গাড়িটা লাগবে? (ভদ্র প্রশ্ন)"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "By next year I will finish my degree.",
+    "right": "By next year I will have finished my degree.",
+    "bnWhy": "by-এর সাথে future perfect।"
+   },
+   {
+    "wrong": "At 8 pm I will watch the match.",
+    "right": "At 8 pm I'll be watching the match.",
+    "bnWhy": "নির্দিষ্ট সময়ে চলমান কাজ।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "By 2030, the city ___ a metro line.",
+    "options": [
+     "will build",
+     "will have built",
+     "builds"
+    ],
+    "answer": "will have built"
+   },
+   {
+    "prompt": "Don't call at nine; I ___ dinner.",
+    "options": [
+     "will have",
+     "will be having",
+     "have had"
+    ],
+    "answer": "will be having"
+   },
+   {
+    "prompt": "She ___ for ten years by June.",
+    "options": [
+     "will work",
+     "will have worked",
+     "works"
+    ],
+    "answer": "will have worked"
+   }
+  ]
+ },
+ {
+  "slug": "modal-perfects",
+  "title": "Must have, should have, could have",
+  "bnTitle": "অতীত নিয়ে অনুমান ও আফসোস",
+  "level": "B2",
+  "intro": "অতীত নিয়ে অনুমান, সমালোচনা বা আফসোস প্রকাশে modal + have + তৃতীয় রূপ।",
+  "rules": [
+   {
+    "en": "Must have done = I'm sure it happened",
+    "bn": "নিশ্চিত অনুমান"
+   },
+   {
+    "en": "Can't have done = I'm sure it didn't happen",
+    "bn": "নিশ্চিত যে হয়নি"
+   },
+   {
+    "en": "Should have done = it was right but didn't happen",
+    "bn": "উচিত ছিল, করা হয়নি"
+   },
+   {
+    "en": "Could/might have done = possible in the past",
+    "bn": "হয়তো হয়েছিল"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The streets are wet. It must have rained.",
+    "bn": "রাস্তা ভেজা। নিশ্চয়ই বৃষ্টি হয়েছিল।"
+   },
+   {
+    "en": "You should have told me earlier.",
+    "bn": "আগে বলা উচিত ছিল।"
+   },
+   {
+    "en": "He can't have finished already; it's huge.",
+    "bn": "এত তাড়াতাড়ি শেষ করতে পারেনি; কাজটা বিশাল।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He must went home.",
+    "right": "He must have gone home.",
+    "bnWhy": "modal + have + তৃতীয় রূপ।"
+   },
+   {
+    "wrong": "You should told me.",
+    "right": "You should have told me.",
+    "bnWhy": "have বাদ যাবে না।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "She isn't answering. She ___ asleep.",
+    "options": [
+     "must have fallen",
+     "must fall",
+     "should fall"
+    ],
+    "answer": "must have fallen"
+   },
+   {
+    "prompt": "I ___ studied harder; I failed.",
+    "options": [
+     "must have",
+     "should have",
+     "can't have"
+    ],
+    "answer": "should have"
+   },
+   {
+    "prompt": "They ___ seen us; we were hidden.",
+    "options": [
+     "can't have",
+     "must have",
+     "should have"
+    ],
+    "answer": "can't have"
+   }
+  ]
+ },
+ {
+  "slug": "wish-if-only",
+  "title": "I wish / If only",
+  "bnTitle": "ইচ্ছা ও আফসোস",
+  "level": "B2",
+  "intro": "যা নেই তা চাওয়া বা অতীতের আফসোস প্রকাশে wish আর if only, সাথে এক ধাপ পিছানো কাল।",
+  "rules": [
+   {
+    "en": "Wish + past simple for present wishes",
+    "bn": "এখনকার ইচ্ছায় past simple"
+   },
+   {
+    "en": "Wish + past perfect for past regrets",
+    "bn": "অতীতের আফসোসে past perfect"
+   },
+   {
+    "en": "Wish + would for annoying habits of others",
+    "bn": "অন্যের বিরক্তিকর অভ্যাসে would"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I wish I spoke French.",
+    "bn": "ফরাসি বলতে পারলে ভালো হতো।"
+   },
+   {
+    "en": "If only I had saved more money.",
+    "bn": "ইশ্‌, যদি আরও টাকা জমাতাম।"
+   },
+   {
+    "en": "I wish you would stop interrupting.",
+    "bn": "তুমি কথার মাঝে বাধা দেওয়া থামালে ভালো হতো।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I wish I have a car.",
+    "right": "I wish I had a car.",
+    "bnWhy": "wish-এর পরে এক ধাপ পিছানো কাল।"
+   },
+   {
+    "wrong": "I wish I didn't say that yesterday.",
+    "right": "I wish I hadn't said that yesterday.",
+    "bnWhy": "অতীতের আফসোসে past perfect।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "I wish I ___ taller.",
+    "options": [
+     "am",
+     "were",
+     "will be"
+    ],
+    "answer": "were"
+   },
+   {
+    "prompt": "If only we ___ the earlier bus.",
+    "options": [
+     "caught",
+     "had caught",
+     "catch"
+    ],
+    "answer": "had caught"
+   },
+   {
+    "prompt": "I wish the neighbours ___ so noisy.",
+    "options": [
+     "wouldn't be",
+     "won't be",
+     "aren't"
+    ],
+    "answer": "wouldn't be"
+   }
+  ]
+ },
+ {
+  "slug": "causative",
+  "title": "I had my hair cut",
+  "bnTitle": "অন্যকে দিয়ে করানো",
+  "level": "B2",
+  "intro": "কাজটা নিজে না করে অন্যকে দিয়ে করালে have/get something done। বাংলার “করিয়ে নেওয়া”।",
+  "rules": [
+   {
+    "en": "Have + object + past participle",
+    "bn": "have + জিনিস + তৃতীয় রূপ"
+   },
+   {
+    "en": "Get + object + past participle is more informal",
+    "bn": "get একটু অনানুষ্ঠানিক"
+   },
+   {
+    "en": "Have someone do / get someone to do for the person",
+    "bn": "ব্যক্তিকে দিয়ে করানোর কাঠামো"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I had my laptop repaired.",
+    "bn": "ল্যাপটপটা সারিয়ে নিলাম।"
+   },
+   {
+    "en": "We're getting the flat painted next week.",
+    "bn": "আগামী সপ্তাহে ফ্ল্যাট রং করাচ্ছি।"
+   },
+   {
+    "en": "I'll have my assistant send you the file.",
+    "bn": "আমার সহকারীকে দিয়ে ফাইলটা পাঠিয়ে দেব।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I cut my hair at the salon.",
+    "right": "I had my hair cut at the salon.",
+    "bnWhy": "নিজে কাটলে না, কাটিয়ে নিলে causative।"
+   },
+   {
+    "wrong": "I got him fix the tap.",
+    "right": "I got him to fix the tap.",
+    "bnWhy": "get + ব্যক্তি + to।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "She ___ her car serviced every year.",
+    "options": [
+     "has",
+     "makes",
+     "does"
+    ],
+    "answer": "has"
+   },
+   {
+    "prompt": "I need to get my passport ___.",
+    "options": [
+     "renew",
+     "renewed",
+     "renewing"
+    ],
+    "answer": "renewed"
+   },
+   {
+    "prompt": "I'll have the driver ___ you up.",
+    "options": [
+     "pick",
+     "to pick",
+     "picked"
+    ],
+    "answer": "pick"
+   }
+  ]
+ },
+ {
+  "slug": "so-such-too-enough",
+  "title": "So, such, too, enough",
+  "bnTitle": "মাত্রা বোঝানো",
+  "level": "B2",
+  "intro": "বেশি বা যথেষ্ট বোঝাতে চারটা শব্দ, প্রত্যেকটার জায়গা আলাদা।",
+  "rules": [
+   {
+    "en": "So + adjective; such + (a) + adjective + noun",
+    "bn": "so বিশেষণের আগে, such বিশেষ্যসহ"
+   },
+   {
+    "en": "Too + adjective = more than is good",
+    "bn": "প্রয়োজনের বেশি, নেতিবাচক"
+   },
+   {
+    "en": "Adjective + enough; enough + noun",
+    "bn": "বিশেষণের পরে enough, বিশেষ্যের আগে"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The film was so boring that I left.",
+    "bn": "সিনেমাটা এত বিরক্তিকর যে উঠে গেলাম।"
+   },
+   {
+    "en": "It was such a long day.",
+    "bn": "কী লম্বা একটা দিন গেল।"
+   },
+   {
+    "en": "He isn't old enough to drive.",
+    "bn": "গাড়ি চালানোর মতো বয়স ওর হয়নি।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "It is too much hot today.",
+    "right": "It is too hot today.",
+    "bnWhy": "too সরাসরি বিশেষণের আগে।"
+   },
+   {
+    "wrong": "She is enough tall.",
+    "right": "She is tall enough.",
+    "bnWhy": "বিশেষণের পরে enough।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "It was ___ a beautiful view.",
+    "options": [
+     "so",
+     "such",
+     "too"
+    ],
+    "answer": "such"
+   },
+   {
+    "prompt": "The bag is ___ heavy to carry.",
+    "options": [
+     "enough",
+     "too",
+     "such"
+    ],
+    "answer": "too"
+   },
+   {
+    "prompt": "We don't have ___ chairs.",
+    "options": [
+     "enough",
+     "too",
+     "so"
+    ],
+    "answer": "enough"
+   }
+  ]
+ },
+ {
+  "slug": "quantifiers",
+  "title": "Few, a few, little, a little",
+  "bnTitle": "পরিমাণের সূক্ষ্মতা",
+  "level": "B2",
+  "intro": "একটা “a” অর্থ পুরো বদলে দেয়: few মানে প্রায় নেই, a few মানে কয়েকটা আছে।",
+  "rules": [
+   {
+    "en": "Few/little = not many/much (negative feeling)",
+    "bn": "প্রায় নেই, হতাশাব্যঞ্জক"
+   },
+   {
+    "en": "A few/a little = some (positive feeling)",
+    "bn": "কিছু আছে, ইতিবাচক"
+   },
+   {
+    "en": "Few/a few with countable; little/a little with uncountable",
+    "bn": "গোনা গেলে few, না গেলে little"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Few people came, so we cancelled.",
+    "bn": "খুব কম লোক এল, তাই বাতিল করলাম।"
+   },
+   {
+    "en": "I have a few questions.",
+    "bn": "আমার কয়েকটা প্রশ্ন আছে।"
+   },
+   {
+    "en": "There's a little milk left.",
+    "bn": "একটু দুধ বাকি আছে।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I have few money.",
+    "right": "I have little money.",
+    "bnWhy": "money গোনা যায় না।"
+   },
+   {
+    "wrong": "Few students passed, which was great.",
+    "right": "A few students passed, which was great.",
+    "bnWhy": "ইতিবাচক অর্থে a few।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "Hurry, we have ___ time.",
+    "options": [
+     "few",
+     "little",
+     "a few"
+    ],
+    "answer": "little"
+   },
+   {
+    "prompt": "I've made ___ friends here; I'm happy.",
+    "options": [
+     "few",
+     "a few",
+     "little"
+    ],
+    "answer": "a few"
+   },
+   {
+    "prompt": "Very ___ people know this.",
+    "options": [
+     "few",
+     "little",
+     "a little"
+    ],
+    "answer": "few"
+   }
+  ]
+ },
+ {
+  "slug": "dependent-prepositions",
+  "title": "Interested in, good at, depend on",
+  "bnTitle": "নির্দিষ্ট প্রিপোজিশন",
+  "level": "B2",
+  "intro": "কিছু শব্দের সাথে নির্দিষ্ট প্রিপোজিশন জোড়া থাকে। এগুলো জোড়া হিসেবেই শিখতে হয়।",
+  "rules": [
+   {
+    "en": "Adjective + preposition: good at, interested in, afraid of",
+    "bn": "বিশেষণ + নির্দিষ্ট প্রিপোজিশন"
+   },
+   {
+    "en": "Verb + preposition: depend on, apply for, consist of",
+    "bn": "ক্রিয়া + নির্দিষ্ট প্রিপোজিশন"
+   },
+   {
+    "en": "Noun + preposition: reason for, increase in, solution to",
+    "bn": "বিশেষ্য + নির্দিষ্ট প্রিপোজিশন"
+   }
+  ],
+  "examples": [
+   {
+    "en": "She's very good at negotiating.",
+    "bn": "সে দর-কষাকষিতে খুব ভালো।"
+   },
+   {
+    "en": "It depends on the weather.",
+    "bn": "এটা আবহাওয়ার ওপর নির্ভর করে।"
+   },
+   {
+    "en": "There's been a sharp increase in prices.",
+    "bn": "দামে তীব্র বৃদ্ধি হয়েছে।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I am interested about this job.",
+    "right": "I am interested in this job.",
+    "bnWhy": "interested in।"
+   },
+   {
+    "wrong": "It depends of you.",
+    "right": "It depends on you.",
+    "bnWhy": "depend on।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "I applied ___ the scholarship.",
+    "options": [
+     "to",
+     "for",
+     "on"
+    ],
+    "answer": "for"
+   },
+   {
+    "prompt": "Is there a solution ___ this problem?",
+    "options": [
+     "to",
+     "for",
+     "of"
+    ],
+    "answer": "to"
+   },
+   {
+    "prompt": "He's married ___ a doctor.",
+    "options": [
+     "with",
+     "to",
+     "by"
+    ],
+    "answer": "to"
+   }
+  ]
+ },
+ {
+  "slug": "reporting-verbs",
+  "title": "She advised me to… / He denied…",
+  "bnTitle": "উদ্ধৃতির ক্রিয়ার কাঠামো",
+  "level": "C1",
+  "intro": "said আর told ছাড়িয়ে যাও: advise, deny, insist, accuse; প্রতিটার নিজস্ব কাঠামো আছে।",
+  "rules": [
+   {
+    "en": "Verb + to: agree, offer, refuse, promise",
+    "bn": "এগুলোর পরে to"
+   },
+   {
+    "en": "Verb + person + to: advise, warn, urge, remind",
+    "bn": "ব্যক্তি + to"
+   },
+   {
+    "en": "Verb + -ing: deny, admit, suggest, recommend",
+    "bn": "এগুলোর পরে -ing"
+   },
+   {
+    "en": "Verb + preposition + -ing: accuse of, insist on, apologise for",
+    "bn": "প্রিপোজিশন + -ing"
+   }
+  ],
+  "examples": [
+   {
+    "en": "She refused to sign the contract.",
+    "bn": "সে চুক্তিতে সই করতে অস্বীকার করল।"
+   },
+   {
+    "en": "He denied taking the money.",
+    "bn": "সে টাকা নেওয়ার কথা অস্বীকার করল।"
+   },
+   {
+    "en": "They accused him of lying.",
+    "bn": "তারা তাকে মিথ্যা বলার অভিযোগ করল।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He denied to take it.",
+    "right": "He denied taking it.",
+    "bnWhy": "deny + -ing।"
+   },
+   {
+    "wrong": "She suggested me to apply.",
+    "right": "She suggested that I apply / suggested applying.",
+    "bnWhy": "suggest + ব্যক্তি + to নয়।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "The doctor advised me ___ rest.",
+    "options": [
+     "to",
+     "for",
+     "taking"
+    ],
+    "answer": "to"
+   },
+   {
+    "prompt": "He apologised ___ late.",
+    "options": [
+     "to be",
+     "for being",
+     "being"
+    ],
+    "answer": "for being"
+   },
+   {
+    "prompt": "She insisted ___ the bill.",
+    "options": [
+     "to pay",
+     "on paying",
+     "paying"
+    ],
+    "answer": "on paying"
+   }
+  ]
+ },
+ {
+  "slug": "participle-clauses",
+  "title": "Having finished, she left",
+  "bnTitle": "পার্টিসিপল দিয়ে বাক্য ছোট করা",
+  "level": "C1",
+  "intro": "দুটো বাক্যকে সংক্ষিপ্ত আর মার্জিত করতে -ing বা -ed দিয়ে শুরু করা যায়। লিখিত ইংরেজিতে খুব প্রচলিত।",
+  "rules": [
+   {
+    "en": "-ing clause for actions at the same time or reason",
+    "bn": "একই সময়ের বা কারণের কাজ"
+   },
+   {
+    "en": "Having + past participle for an earlier action",
+    "bn": "আগে শেষ হওয়া কাজ"
+   },
+   {
+    "en": "Past participle clause for passive meaning",
+    "bn": "কর্মবাচ্য অর্থে তৃতীয় রূপ"
+   },
+   {
+    "en": "The subject of both parts must be the same",
+    "bn": "দুই অংশের কর্তা এক হতে হবে"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Walking home, I met an old friend.",
+    "bn": "বাসায় হাঁটতে হাঁটতে এক পুরোনো বন্ধুর সাথে দেখা।"
+   },
+   {
+    "en": "Having finished the report, she went home.",
+    "bn": "রিপোর্ট শেষ করে সে বাসায় গেল।"
+   },
+   {
+    "en": "Built in 1905, the house needs repairs.",
+    "bn": "১৯০৫ সালে তৈরি বাড়িটার মেরামত দরকার।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Being a rainy day, we stayed in.",
+    "right": "As it was a rainy day, we stayed in.",
+    "bnWhy": "কর্তা মেলেনি; “আমরা” তো বৃষ্টির দিন নই।"
+   },
+   {
+    "wrong": "Finished the work, he left.",
+    "right": "Having finished the work, he left.",
+    "bnWhy": "আগের কাজে having + তৃতীয় রূপ।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "___ by the noise, the baby woke up.",
+    "options": [
+     "Disturbing",
+     "Disturbed",
+     "Having disturbed"
+    ],
+    "answer": "Disturbed"
+   },
+   {
+    "prompt": "___ the email, I called him.",
+    "options": [
+     "Having read",
+     "Read",
+     "Being read"
+    ],
+    "answer": "Having read"
+   },
+   {
+    "prompt": "Not ___ what to say, she stayed quiet.",
+    "options": [
+     "known",
+     "knowing",
+     "having known"
+    ],
+    "answer": "knowing"
+   }
+  ]
+ },
+ {
+  "slug": "advanced-passive",
+  "title": "It is said that… / He is believed to…",
+  "bnTitle": "নৈর্ব্যক্তিক কর্মবাচ্য",
+  "level": "C1",
+  "intro": "খবর আর একাডেমিক লেখায় গুজব বা প্রচলিত ধারণা নৈর্ব্যক্তিকভাবে বলতে এই কাঠামো।",
+  "rules": [
+   {
+    "en": "It is said/believed/thought + that + clause",
+    "bn": "It is said that…"
+   },
+   {
+    "en": "Subject + is said/believed + to + infinitive",
+    "bn": "Subject is said to…"
+   },
+   {
+    "en": "For the past: is said to have + past participle",
+    "bn": "অতীতের জন্য to have + তৃতীয় রূপ"
+   }
+  ],
+  "examples": [
+   {
+    "en": "It is believed that the fire started in the kitchen.",
+    "bn": "ধারণা করা হয় আগুন রান্নাঘর থেকে লেগেছিল।"
+   },
+   {
+    "en": "The minister is said to be furious.",
+    "bn": "শোনা যাচ্ছে মন্ত্রী ক্ষুব্ধ।"
+   },
+   {
+    "en": "The painting is thought to have been stolen in 1990.",
+    "bn": "মনে করা হয় ছবিটা ১৯৯০ সালে চুরি হয়েছিল।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "It is said him to be rich.",
+    "right": "He is said to be rich.",
+    "bnWhy": "কাঠামো মেলাতে হবে।"
+   },
+   {
+    "wrong": "She is believed to leave yesterday.",
+    "right": "She is believed to have left yesterday.",
+    "bnWhy": "অতীতে to have + তৃতীয় রূপ।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "The company ___ to be in debt.",
+    "options": [
+     "says",
+     "is said",
+     "is saying"
+    ],
+    "answer": "is said"
+   },
+   {
+    "prompt": "It ___ that prices will rise.",
+    "options": [
+     "expects",
+     "is expected",
+     "expected"
+    ],
+    "answer": "is expected"
+   },
+   {
+    "prompt": "He is thought ___ the country last week.",
+    "options": [
+     "to leave",
+     "to have left",
+     "leaving"
+    ],
+    "answer": "to have left"
+   }
+  ]
+ },
+ {
+  "slug": "mixed-conditionals",
+  "title": "If I had studied, I would be…",
+  "bnTitle": "মিশ্র শর্ত",
+  "level": "C1",
+  "intro": "অতীতের কারণ বর্তমানের ফল, বা বর্তমানের অবস্থা অতীতের ফল: দুই কাল মিলিয়ে শর্ত।",
+  "rules": [
+   {
+    "en": "Past condition → present result: if + had done, would do",
+    "bn": "অতীতের কারণে এখনকার ফল"
+   },
+   {
+    "en": "Present condition → past result: if + past, would have done",
+    "bn": "এখনকার অবস্থার কারণে অতীতের ফল"
+   }
+  ],
+  "examples": [
+   {
+    "en": "If I had taken the job, I would be living in Dubai now.",
+    "bn": "চাকরিটা নিলে এখন দুবাই থাকতাম।"
+   },
+   {
+    "en": "If she weren't so shy, she would have spoken up.",
+    "bn": "সে এত লাজুক না হলে কথা বলত।"
+   },
+   {
+    "en": "If we had left earlier, we wouldn't be stuck in traffic.",
+    "bn": "আগে বের হলে এখন যানজটে আটকে থাকতাম না।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "If I studied medicine, I would be a doctor now.",
+    "right": "If I had studied medicine, I would be a doctor now.",
+    "bnWhy": "অতীতের কারণে past perfect।"
+   },
+   {
+    "wrong": "If he was more careful, he wouldn't crash yesterday.",
+    "right": "If he were more careful, he wouldn't have crashed yesterday.",
+    "bnWhy": "অতীতের ফলে would have।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "If I ___ that bus, I'd be home now.",
+    "options": [
+     "caught",
+     "had caught",
+     "catch"
+    ],
+    "answer": "had caught"
+   },
+   {
+    "prompt": "If he spoke English, he ___ the job last year.",
+    "options": [
+     "would get",
+     "would have got",
+     "gets"
+    ],
+    "answer": "would have got"
+   },
+   {
+    "prompt": "If you hadn't helped me, I ___ in trouble now.",
+    "options": [
+     "would be",
+     "would have been",
+     "am"
+    ],
+    "answer": "would be"
+   }
+  ]
+ },
+ {
+  "slug": "inversion",
+  "title": "Never have I seen… / Not only…",
+  "bnTitle": "জোর দিতে উল্টো ক্রম",
+  "level": "C1",
+  "intro": "বাক্যের শুরুতে নেতিবাচক বা সীমিতকারী শব্দ বসালে প্রশ্নের মতো উল্টো ক্রম হয়। আনুষ্ঠানিক আর জোরালো শোনায়।",
+  "rules": [
+   {
+    "en": "Negative adverbial + auxiliary + subject: Never have I…",
+    "bn": "নেতিবাচক শব্দ + সহায়ক ক্রিয়া + কর্তা"
+   },
+   {
+    "en": "Common starters: never, rarely, seldom, not only, little, hardly…when, no sooner…than",
+    "bn": "প্রচলিত শুরু"
+   },
+   {
+    "en": "Only + time phrase also inverts: Only then did I…",
+    "bn": "Only দিয়ে শুরু হলেও উল্টো ক্রম"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Never have I seen such a crowd.",
+    "bn": "এমন ভিড় কখনো দেখিনি।"
+   },
+   {
+    "en": "Not only did she win, but she also broke the record.",
+    "bn": "সে শুধু জেতেনি, রেকর্ডও ভেঙেছে।"
+   },
+   {
+    "en": "Hardly had we sat down when the lights went out.",
+    "bn": "বসতে না বসতেই বিদ্যুৎ চলে গেল।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Rarely I go to the cinema.",
+    "right": "Rarely do I go to the cinema.",
+    "bnWhy": "উল্টো ক্রম লাগবে।"
+   },
+   {
+    "wrong": "No sooner I arrived than it rained.",
+    "right": "No sooner had I arrived than it rained.",
+    "bnWhy": "had + কর্তা।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "Seldom ___ such talent.",
+    "options": [
+     "we see",
+     "do we see",
+     "we do see"
+    ],
+    "answer": "do we see"
+   },
+   {
+    "prompt": "Only later ___ the truth.",
+    "options": [
+     "I realised",
+     "did I realise",
+     "realised I"
+    ],
+    "answer": "did I realise"
+   },
+   {
+    "prompt": "Little ___ what was coming.",
+    "options": [
+     "did they know",
+     "they knew",
+     "knew they"
+    ],
+    "answer": "did they know"
+   }
+  ]
+ },
+ {
+  "slug": "cleft-sentences",
+  "title": "What I need is… / It was Rafi who…",
+  "bnTitle": "জোর দেওয়ার বাক্য",
+  "level": "C1",
+  "intro": "বাক্যের একটা অংশকে আলাদা করে জোর দিতে বাক্যকে দুই ভাগ করা হয়। কথ্য আর লিখিত দুই ক্ষেত্রেই শক্তিশালী।",
+  "rules": [
+   {
+    "en": "It is/was + focus + who/that + rest",
+    "bn": "It was … who/that …"
+   },
+   {
+    "en": "What + clause + is/was + focus",
+    "bn": "What I want is …"
+   },
+   {
+    "en": "All I + verb + is…, The thing that…",
+    "bn": "All I need is …"
+   }
+  ],
+  "examples": [
+   {
+    "en": "It was Rafi who found the mistake.",
+    "bn": "ভুলটা রাফিই ধরেছিল।"
+   },
+   {
+    "en": "What I really need is more time.",
+    "bn": "আমার আসলে দরকার আরও সময়।"
+   },
+   {
+    "en": "All I did was ask a question.",
+    "bn": "আমি শুধু একটা প্রশ্ন করেছিলাম।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "What I need it is rest.",
+    "right": "What I need is rest.",
+    "bnWhy": "বাড়তি it নয়।"
+   },
+   {
+    "wrong": "It was in 2020 when I moved.",
+    "right": "It was in 2020 that I moved.",
+    "bnWhy": "সময়কে জোর দিলে that।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "___ annoys me is the noise.",
+    "options": [
+     "It",
+     "What",
+     "That"
+    ],
+    "answer": "What"
+   },
+   {
+    "prompt": "It was my mother ___ taught me to cook.",
+    "options": [
+     "which",
+     "who",
+     "what"
+    ],
+    "answer": "who"
+   },
+   {
+    "prompt": "___ I want is a quiet weekend.",
+    "options": [
+     "All",
+     "It",
+     "That"
+    ],
+    "answer": "All"
+   }
+  ]
+ },
+ {
+  "slug": "unreal-past",
+  "title": "It's time we… / I'd rather you…",
+  "bnTitle": "অবাস্তব অতীত কাল",
+  "level": "C1",
+  "intro": "কিছু কাঠামোর পরে বর্তমান বোঝালেও অতীত কাল বসে, কারণ তা এখনো বাস্তব নয়।",
+  "rules": [
+   {
+    "en": "It's (high) time + subject + past simple",
+    "bn": "এখনই করা উচিত ছিল"
+   },
+   {
+    "en": "I'd rather + subject + past simple for another person",
+    "bn": "অন্যজনের ব্যাপারে পছন্দ"
+   },
+   {
+    "en": "As if / as though + past for unreal comparison",
+    "bn": "যেন… (অবাস্তব তুলনা)"
+   }
+  ],
+  "examples": [
+   {
+    "en": "It's time we left.",
+    "bn": "এবার আমাদের বের হওয়া উচিত।"
+   },
+   {
+    "en": "I'd rather you didn't smoke here.",
+    "bn": "এখানে ধূমপান না করলেই ভালো হয়।"
+   },
+   {
+    "en": "He talks as if he owned the company.",
+    "bn": "সে এমনভাবে কথা বলে যেন কোম্পানিটা তার।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "It's time we go.",
+    "right": "It's time we went.",
+    "bnWhy": "It's time-এর পরে past simple।"
+   },
+   {
+    "wrong": "I'd rather you don't call so late.",
+    "right": "I'd rather you didn't call so late.",
+    "bnWhy": "অন্যজনের ব্যাপারে past।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "It's high time you ___ a job.",
+    "options": [
+     "find",
+     "found",
+     "will find"
+    ],
+    "answer": "found"
+   },
+   {
+    "prompt": "I'd rather she ___ the truth.",
+    "options": [
+     "knows",
+     "knew",
+     "will know"
+    ],
+    "answer": "knew"
+   },
+   {
+    "prompt": "She acts as though nothing ___.",
+    "options": [
+     "happens",
+     "had happened",
+     "happen"
+    ],
+    "answer": "had happened"
+   }
+  ]
+ },
+ {
+  "slug": "subjunctive",
+  "title": "I suggest that he be…",
+  "bnTitle": "আনুষ্ঠানিক সাবজাংটিভ",
+  "level": "C1",
+  "intro": "আনুষ্ঠানিক প্রস্তাব, দাবি বা জরুরি কিছু বোঝাতে কিছু ক্রিয়ার পরে ক্রিয়ার মূল রূপ বসে।",
+  "rules": [
+   {
+    "en": "Suggest, recommend, insist, demand, request + that + base verb",
+    "bn": "that-এর পরে মূল রূপ, -s ছাড়া"
+   },
+   {
+    "en": "It is essential/vital/important that + base verb",
+    "bn": "গুরুত্ব বোঝাতে"
+   },
+   {
+    "en": "Be stays be: that he be present",
+    "bn": "be-ও মূল রূপে থাকে"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The board recommended that she be promoted.",
+    "bn": "বোর্ড সুপারিশ করল যেন তাকে পদোন্নতি দেওয়া হয়।"
+   },
+   {
+    "en": "It is vital that every passenger wear a seatbelt.",
+    "bn": "প্রত্যেক যাত্রীর সিটবেল্ট পরা অত্যাবশ্যক।"
+   },
+   {
+    "en": "They demanded that the decision be reversed.",
+    "bn": "তারা দাবি করল সিদ্ধান্ত প্রত্যাহার করা হোক।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I insist that he comes.",
+    "right": "I insist that he come.",
+    "bnWhy": "আনুষ্ঠানিকভাবে -s ছাড়া।"
+   },
+   {
+    "wrong": "It's essential that she is there.",
+    "right": "It's essential that she be there.",
+    "bnWhy": "be-এর মূল রূপ।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "The doctor recommended that he ___ smoking.",
+    "options": [
+     "stops",
+     "stop",
+     "stopped"
+    ],
+    "answer": "stop"
+   },
+   {
+    "prompt": "It is crucial that the data ___ accurate.",
+    "options": [
+     "is",
+     "be",
+     "are"
+    ],
+    "answer": "be"
+   },
+   {
+    "prompt": "She requested that the meeting ___ postponed.",
+    "options": [
+     "is",
+     "be",
+     "was"
+    ],
+    "answer": "be"
+   }
+  ]
+ },
+ {
+  "slug": "discourse-markers",
+  "title": "Furthermore, nevertheless, in contrast",
+  "bnTitle": "যুক্তির সংযোজক",
+  "level": "C1",
+  "intro": "লেখাকে যৌক্তিক আর প্রবাহমান করতে সঠিক সংযোজক। আইইএলটিএস রাইটিংয়ে এগুলো নম্বর বাড়ায়, যদি অতিরিক্ত না হয়।",
+  "rules": [
+   {
+    "en": "Adding: furthermore, moreover, in addition",
+    "bn": "যোগ করা"
+   },
+   {
+    "en": "Contrasting: however, nevertheless, in contrast, whereas",
+    "bn": "বৈপরীত্য"
+   },
+   {
+    "en": "Result: consequently, therefore, as a result",
+    "bn": "ফলাফল"
+   },
+   {
+    "en": "Don't start every sentence with one",
+    "bn": "প্রতিটা বাক্যের শুরুতে বসাবে না"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The plan is cheap. Furthermore, it is quick to implement.",
+    "bn": "পরিকল্পনাটা সস্তা। তদুপরি, দ্রুত বাস্তবায়নযোগ্য।"
+   },
+   {
+    "en": "Sales fell; nevertheless, profits rose.",
+    "bn": "বিক্রি কমেছে; তা সত্ত্বেও মুনাফা বেড়েছে।"
+   },
+   {
+    "en": "Demand grew. Consequently, prices increased.",
+    "bn": "চাহিদা বাড়ল। ফলে দাম বাড়ল।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Moreover, but it is expensive.",
+    "right": "However, it is expensive.",
+    "bnWhy": "moreover মানে যোগ, বৈপরীত্য নয়।"
+   },
+   {
+    "wrong": "In the other hand",
+    "right": "On the other hand",
+    "bnWhy": "সঠিক রূপ on।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "It rained all day. ___, the match went ahead.",
+    "options": [
+     "Moreover",
+     "Nevertheless",
+     "Therefore"
+    ],
+    "answer": "Nevertheless"
+   },
+   {
+    "prompt": "The road was closed; ___, we took a detour.",
+    "options": [
+     "consequently",
+     "whereas",
+     "furthermore"
+    ],
+    "answer": "consequently"
+   },
+   {
+    "prompt": "Cities are noisy, ___ villages are quiet.",
+    "options": [
+     "whereas",
+     "moreover",
+     "therefore"
+    ],
+    "answer": "whereas"
+   }
+  ]
+ },
+ {
+  "slug": "hedging-language",
+  "title": "It seems that… / tends to…",
+  "bnTitle": "দাবি নরম করা",
+  "level": "C1",
+  "intro": "একাডেমিক আর পেশাদার ইংরেজিতে চূড়ান্ত দাবি এড়িয়ে সতর্ক ভাষা: এটা দুর্বলতা নয়, সততা।",
+  "rules": [
+   {
+    "en": "Modal verbs: may, might, could",
+    "bn": "সম্ভাবনার ক্রিয়া"
+   },
+   {
+    "en": "Verbs: appear, seem, tend, suggest",
+    "bn": "মনে হয়, প্রবণতা আছে"
+   },
+   {
+    "en": "Adverbs: arguably, possibly, largely, to some extent",
+    "bn": "কিছুটা, যুক্তিসাপেক্ষে"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The results suggest that sleep affects memory.",
+    "bn": "ফলাফল ইঙ্গিত দেয় ঘুম স্মৃতিকে প্রভাবিত করে।"
+   },
+   {
+    "en": "Young people tend to prefer online shopping.",
+    "bn": "তরুণরা অনলাইন কেনাকাটা বেশি পছন্দ করার প্রবণতা দেখায়।"
+   },
+   {
+    "en": "This is arguably the best solution.",
+    "bn": "যুক্তিসাপেক্ষে এটাই সেরা সমাধান।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "This proves that phones cause cancer.",
+    "right": "This may indicate a link between phones and cancer.",
+    "bnWhy": "প্রমাণ ছাড়া চূড়ান্ত দাবি নয়।"
+   },
+   {
+    "wrong": "It might possibly perhaps be true.",
+    "right": "It may be true.",
+    "bnWhy": "অতিরিক্ত hedging দুর্বল শোনায়।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "The data ___ that the policy worked.",
+    "options": [
+     "proves",
+     "suggests",
+     "is proving"
+    ],
+    "answer": "suggests"
+   },
+   {
+    "prompt": "Women ___ to live longer than men.",
+    "options": [
+     "tend",
+     "are tending",
+     "tends"
+    ],
+    "answer": "tend"
+   },
+   {
+    "prompt": "This is, ___, the most important factor.",
+    "options": [
+     "arguably",
+     "certainly proves",
+     "surely always"
+    ],
+    "answer": "arguably"
+   }
+  ]
+ },
+ {
+  "slug": "nominalisation",
+  "title": "The decision, the reduction",
+  "bnTitle": "বিশেষ্যকরণ",
+  "level": "C1",
+  "intro": "ক্রিয়াকে বিশেষ্যে রূপ দিলে লেখা আনুষ্ঠানিক আর ঘন হয়। তবে অতিরিক্ত করলে দুর্বোধ্য।",
+  "rules": [
+   {
+    "en": "Turn verbs into nouns: decide → decision, reduce → reduction",
+    "bn": "ক্রিয়া থেকে বিশেষ্য"
+   },
+   {
+    "en": "Turn adjectives into nouns: important → importance",
+    "bn": "বিশেষণ থেকে বিশেষ্য"
+   },
+   {
+    "en": "Useful in formal reports; avoid in friendly emails",
+    "bn": "রিপোর্টে কাজের, বন্ধুসুলভ লেখায় নয়"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The government reduced taxes. → The reduction in taxes boosted spending.",
+    "bn": "কর কমানো ব্যয় বাড়িয়েছে।"
+   },
+   {
+    "en": "The importance of education cannot be overstated.",
+    "bn": "শিক্ষার গুরুত্ব বলে শেষ করা যায় না।"
+   },
+   {
+    "en": "There has been a significant improvement in quality.",
+    "bn": "মানে উল্লেখযোগ্য উন্নতি হয়েছে।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "The implementation of the reduction of the costs was achieved.",
+    "right": "We cut costs.",
+    "bnWhy": "অতিরিক্ত বিশেষ্য দুর্বোধ্য করে।"
+   },
+   {
+    "wrong": "The decide was made.",
+    "right": "The decision was made.",
+    "bnWhy": "সঠিক বিশেষ্য রূপ।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "The ___ of the new law surprised everyone.",
+    "options": [
+     "introduce",
+     "introduction",
+     "introducing"
+    ],
+    "answer": "introduction"
+   },
+   {
+    "prompt": "We noticed a sharp ___ in sales.",
+    "options": [
+     "decline",
+     "declining",
+     "declined"
+    ],
+    "answer": "decline"
+   },
+   {
+    "prompt": "Her ___ to quit shocked us.",
+    "options": [
+     "decide",
+     "decision",
+     "deciding"
+    ],
+    "answer": "decision"
+   }
+  ]
+ },
+ {
+  "slug": "articles-advanced",
+  "title": "The rich, a Mr Khan, the 1990s",
+  "bnTitle": "আর্টিকেলের সূক্ষ্ম নিয়ম",
+  "level": "C1",
+  "intro": "উন্নত স্তরে আর্টিকেলের ব্যবহার আরও সূক্ষ্ম: দল, প্রতিষ্ঠান, দশক আর বিমূর্ত ধারণা।",
+  "rules": [
+   {
+    "en": "The + adjective for a group: the poor, the elderly",
+    "bn": "দল বোঝাতে the + বিশেষণ"
+   },
+   {
+    "en": "No article for institutions used for their purpose: in hospital, at school",
+    "bn": "উদ্দেশ্যে গেলে আর্টিকেল নয়"
+   },
+   {
+    "en": "The for decades, unique things and inventions: the 1990s, the internet",
+    "bn": "দশক, অনন্য জিনিস"
+   },
+   {
+    "en": "A + name = someone called…: a Mr Khan called",
+    "bn": "অপরিচিত নামের আগে a"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The government must help the poor.",
+    "bn": "সরকারকে গরিবদের সাহায্য করতে হবে।"
+   },
+   {
+    "en": "My uncle is in hospital.",
+    "bn": "আমার চাচা হাসপাতালে ভর্তি।"
+   },
+   {
+    "en": "Smartphones changed life in the 2010s.",
+    "bn": "২০১০-এর দশকে স্মার্টফোন জীবন বদলে দিল।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "The life is beautiful.",
+    "right": "Life is beautiful.",
+    "bnWhy": "সাধারণ বিমূর্ত ধারণায় the নয়।"
+   },
+   {
+    "wrong": "She went to the school to study.",
+    "right": "She went to school to study.",
+    "bnWhy": "পড়ার উদ্দেশ্যে school-এ the নয়।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "___ elderly need better care.",
+    "options": [
+     "An",
+     "The",
+     "(no article)"
+    ],
+    "answer": "The"
+   },
+   {
+    "prompt": "He was sent to ___ prison for five years.",
+    "options": [
+     "a",
+     "the",
+     "(no article)"
+    ],
+    "answer": "(no article)"
+   },
+   {
+    "prompt": "The phone was invented in ___ 1870s.",
+    "options": [
+     "a",
+     "the",
+     "(no article)"
+    ],
+    "answer": "the"
+   }
+  ]
+ },
+ {
+  "slug": "ellipsis-substitution",
+  "title": "So do I / I hope so / I'd love to",
+  "bnTitle": "পুনরাবৃত্তি এড়ানো",
+  "level": "C1",
+  "intro": "স্বাভাবিক ইংরেজি পুনরাবৃত্তি এড়ায়। so, not, do, one দিয়ে আগের কথা বদলে দেওয়া হয়।",
+  "rules": [
+   {
+    "en": "So/neither + auxiliary + subject to agree",
+    "bn": "একমত হতে So do I / Neither do I"
+   },
+   {
+    "en": "I hope so / I think not / I'm afraid not to replace a clause",
+    "bn": "পুরো বাক্যের বদলে so/not"
+   },
+   {
+    "en": "One/ones replace a noun; to replaces a verb phrase",
+    "bn": "বিশেষ্যের বদলে one, ক্রিয়ার বদলে to"
+   }
+  ],
+  "examples": [
+   {
+    "en": "\"I love biryani.\" \"So do I.\"",
+    "bn": "\"আমি বিরিয়ানি ভালোবাসি।\" \"আমিও।\""
+   },
+   {
+    "en": "\"Will it rain?\" \"I hope not.\"",
+    "bn": "\"বৃষ্টি হবে?\" \"আশা করি না।\""
+   },
+   {
+    "en": "\"Do you want to come?\" \"I'd love to.\"",
+    "bn": "\"আসবে?\" \"অবশ্যই আসতে চাই।\""
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "\"I'm tired.\" \"Me also.\"",
+    "right": "\"I'm tired.\" \"So am I.\" / \"Me too.\"",
+    "bnWhy": "“Me also” অস্বাভাবিক।"
+   },
+   {
+    "wrong": "I don't think so it will work.",
+    "right": "I don't think it will work. / I don't think so.",
+    "bnWhy": "so আর বাক্য একসাথে নয়।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "\"I didn't like it.\" \"___ did I.\"",
+    "options": [
+     "So",
+     "Neither",
+     "Either"
+    ],
+    "answer": "Neither"
+   },
+   {
+    "prompt": "\"Is she coming?\" \"I think ___.\"",
+    "options": [
+     "yes",
+     "so",
+     "it"
+    ],
+    "answer": "so"
+   },
+   {
+    "prompt": "I prefer the blue shirt to the red ___.",
+    "options": [
+     "it",
+     "one",
+     "that"
+    ],
+    "answer": "one"
+   }
+  ]
+ },
+ {
+  "slug": "fronting",
+  "title": "This I cannot accept",
+  "bnTitle": "সামনে এনে জোর দেওয়া",
+  "level": "C2",
+  "intro": "সাধারণ ক্রম ভেঙে কোনো অংশকে বাক্যের শুরুতে আনলে নাটকীয় জোর তৈরি হয়। সাহিত্য আর বক্তৃতায় প্রচলিত।",
+  "rules": [
+   {
+    "en": "Object fronting: This I cannot accept.",
+    "bn": "কর্মকে সামনে আনা"
+   },
+   {
+    "en": "Adverbial fronting with inversion: Into the room walked a stranger.",
+    "bn": "স্থানবাচক অংশ সামনে, তারপর ক্রিয়া"
+   },
+   {
+    "en": "As/though for concession: Tired as she was, she kept going.",
+    "bn": "ক্লান্ত হলেও…"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Strange as it may seem, I enjoy exams.",
+    "bn": "অদ্ভুত শোনালেও আমি পরীক্ষা উপভোগ করি।"
+   },
+   {
+    "en": "Down came the rain.",
+    "bn": "ঝমঝমিয়ে বৃষ্টি নামল।"
+   },
+   {
+    "en": "Such was his anger that he left.",
+    "bn": "তার রাগ এতটাই ছিল যে সে চলে গেল।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Tired as was she, she continued.",
+    "right": "Tired as she was, she continued.",
+    "bnWhy": "as-এর পরে কর্তা আগে।"
+   },
+   {
+    "wrong": "Such his anger was that he left.",
+    "right": "Such was his anger that he left.",
+    "bnWhy": "Such was + বিশেষ্য।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "___ as it sounds, it's true.",
+    "options": [
+     "Odd",
+     "Oddly",
+     "Odder"
+    ],
+    "answer": "Odd"
+   },
+   {
+    "prompt": "Into the hall ___ the guests.",
+    "options": [
+     "marched",
+     "did march",
+     "marching"
+    ],
+    "answer": "marched"
+   },
+   {
+    "prompt": "Such ___ the demand that tickets sold out.",
+    "options": [
+     "is",
+     "was",
+     "were"
+    ],
+    "answer": "was"
+   }
+  ]
+ },
+ {
+  "slug": "verb-patterns-advanced",
+  "title": "Remember doing vs remember to do",
+  "bnTitle": "অর্থ বদলানো ক্রিয়ার ধরন",
+  "level": "C2",
+  "intro": "কিছু ক্রিয়ার পরে -ing আর to দুটোই বসে, কিন্তু অর্থ বদলে যায়। উন্নত স্তরের সূক্ষ্ম পার্থক্য।",
+  "rules": [
+   {
+    "en": "Remember/forget + -ing = past memory; + to = task",
+    "bn": "-ing অতীত স্মৃতি, to করণীয়"
+   },
+   {
+    "en": "Stop + -ing = quit; stop + to = pause in order to",
+    "bn": "ছেড়ে দেওয়া বনাম থেমে কিছু করা"
+   },
+   {
+    "en": "Try + -ing = experiment; try + to = make an effort",
+    "bn": "পরীক্ষা করে দেখা বনাম চেষ্টা"
+   },
+   {
+    "en": "Regret + -ing = sorry about the past; regret + to = sorry to announce",
+    "bn": "অনুশোচনা বনাম দুঃখের সাথে জানানো"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I remember meeting her in 2015.",
+    "bn": "২০১৫ সালে তার সাথে দেখা হওয়ার কথা মনে আছে।"
+   },
+   {
+    "en": "Remember to lock the door.",
+    "bn": "দরজা লাগাতে মনে রেখো।"
+   },
+   {
+    "en": "We regret to inform you that the flight is cancelled.",
+    "bn": "দুঃখের সাথে জানাচ্ছি ফ্লাইট বাতিল।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I stopped to smoke last year.",
+    "right": "I stopped smoking last year.",
+    "bnWhy": "ছেড়ে দেওয়ায় -ing।"
+   },
+   {
+    "wrong": "Try to restart it; maybe it works.",
+    "right": "Try restarting it; maybe it works.",
+    "bnWhy": "পরীক্ষা অর্থে -ing।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "I'll never forget ___ the Taj Mahal.",
+    "options": [
+     "to see",
+     "seeing",
+     "see"
+    ],
+    "answer": "seeing"
+   },
+   {
+    "prompt": "We stopped ___ some tea on the way.",
+    "options": [
+     "having",
+     "to have",
+     "have"
+    ],
+    "answer": "to have"
+   },
+   {
+    "prompt": "I regret ___ him; it hurt him.",
+    "options": [
+     "telling",
+     "to tell",
+     "tell"
+    ],
+    "answer": "telling"
+   }
+  ]
+ },
+ {
+  "slug": "collocations",
+  "title": "Make a decision, heavy rain",
+  "bnTitle": "শব্দজোড়ের স্বাভাবিকতা",
+  "level": "C2",
+  "intro": "ব্যাকরণ ঠিক থাকলেও শব্দজোড় ভুল হলে ইংরেজি অস্বাভাবিক শোনায়। উন্নত স্তরের মূল পার্থক্য এখানেই।",
+  "rules": [
+   {
+    "en": "Verb + noun: make a decision, do research, take a risk",
+    "bn": "ক্রিয়া + বিশেষ্যের স্থির জোড়া"
+   },
+   {
+    "en": "Adjective + noun: heavy rain, strong coffee, bitter cold",
+    "bn": "বিশেষণ + বিশেষ্যের স্থির জোড়া"
+   },
+   {
+    "en": "Adverb + adjective: deeply concerned, highly unlikely",
+    "bn": "ক্রিয়াবিশেষণ + বিশেষণ"
+   }
+  ],
+  "examples": [
+   {
+    "en": "We need to make a decision today.",
+    "bn": "আজই সিদ্ধান্ত নিতে হবে।"
+   },
+   {
+    "en": "There was heavy traffic on the way.",
+    "bn": "পথে প্রচণ্ড যানজট ছিল।"
+   },
+   {
+    "en": "It's highly unlikely that he'll agree.",
+    "bn": "সে রাজি হবে, এমন সম্ভাবনা খুবই কম।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "strong rain",
+    "right": "heavy rain",
+    "bnWhy": "বৃষ্টি heavy, strong নয়।"
+   },
+   {
+    "wrong": "do a mistake",
+    "right": "make a mistake",
+    "bnWhy": "ভুল make করা হয়।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "She ___ a lot of research on the topic.",
+    "options": [
+     "made",
+     "did",
+     "took"
+    ],
+    "answer": "did"
+   },
+   {
+    "prompt": "I'm ___ aware of the risks.",
+    "options": [
+     "strongly",
+     "fully",
+     "heavily"
+    ],
+    "answer": "fully"
+   },
+   {
+    "prompt": "Let's ___ a break.",
+    "options": [
+     "make",
+     "do",
+     "take"
+    ],
+    "answer": "take"
+   }
+  ]
+ },
+ {
+  "slug": "word-formation",
+  "title": "Happy, unhappiness, happily",
+  "bnTitle": "শব্দ গঠন",
+  "level": "C2",
+  "intro": "একটা মূল শব্দ থেকে উপসর্গ আর প্রত্যয় দিয়ে নতুন শব্দ। শব্দভান্ডার দ্রুত বাড়ানোর সবচেয়ে কার্যকর উপায়।",
+  "rules": [
+   {
+    "en": "Negative prefixes: un-, in-, im-, ir-, dis-, mis-",
+    "bn": "নেতিবাচক উপসর্গ"
+   },
+   {
+    "en": "Noun suffixes: -tion, -ment, -ness, -ity",
+    "bn": "বিশেষ্যের প্রত্যয়"
+   },
+   {
+    "en": "Adjective suffixes: -ful, -less, -able, -ive, -ous",
+    "bn": "বিশেষণের প্রত্যয়"
+   },
+   {
+    "en": "Adverbs usually add -ly",
+    "bn": "ক্রিয়াবিশেষণে সাধারণত -ly"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The plan was impractical and irresponsible.",
+    "bn": "পরিকল্পনাটা অবাস্তব আর দায়িত্বজ্ঞানহীন।"
+   },
+   {
+    "en": "Her kindness touched everyone.",
+    "bn": "তার দয়া সবাইকে ছুঁয়েছে।"
+   },
+   {
+    "en": "The results were remarkably consistent.",
+    "bn": "ফলাফল উল্লেখযোগ্যভাবে সামঞ্জস্যপূর্ণ।"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "unpossible",
+    "right": "impossible",
+    "bnWhy": "p-এর আগে im-।"
+   },
+   {
+    "wrong": "She spoke confident.",
+    "right": "She spoke confidently.",
+    "bnWhy": "ক্রিয়াকে বিশেষায়িত করতে -ly।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "His ___ to help surprised us.",
+    "options": [
+     "willing",
+     "willingness",
+     "willingly"
+    ],
+    "answer": "willingness"
+   },
+   {
+    "prompt": "That answer is completely ___.",
+    "options": [
+     "relevant",
+     "irrelevant",
+     "unrelevant"
+    ],
+    "answer": "irrelevant"
+   },
+   {
+    "prompt": "The service was ___ slow.",
+    "options": [
+     "incredible",
+     "incredibly",
+     "incredibility"
+    ],
+    "answer": "incredibly"
+   }
+  ]
+ },
+ {
+  "slug": "register-formality",
+  "title": "Get vs obtain, ask vs inquire",
+  "bnTitle": "আনুষ্ঠানিকতার মাত্রা",
+  "level": "C2",
+  "intro": "একই কথা বলার আনুষ্ঠানিক আর অনানুষ্ঠানিক রূপ আছে। পরিস্থিতি বুঝে বেছে নেওয়াই উন্নত দক্ষতা।",
+  "rules": [
+   {
+    "en": "Formal often uses Latin-based single verbs: obtain, require, assist",
+    "bn": "আনুষ্ঠানিকে একক ভারী ক্রিয়া"
+   },
+   {
+    "en": "Informal uses phrasal verbs: get, need, help out",
+    "bn": "অনানুষ্ঠানিকে ফ্রেজাল ভার্ব"
+   },
+   {
+    "en": "Formal avoids contractions and slang",
+    "bn": "আনুষ্ঠানিকে সংক্ষিপ্ত রূপ ও অপভাষা নয়"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Informal: Can you help me out? / Formal: Could you assist me?",
+    "bn": "অনানুষ্ঠানিক বনাম আনুষ্ঠানিক সাহায্য চাওয়া"
+   },
+   {
+    "en": "Informal: We need more staff. / Formal: Additional personnel are required.",
+    "bn": "বেশি কর্মী দরকার"
+   },
+   {
+    "en": "Informal: Let me know. / Formal: I would be grateful if you could inform me.",
+    "bn": "জানাবেন"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Hey Sir, gimme the report ASAP.",
+    "right": "Dear Mr Rahman, could you send me the report at your earliest convenience?",
+    "bnWhy": "বসের কাছে অনানুষ্ঠানিক ভাষা নয়।"
+   },
+   {
+    "wrong": "I am writing to inquire about the job, thanks a ton!",
+    "right": "I am writing to inquire about the position. Thank you for your time.",
+    "bnWhy": "এক লেখায় দুই মাত্রা মেশানো নয়।"
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "Formal for \"get\":",
+    "options": [
+     "obtain",
+     "grab",
+     "pick up"
+    ],
+    "answer": "obtain"
+   },
+   {
+    "prompt": "Formal for \"find out\":",
+    "options": [
+     "figure",
+     "ascertain",
+     "suss"
+    ],
+    "answer": "ascertain"
+   },
+   {
+    "prompt": "Formal for \"go up\":",
+    "options": [
+     "rise",
+     "shoot",
+     "climb up"
+    ],
+    "answer": "rise"
+   }
+  ]
+ }
+]

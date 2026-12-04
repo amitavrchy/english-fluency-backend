@@ -42,6 +42,15 @@ export const envSchema = z.object({
   /** Where audio (reference audio, learner recordings) is stored: local disk or S3-compatible. */
   STORAGE_PROVIDER: z.enum(['local', 's3']).default('local'),
   STORAGE_LOCAL_DIR: z.string().default('./storage'),
+
+  /**
+   * Key for the content admin API (`x-admin-key` header), used by the web app's admin panel until
+   * the auth module lands. Leave empty to disable the admin API entirely.
+   */
+  ADMIN_API_KEY: z.preprocess(
+    (value) => (value === '' ? undefined : value),
+    z.string().min(32, 'ADMIN_API_KEY must be at least 32 characters').optional(),
+  ),
 });
 
 export type Env = z.infer<typeof envSchema>;

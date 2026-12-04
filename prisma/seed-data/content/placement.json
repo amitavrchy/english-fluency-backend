@@ -1,0 +1,132 @@
+{
+ "bands": [
+  {
+   "from": 1,
+   "to": 1000,
+   "words": [
+    "answer",
+    "money",
+    "early",
+    "travel",
+    "agree",
+    "kitchen",
+    "teach",
+    "busy",
+    "village",
+    "laugh",
+    "careful",
+    "market",
+    "angry",
+    "decide",
+    "quiet",
+    "hungry"
+   ]
+  },
+  {
+   "from": 1001,
+   "to": 2000,
+   "words": [
+    "borrow",
+    "salary",
+    "neighbour",
+    "delay",
+    "polite",
+    "repair",
+    "receipt",
+    "guess",
+    "invite",
+    "crowded",
+    "honest",
+    "prepare",
+    "suggest",
+    "nervous",
+    "lazy",
+    "medicine"
+   ]
+  },
+  {
+   "from": 2001,
+   "to": 3000,
+   "words": [
+    "colleague",
+    "estimate",
+    "reliable",
+    "postpone",
+    "refund",
+    "confident",
+    "queue",
+    "generous",
+    "convenient",
+    "afford",
+    "remind",
+    "complaint",
+    "efficient",
+    "familiar",
+    "bargain",
+    "symptom"
+   ]
+  },
+  {
+   "from": 3001,
+   "to": 4000,
+   "words": [
+    "tuition",
+    "negotiate",
+    "reluctant",
+    "sponsor",
+    "fluent",
+    "deliberate",
+    "tedious",
+    "humble",
+    "escalate",
+    "genuine",
+    "appraisal",
+    "inconvenience",
+    "prescription",
+    "awkward",
+    "milestone",
+    "summarise"
+   ]
+  },
+  {
+   "from": 4001,
+   "to": 5000,
+   "words": [
+    "scrutinise",
+    "ambiguous",
+    "coherent",
+    "inevitable",
+    "mundane",
+    "concise",
+    "versatile",
+    "pragmatic",
+    "resilient",
+    "nuance",
+    "plausible",
+    "candour",
+    "scrupulous",
+    "complacent",
+    "lucid",
+    "tangible"
+   ]
+  }
+ ],
+ "pseudo": [
+  "blonter",
+  "fasket",
+  "crandle",
+  "mivious",
+  "plestor",
+  "dranquil",
+  "sorbish",
+  "venticate",
+  "glimber",
+  "tranzive",
+  "pendulate",
+  "morsify",
+  "clandish",
+  "obrious",
+  "skelvent",
+  "frumble"
+ ]
+}

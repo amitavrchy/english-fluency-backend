@@ -1,0 +1,4353 @@
+[
+ {
+  "id": "hr-interview",
+  "missionId": "job-interview",
+  "title": "HR round",
+  "bnTitle": "HR রাউন্ড",
+  "partner": {
+   "name": "Ms. Farzana",
+   "role": "HR manager"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Good morning. Please, have a seat.",
+    "bn": "শুভ সকাল। বসুন।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you. Good morning.",
+    "hints": [
+     "Thank you…",
+     "Good morning…"
+    ],
+    "seconds": 8
+   },
+   {
+    "speaker": "them",
+    "en": "So, tell me a little about yourself.",
+    "bn": "নিজের সম্পর্কে একটু বলুন।"
+   },
+   {
+    "speaker": "you",
+    "en": "My name is… I graduated in… and I'm interested in this role because…",
+    "hints": [
+     "My name is…",
+     "I graduated from… in…",
+     "Right now I…",
+     "I'm interested in this role because…"
+    ],
+    "seconds": 60
+   },
+   {
+    "speaker": "them",
+    "en": "Why do you want to work with us?",
+    "bn": "আমাদের সাথে কেন কাজ করতে চান?"
+   },
+   {
+    "speaker": "you",
+    "en": "I've followed your company's work in…",
+    "hints": [
+     "I've seen that your company…",
+     "I'd like to grow in…",
+     "I think my skills in… would help…"
+    ],
+    "seconds": 45
+   },
+   {
+    "speaker": "them",
+    "en": "What is your biggest weakness?",
+    "bn": "আপনার সবচেয়ে বড় দুর্বলতা কী?"
+   },
+   {
+    "speaker": "you",
+    "en": "I used to… but now I…",
+    "hints": [
+     "I used to…",
+     "So I started…",
+     "Now I…"
+    ],
+    "seconds": 45
+   },
+   {
+    "speaker": "them",
+    "en": "Do you have any questions for us?",
+    "bn": "আমাদের কাছে কোনো প্রশ্ন আছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes. What would a typical day look like in this role?",
+    "hints": [
+     "Yes, I'd like to know…",
+     "What would a typical day…",
+     "How do you measure success…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Thank you for coming in. We'll be in touch.",
+    "bn": "আসার জন্য ধন্যবাদ। আমরা যোগাযোগ করব।"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "visa-officer",
+  "missionId": "visa-interview",
+  "title": "Student visa officer",
+  "bnTitle": "স্টুডেন্ট ভিসা অফিসার",
+  "partner": {
+   "name": "Officer Clarke",
+   "role": "Visa officer"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Good morning. Passport, please.",
+    "bn": "শুভ সকাল। পাসপোর্ট দিন।"
+   },
+   {
+    "speaker": "you",
+    "en": "Good morning. Here you are.",
+    "hints": [
+     "Good morning.",
+     "Here you are."
+    ],
+    "seconds": 6
+   },
+   {
+    "speaker": "them",
+    "en": "Why do you want to study in this country?",
+    "bn": "এই দেশে কেন পড়তে চান?"
+   },
+   {
+    "speaker": "you",
+    "en": "I've been accepted to study… because…",
+    "hints": [
+     "I've been accepted to…",
+     "The course is strong in…",
+     "It will help me…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "Who is paying for your studies?",
+    "bn": "আপনার পড়ার খরচ কে দিচ্ছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "My father is sponsoring me. He runs…",
+    "hints": [
+     "My… is sponsoring me.",
+     "He works as…",
+     "I also have a scholarship of…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "What will you do after you graduate?",
+    "bn": "পাস করার পর কী করবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I plan to return to Bangladesh and…",
+    "hints": [
+     "I plan to return to…",
+     "I'd like to work in…",
+     "My family…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Thank you. That's all for today.",
+    "bn": "ধন্যবাদ। আজ এটুকুই।"
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "client-call",
+  "missionId": "client-call",
+  "title": "First client call",
+  "bnTitle": "প্রথম ক্লায়েন্ট কল",
+  "partner": {
+   "name": "Daniel",
+   "role": "Client on Upwork"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Hi! Can you hear me okay?",
+    "bn": "হাই! আমার কথা শুনতে পাচ্ছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I can hear you clearly. Thanks for taking the time.",
+    "hints": [
+     "Yes, I can hear you…",
+     "Thanks for…"
+    ],
+    "seconds": 8
+   },
+   {
+    "speaker": "them",
+    "en": "Great. So, I need a landing page for my bakery. Have you done something like that?",
+    "bn": "আমার বেকারির জন্য একটা ল্যান্ডিং পেজ লাগবে। এরকম কাজ করেছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I've built similar pages for…",
+    "hints": [
+     "Yes, I've built…",
+     "For example, last month I…",
+     "I can share…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "How long would it take you?",
+    "bn": "কত সময় লাগবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "It depends on the sections, but roughly…",
+    "hints": [
+     "It depends on…",
+     "Roughly… days",
+     "Could you tell me…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "And what would it cost?",
+    "bn": "খরচ কত হবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "For this scope, my rate would be…",
+    "hints": [
+     "For this scope…",
+     "That includes…",
+     "Do you have a budget in mind?"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Sounds good. I'll send the details in the chat.",
+    "bn": "ভালো। চ্যাটে বিস্তারিত পাঠাচ্ছি।"
+   },
+   {
+    "speaker": "you",
+    "en": "Perfect. I'll review them and get back to you today.",
+    "hints": [
+     "Perfect.",
+     "I'll review…",
+     "…get back to you…"
+    ],
+    "seconds": 10
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "standup",
+  "missionId": "office",
+  "title": "Morning stand-up",
+  "bnTitle": "মর্নিং মিটিং",
+  "partner": {
+   "name": "Arif bhai",
+   "role": "Team lead"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Morning, everyone. Let's go round. What did you work on yesterday?",
+    "bn": "গতকাল কী কাজ করেছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yesterday I finished…",
+    "hints": [
+     "Yesterday I…",
+     "I also…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "And what's the plan for today?",
+    "bn": "আজকের পরিকল্পনা কী?"
+   },
+   {
+    "speaker": "you",
+    "en": "Today I'm going to…",
+    "hints": [
+     "Today I'm going to…",
+     "I should be done by…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Anything blocking you?",
+    "bn": "কোনো সমস্যা আছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I'm waiting on…",
+    "hints": [
+     "No, all good.",
+     "Yes, I'm waiting on…",
+     "Could someone help me with…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Okay, thanks. Let's catch up after lunch.",
+    "bn": "ঠিক আছে। দুপুরের পর কথা বলি।"
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "cafe",
+  "missionId": "going-abroad",
+  "title": "Ordering at a café",
+  "bnTitle": "ক্যাফেতে অর্ডার",
+  "partner": {
+   "name": "Barista",
+   "role": "Café counter"
+  },
+  "minutes": 3,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Hi there, what can I get you?",
+    "bn": "কী দেব?"
+   },
+   {
+    "speaker": "you",
+    "en": "Could I have a medium latte, please?",
+    "hints": [
+     "Could I have…",
+     "…please?"
+    ],
+    "seconds": 8
+   },
+   {
+    "speaker": "them",
+    "en": "Sure. Is that for here or to go?",
+    "bn": "এখানে খাবেন না নিয়ে যাবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "To go, please.",
+    "hints": [
+     "For here, please.",
+     "To go, please."
+    ],
+    "seconds": 5
+   },
+   {
+    "speaker": "them",
+    "en": "Anything else?",
+    "bn": "আর কিছু?"
+   },
+   {
+    "speaker": "you",
+    "en": "No, that's all, thanks.",
+    "hints": [
+     "No, that's all…",
+     "Can I also get…"
+    ],
+    "seconds": 6
+   },
+   {
+    "speaker": "them",
+    "en": "That's four fifty. Card or cash?",
+    "bn": "সাড়ে চার। কার্ড না ক্যাশ?"
+   },
+   {
+    "speaker": "you",
+    "en": "Card, please.",
+    "hints": [
+     "Card, please.",
+     "Cash."
+    ],
+    "seconds": 5
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "technical-round",
+  "missionId": "job-interview",
+  "title": "Manager round",
+  "bnTitle": "ম্যানেজার রাউন্ড",
+  "partner": {
+   "name": "Mr. Hasan",
+   "role": "Hiring manager"
+  },
+  "minutes": 7,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Thanks for waiting. Walk me through your last project.",
+    "bn": "অপেক্ষার জন্য ধন্যবাদ। আপনার শেষ প্রজেক্টটা একটু বুঝিয়ে বলুন।"
+   },
+   {
+    "speaker": "you",
+    "en": "In my last project, I built… My role was… The result was…",
+    "hints": [
+     "In my last project, I…",
+     "My role was…",
+     "The result was…"
+    ],
+    "seconds": 60
+   },
+   {
+    "speaker": "them",
+    "en": "What was the hardest part, and how did you handle it?",
+    "bn": "সবচেয়ে কঠিন অংশ কী ছিল, কীভাবে সামলালেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "The hardest part was… so I…",
+    "hints": [
+     "The hardest part was…",
+     "So I decided to…",
+     "In the end…"
+    ],
+    "seconds": 45
+   },
+   {
+    "speaker": "them",
+    "en": "Tell me about a time you disagreed with your manager.",
+    "bn": "এমন একটা সময়ের কথা বলুন যখন ম্যানেজারের সাথে একমত ছিলেন না।"
+   },
+   {
+    "speaker": "you",
+    "en": "Once, my manager wanted… I explained… and we agreed to…",
+    "hints": [
+     "Once, my manager wanted…",
+     "I respectfully explained…",
+     "We agreed to…"
+    ],
+    "seconds": 50
+   },
+   {
+    "speaker": "them",
+    "en": "How do you handle tight deadlines?",
+    "bn": "কড়া ডেডলাইন কীভাবে সামলান?"
+   },
+   {
+    "speaker": "you",
+    "en": "I break the work into small tasks and…",
+    "hints": [
+     "First, I list…",
+     "Then I prioritise…",
+     "If needed, I ask for help early."
+    ],
+    "seconds": 40
+   },
+   {
+    "speaker": "them",
+    "en": "Where do you see yourself in three years?",
+    "bn": "তিন বছর পর নিজেকে কোথায় দেখেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "In three years, I'd like to…",
+    "hints": [
+     "In three years, I'd like to…",
+     "I'm working towards…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "Good. HR will contact you about the next steps.",
+    "bn": "ঠিক আছে। পরের ধাপ নিয়ে HR যোগাযোগ করবে।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you, I look forward to hearing from you.",
+    "hints": [
+     "Thank you…",
+     "I look forward to…"
+    ],
+    "seconds": 8
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "salary-talk",
+  "missionId": "job-interview",
+  "title": "Salary negotiation",
+  "bnTitle": "বেতন নিয়ে আলোচনা",
+  "partner": {
+   "name": "Ms. Farzana",
+   "role": "HR manager"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "We'd like to offer you the role. What are your salary expectations?",
+    "bn": "আমরা আপনাকে পদটা দিতে চাই। প্রত্যাশিত বেতন কত?"
+   },
+   {
+    "speaker": "you",
+    "en": "Based on my experience and the market, I'm expecting between 45 and 50 thousand.",
+    "hints": [
+     "Based on my experience…",
+     "I'm expecting between…",
+     "I'm open to discussing it."
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "Our budget for this role is 40 thousand.",
+    "bn": "এই পদের জন্য আমাদের বাজেট ৪০ হাজার।"
+   },
+   {
+    "speaker": "you",
+    "en": "I understand. Could we meet at 45, or review it after six months?",
+    "hints": [
+     "I understand.",
+     "Could we meet at…",
+     "Or could we review it after…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "We can do 43 with a review after six months.",
+    "bn": "৪৩ দিতে পারি, ছয় মাস পর আবার দেখা হবে।"
+   },
+   {
+    "speaker": "you",
+    "en": "That sounds fair. Could you send the offer in writing?",
+    "hints": [
+     "That sounds fair.",
+     "Could you send…in writing?"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "scope-creep",
+  "missionId": "client-call",
+  "title": "Client wants extra work",
+  "bnTitle": "ক্লায়েন্ট বাড়তি কাজ চাইছে",
+  "partner": {
+   "name": "Sarah",
+   "role": "Client in London"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "The site looks great! Could you also add a blog section? Should be quick.",
+    "bn": "সাইট দারুণ হয়েছে! একটা ব্লগ সেকশনও যোগ করে দেবে? বেশি সময় লাগবে না।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thanks! A blog wasn't in the original scope, but I'd be happy to add it.",
+    "hints": [
+     "Thanks, I'm glad you like it.",
+     "That wasn't in the original scope…",
+     "I'd be happy to add it…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Oh, how much extra would that be?",
+    "bn": "ও, তাহলে কত বাড়তি লাগবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "It would take about two days, so 120 dollars extra.",
+    "hints": [
+     "It would take about…",
+     "So the extra cost would be…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Hmm, that's more than I expected.",
+    "bn": "হুম, ভেবেছিলাম কম হবে।"
+   },
+   {
+    "speaker": "you",
+    "en": "I understand. I could do a simpler version for 70 dollars.",
+    "hints": [
+     "I understand.",
+     "I could do a simpler version…",
+     "Or we could add it next month."
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "The simpler one works. Let's do that.",
+    "bn": "সহজটাই চলবে। ওটাই করো।"
+   },
+   {
+    "speaker": "you",
+    "en": "Great. I'll send an updated milestone for you to approve.",
+    "hints": [
+     "Great.",
+     "I'll send an updated milestone…"
+    ],
+    "seconds": 12
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "visitor-visa",
+  "missionId": "visa-interview",
+  "title": "Visitor visa",
+  "bnTitle": "ভ্রমণ ভিসা",
+  "partner": {
+   "name": "Officer Lee",
+   "role": "Visa officer"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Why are you travelling to Canada?",
+    "bn": "কানাডায় কেন যাচ্ছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm visiting my sister in Toronto for her graduation.",
+    "hints": [
+     "I'm visiting…",
+     "For her…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "How long will you stay?",
+    "bn": "কতদিন থাকবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Three weeks. My return ticket is for the 20th of June.",
+    "hints": [
+     "Three weeks.",
+     "My return ticket is for…"
+    ],
+    "seconds": 12
+   },
+   {
+    "speaker": "them",
+    "en": "What do you do in Bangladesh?",
+    "bn": "বাংলাদেশে কী করেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm a senior officer at a bank, and I've taken annual leave.",
+    "hints": [
+     "I'm a… at…",
+     "I've taken leave until…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Who is paying for the trip?",
+    "bn": "যাত্রার খরচ কে দিচ্ছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm paying from my own savings.",
+    "hints": [
+     "I'm paying from…",
+     "Here are my bank statements."
+    ],
+    "seconds": 12
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "immigration-desk",
+  "missionId": "going-abroad",
+  "title": "Airport immigration",
+  "bnTitle": "এয়ারপোর্ট ইমিগ্রেশন",
+  "partner": {
+   "name": "Border officer",
+   "role": "Immigration desk"
+  },
+  "minutes": 3,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Next, please. What's the purpose of your visit?",
+    "bn": "পরের জন। ভ্রমণের উদ্দেশ্য কী?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm here to study at the University of Leeds.",
+    "hints": [
+     "I'm here to…",
+     "At…"
+    ],
+    "seconds": 10
+   },
+   {
+    "speaker": "them",
+    "en": "Where will you be staying?",
+    "bn": "কোথায় থাকবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "In student accommodation on campus.",
+    "hints": [
+     "In student accommodation…",
+     "Here's the address."
+    ],
+    "seconds": 10
+   },
+   {
+    "speaker": "them",
+    "en": "Do you have your CAS letter?",
+    "bn": "আপনার CAS চিঠি আছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, here it is.",
+    "hints": [
+     "Yes, here it is."
+    ],
+    "seconds": 5
+   },
+   {
+    "speaker": "them",
+    "en": "Welcome to the UK. Enjoy your studies.",
+    "bn": "যুক্তরাজ্যে স্বাগতম। পড়াশোনা ভালো হোক।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you very much.",
+    "hints": [
+     "Thank you…"
+    ],
+    "seconds": 5
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "hotel-checkin",
+  "missionId": "going-abroad",
+  "title": "Hotel check-in",
+  "bnTitle": "হোটেলে চেক-ইন",
+  "partner": {
+   "name": "Receptionist",
+   "role": "Hotel front desk"
+  },
+  "minutes": 3,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Good evening. Do you have a reservation?",
+    "bn": "শুভ সন্ধ্যা। বুকিং আছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, under the name Ahmed, for two nights.",
+    "hints": [
+     "Yes, under the name…",
+     "For … nights."
+    ],
+    "seconds": 10
+   },
+   {
+    "speaker": "them",
+    "en": "Could I see your passport, please?",
+    "bn": "পাসপোর্টটা দেখাবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Sure, here you are. What time is breakfast?",
+    "hints": [
+     "Sure, here you are.",
+     "What time is…?"
+    ],
+    "seconds": 10
+   },
+   {
+    "speaker": "them",
+    "en": "From seven to ten. Your room is 412.",
+    "bn": "সাতটা থেকে দশটা। আপনার রুম ৪১২।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thanks. Is there Wi-Fi in the room?",
+    "hints": [
+     "Thanks.",
+     "Is there…?"
+    ],
+    "seconds": 8
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "call-centre-interview",
+  "missionId": "call-centre",
+  "title": "Call-centre interview",
+  "bnTitle": "কল সেন্টার ইন্টারভিউ",
+  "partner": {
+   "name": "Ms. Tania",
+   "role": "Team leader"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Hi, thanks for coming in. Why do you want to work in customer service?",
+    "bn": "আসার জন্য ধন্যবাদ। গ্রাহকসেবায় কেন কাজ করতে চান?"
+   },
+   {
+    "speaker": "you",
+    "en": "I enjoy helping people solve problems, and I'm patient on the phone.",
+    "hints": [
+     "I enjoy helping people…",
+     "I'm patient and…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "How would you calm down an angry customer?",
+    "bn": "রাগী গ্রাহককে কীভাবে শান্ত করবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd listen first, apologise, and then explain what I can do.",
+    "hints": [
+     "First, I'd listen…",
+     "Then I'd apologise…",
+     "Then I'd explain…"
+    ],
+    "seconds": 35
+   },
+   {
+    "speaker": "them",
+    "en": "Can you work night shifts?",
+    "bn": "রাতের শিফটে কাজ করতে পারবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I'm flexible with shifts.",
+    "hints": [
+     "Yes, I'm flexible…",
+     "I'd prefer…, but…"
+    ],
+    "seconds": 12
+   },
+   {
+    "speaker": "them",
+    "en": "Let's role-play. I'm a customer. My internet hasn't worked for two days!",
+    "bn": "চলুন অভিনয় করি। আমি গ্রাহক। দুই দিন ধরে আমার ইন্টারনেট চলছে না!"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm really sorry about that. Let me check your connection right away.",
+    "hints": [
+     "I'm really sorry about that.",
+     "May I have your account number?",
+     "Let me check…"
+    ],
+    "seconds": 25
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "angry-customer",
+  "missionId": "call-centre",
+  "title": "Angry customer",
+  "bnTitle": "রাগী গ্রাহক",
+  "partner": {
+   "name": "Mr. Collins",
+   "role": "Customer"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "This is the third time I'm calling! You charged me twice!",
+    "bn": "এই নিয়ে তিনবার ফোন করছি! আমার কাছ থেকে দুইবার টাকা কেটেছেন!"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm very sorry for the trouble, Mr. Collins. Let me look into this for you.",
+    "hints": [
+     "I'm very sorry for…",
+     "Let me look into this…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Fine. My account number is 4-5-8-2-1-9.",
+    "bn": "ঠিক আছে। আমার অ্যাকাউন্ট নম্বর ৪৫৮২১৯।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you. Just to confirm, that's 4-5-8-2-1-9?",
+    "hints": [
+     "Thank you.",
+     "Just to confirm…"
+    ],
+    "seconds": 12
+   },
+   {
+    "speaker": "them",
+    "en": "Yes. And I want my money back today.",
+    "bn": "হ্যাঁ। আর আজই টাকা ফেরত চাই।"
+   },
+   {
+    "speaker": "you",
+    "en": "I can see the double charge. I've requested a refund; it'll arrive in three to five days.",
+    "hints": [
+     "I can see…",
+     "I've requested a refund…",
+     "It will arrive in…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Three to five days? That's too long.",
+    "bn": "তিন থেকে পাঁচ দিন? অনেক বেশি সময়।"
+   },
+   {
+    "speaker": "you",
+    "en": "I understand. I'll add a note to speed it up and email you the confirmation.",
+    "hints": [
+     "I understand your frustration.",
+     "What I can do is…",
+     "I'll email you…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Okay. Thank you for actually helping.",
+    "bn": "ঠিক আছে। সত্যিই সাহায্য করার জন্য ধন্যবাদ।"
+   },
+   {
+    "speaker": "you",
+    "en": "You're welcome. Is there anything else I can help with today?",
+    "hints": [
+     "You're welcome.",
+     "Is there anything else…?"
+    ],
+    "seconds": 10
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "presentation-qa",
+  "missionId": "presentation",
+  "title": "Questions after your talk",
+  "bnTitle": "প্রেজেন্টেশনের পর প্রশ্নোত্তর",
+  "partner": {
+   "name": "Dr. Rahman",
+   "role": "Department head"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Thank you. Could you explain why costs went up in the third quarter?",
+    "bn": "ধন্যবাদ। তৃতীয় প্রান্তিকে খরচ কেন বাড়ল একটু বলবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Good question. Costs rose mainly because of higher transport prices.",
+    "hints": [
+     "Good question.",
+     "Costs rose mainly because…",
+     "We expect…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "How confident are you in these numbers?",
+    "bn": "এই সংখ্যাগুলো নিয়ে আপনি কতটা নিশ্চিত?"
+   },
+   {
+    "speaker": "you",
+    "en": "Fairly confident. They come from our sales system, checked by finance.",
+    "hints": [
+     "Fairly confident.",
+     "They come from…",
+     "They were checked by…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "What would you recommend we do next?",
+    "bn": "এরপর আমাদের কী করা উচিত বলে মনে করেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd recommend two things: first… and second…",
+    "hints": [
+     "I'd recommend two things.",
+     "First…",
+     "Second…"
+    ],
+    "seconds": 35
+   },
+   {
+    "speaker": "them",
+    "en": "I'm not sure I agree with the second point.",
+    "bn": "দ্বিতীয় কথাটার সাথে আমি পুরো একমত নই।"
+   },
+   {
+    "speaker": "you",
+    "en": "That's fair. My reason is… but I'm happy to look at other options.",
+    "hints": [
+     "That's a fair point.",
+     "My reason is…",
+     "I'm happy to…"
+    ],
+    "seconds": 25
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "gp-appointment",
+  "missionId": "doctor-visit",
+  "title": "GP appointment",
+  "bnTitle": "ডাক্তারের চেম্বারে",
+  "partner": {
+   "name": "Dr. Wilson",
+   "role": "GP"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Hello, come in. What can I do for you today?",
+    "bn": "আসুন। আজ কী সমস্যা?"
+   },
+   {
+    "speaker": "you",
+    "en": "I've had a bad cough and a fever for four days.",
+    "hints": [
+     "I've had…for…days.",
+     "It started…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Any other symptoms? Headache, sore throat?",
+    "bn": "আর কোনো উপসর্গ? মাথাব্যথা, গলাব্যথা?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, a headache, and I feel dizzy when I stand up.",
+    "hints": [
+     "Yes, I also have…",
+     "And I feel…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Are you allergic to any medicine?",
+    "bn": "কোনো ওষুধে অ্যালার্জি আছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I'm allergic to penicillin.",
+    "hints": [
+     "Yes, I'm allergic to…",
+     "No, not that I know of."
+    ],
+    "seconds": 8
+   },
+   {
+    "speaker": "them",
+    "en": "I'll give you a prescription. Take one tablet twice a day after food.",
+    "bn": "প্রেসক্রিপশন দিচ্ছি। দিনে দুইবার খাবারের পর একটা করে।"
+   },
+   {
+    "speaker": "you",
+    "en": "Twice a day after food. How long should I take it for?",
+    "hints": [
+     "So, twice a day…",
+     "How long should I…?"
+    ],
+    "seconds": 12
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "pharmacy",
+  "missionId": "doctor-visit",
+  "title": "At the pharmacy",
+  "bnTitle": "ফার্মেসিতে",
+  "partner": {
+   "name": "Pharmacist",
+   "role": "Pharmacy counter"
+  },
+  "minutes": 3,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Hi, how can I help?",
+    "bn": "কীভাবে সাহায্য করতে পারি?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd like to collect a prescription for Ahmed.",
+    "hints": [
+     "I'd like to collect…",
+     "It's under the name…"
+    ],
+    "seconds": 10
+   },
+   {
+    "speaker": "them",
+    "en": "Here you go. Do you have any questions about it?",
+    "bn": "এই যে। এটা নিয়ে কোনো প্রশ্ন আছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Can I take it with paracetamol?",
+    "hints": [
+     "Can I take it with…?",
+     "Should I avoid…?"
+    ],
+    "seconds": 10
+   },
+   {
+    "speaker": "them",
+    "en": "Yes, that's fine. Avoid alcohol while you're on it.",
+    "bn": "হ্যাঁ, সমস্যা নেই। খাওয়ার সময় অ্যালকোহল এড়িয়ে চলবেন।"
+   },
+   {
+    "speaker": "you",
+    "en": "Okay, thank you. How much is it?",
+    "hints": [
+     "Okay, thank you.",
+     "How much is it?"
+    ],
+    "seconds": 8
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "neighbour",
+  "missionId": "new-neighbours",
+  "title": "Meeting your neighbour",
+  "bnTitle": "প্রতিবেশীর সাথে আলাপ",
+  "partner": {
+   "name": "Emma",
+   "role": "Next-door neighbour"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Hi! Are you the new neighbour? I'm Emma.",
+    "bn": "হাই! তুমিই কি নতুন প্রতিবেশী? আমি এমা।"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, hi Emma! I'm Rafi. I moved in last week.",
+    "hints": [
+     "Yes, hi…!",
+     "I'm…",
+     "I moved in…"
+    ],
+    "seconds": 10
+   },
+   {
+    "speaker": "them",
+    "en": "Welcome! Where are you from originally?",
+    "bn": "স্বাগতম! আসলে কোথা থেকে এসেছ?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm from Bangladesh, from Chattogram. It's by the sea.",
+    "hints": [
+     "I'm from…",
+     "It's a city…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Oh, lovely. What brings you here?",
+    "bn": "বাহ। এখানে কী কাজে?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm doing a master's in engineering at the university.",
+    "hints": [
+     "I'm doing…",
+     "I work at…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "If you ever need anything, just knock.",
+    "bn": "কিছু লাগলে দরজায় টোকা দিও।"
+   },
+   {
+    "speaker": "you",
+    "en": "That's very kind. You must come over for tea sometime.",
+    "hints": [
+     "That's very kind.",
+     "You must come over…"
+    ],
+    "seconds": 12
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "landlord",
+  "missionId": "new-neighbours",
+  "title": "Calling your landlord",
+  "bnTitle": "বাড়িওয়ালাকে ফোন",
+  "partner": {
+   "name": "Mr. Patel",
+   "role": "Landlord"
+  },
+  "minutes": 3,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Hello, Patel speaking.",
+    "bn": "হ্যালো, প্যাটেল বলছি।"
+   },
+   {
+    "speaker": "you",
+    "en": "Hi Mr. Patel, it's Rafi from flat 3. The heating isn't working.",
+    "hints": [
+     "Hi…, it's… from…",
+     "The… isn't working."
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Oh dear. Since when?",
+    "bn": "হায় হায়। কবে থেকে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Since last night. The flat is very cold.",
+    "hints": [
+     "Since…",
+     "It's very…"
+    ],
+    "seconds": 10
+   },
+   {
+    "speaker": "them",
+    "en": "I'll send someone tomorrow morning. Will you be home?",
+    "bn": "কাল সকালে লোক পাঠাব। বাসায় থাকবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "I have class until twelve. Could they come after one?",
+    "hints": [
+     "I have…until…",
+     "Could they come after…?"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "ielts-part1",
+  "missionId": "ielts-speaking",
+  "title": "IELTS Speaking Part 1",
+  "bnTitle": "IELTS স্পিকিং পার্ট ১",
+  "partner": {
+   "name": "Examiner",
+   "role": "IELTS examiner"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Let's talk about your hometown. Where are you from?",
+    "bn": "আপনার শহর নিয়ে কথা বলি। কোথা থেকে এসেছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm from Rajshahi, a quiet city in the north-west, famous for mangoes.",
+    "hints": [
+     "I'm from…",
+     "It's famous for…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "What do you like most about it?",
+    "bn": "শহরের কোন জিনিসটা সবচেয়ে ভালো লাগে?"
+   },
+   {
+    "speaker": "you",
+    "en": "I love how green and peaceful it is, especially by the river.",
+    "hints": [
+     "What I love most is…",
+     "Especially…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Do you work or are you a student?",
+    "bn": "আপনি চাকরি করেন নাকি পড়াশোনা?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm a student. I'm in my final year of a BBA.",
+    "hints": [
+     "I'm a student.",
+     "I'm in my…year…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Do you prefer mornings or evenings? Why?",
+    "bn": "সকাল না সন্ধ্যা, কোনটা ভালো লাগে? কেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Definitely mornings, because my mind is fresher.",
+    "hints": [
+     "Definitely…, because…",
+     "In the evenings, I usually…"
+    ],
+    "seconds": 20
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "ielts-part3",
+  "missionId": "ielts-speaking",
+  "title": "IELTS Speaking Part 3",
+  "bnTitle": "IELTS স্পিকিং পার্ট ৩",
+  "partner": {
+   "name": "Examiner",
+   "role": "IELTS examiner"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Do you think technology has made people less social?",
+    "bn": "প্রযুক্তি কি মানুষকে কম সামাজিক করে দিয়েছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "To some extent, yes. However, it also helps families stay in touch.",
+    "hints": [
+     "To some extent…",
+     "However…",
+     "For example…"
+    ],
+    "seconds": 45
+   },
+   {
+    "speaker": "them",
+    "en": "Should governments limit screen time for children?",
+    "bn": "সরকারের কি শিশুদের স্ক্রিন টাইম সীমিত করা উচিত?"
+   },
+   {
+    "speaker": "you",
+    "en": "I don't think governments should decide; it's parents' responsibility.",
+    "hints": [
+     "I don't think…",
+     "In my opinion…",
+     "The main reason is…"
+    ],
+    "seconds": 45
+   },
+   {
+    "speaker": "them",
+    "en": "How might cities change in the next twenty years?",
+    "bn": "আগামী বিশ বছরে শহরগুলো কীভাবে বদলাতে পারে?"
+   },
+   {
+    "speaker": "you",
+    "en": "I imagine more public transport and fewer private cars.",
+    "hints": [
+     "I imagine…",
+     "One likely change is…",
+     "This would mean…"
+    ],
+    "seconds": 45
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "panel-interview",
+  "missionId": "job-interview",
+  "title": "Panel interview",
+  "bnTitle": "প্যানেল ইন্টারভিউ",
+  "partner": {
+   "name": "Dr. Karim",
+   "role": "Panel chair"
+  },
+  "minutes": 8,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "There are three of us today. Tell us why this role, and why now.",
+    "bn": "আজ আমরা তিনজন। কেন এই পদ, আর কেন এখনই?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm drawn to this role because… and the timing is right because…",
+    "hints": [
+     "I'm drawn to this role because…",
+     "The timing feels right because…",
+     "What excites me most is…"
+    ],
+    "seconds": 50
+   },
+   {
+    "speaker": "them",
+    "en": "Describe a decision you made with incomplete information.",
+    "bn": "অসম্পূর্ণ তথ্য নিয়ে নেওয়া একটা সিদ্ধান্তের কথা বলুন।"
+   },
+   {
+    "speaker": "you",
+    "en": "We had to decide… without full data, so I weighed… and set a checkpoint to review it.",
+    "hints": [
+     "We had to decide… without full data.",
+     "I weighed the risks of…",
+     "I built in a checkpoint to…"
+    ],
+    "seconds": 60
+   },
+   {
+    "speaker": "them",
+    "en": "What would your harshest critic say about you?",
+    "bn": "আপনার সবচেয়ে কঠোর সমালোচক আপনার সম্পর্কে কী বলবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "They'd probably say I can be too… I've been working on it by…",
+    "hints": [
+     "They'd probably say I can be…",
+     "To be fair, they'd have a point.",
+     "I've been addressing it by…"
+    ],
+    "seconds": 45
+   },
+   {
+    "speaker": "them",
+    "en": "How would you handle a team member who consistently underperforms?",
+    "bn": "কোনো সহকর্মী বারবার ভালো কাজ না করলে কী করবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "First I'd find out why, privately… then agree clear goals… and if nothing changes…",
+    "hints": [
+     "First, I'd have a private conversation to understand…",
+     "Then we'd agree on…",
+     "If there's still no improvement…"
+    ],
+    "seconds": 60
+   },
+   {
+    "speaker": "them",
+    "en": "Do you have any questions for the panel?",
+    "bn": "প্যানেলের কাছে আপনার কোনো প্রশ্ন আছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes. What would success look like in the first six months?",
+    "hints": [
+     "What would success look like…",
+     "How does the team measure…"
+    ],
+    "seconds": 20
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "ielts-part3-tech",
+  "missionId": "ielts-speaking",
+  "title": "IELTS Part 3: technology and society",
+  "bnTitle": "আইইএলটিএস পার্ট ৩: প্রযুক্তি ও সমাজ",
+  "partner": {
+   "name": "Examiner",
+   "role": "IELTS examiner"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Some say technology has made us more isolated. To what extent do you agree?",
+    "bn": "অনেকে বলেন প্রযুক্তি আমাদের আরও একা করেছে। আপনি কতটা একমত?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd partly agree. On the one hand… on the other… On balance…",
+    "hints": [
+     "I'd agree up to a point.",
+     "On the one hand…",
+     "On balance, I'd argue…"
+    ],
+    "seconds": 60
+   },
+   {
+    "speaker": "them",
+    "en": "Should governments regulate social media companies?",
+    "bn": "সরকারের কি সোশ্যাল মিডিয়া কোম্পানিগুলো নিয়ন্ত্রণ করা উচিত?"
+   },
+   {
+    "speaker": "you",
+    "en": "To some extent, yes, particularly when it comes to… although there's a risk of…",
+    "hints": [
+     "To some extent, particularly regarding…",
+     "That said, there's a risk that…",
+     "A middle ground might be…"
+    ],
+    "seconds": 60
+   },
+   {
+    "speaker": "them",
+    "en": "How might artificial intelligence change the job market in your country?",
+    "bn": "কৃত্রিম বুদ্ধিমত্তা আপনার দেশের চাকরির বাজার কীভাবে বদলাতে পারে?"
+   },
+   {
+    "speaker": "you",
+    "en": "It's likely to automate routine jobs such as… while creating demand for…",
+    "hints": [
+     "It's likely to automate…",
+     "At the same time, it could create…",
+     "The key will be retraining…"
+    ],
+    "seconds": 60
+   },
+   {
+    "speaker": "them",
+    "en": "Is it the responsibility of individuals or governments to adapt?",
+    "bn": "মানিয়ে নেওয়ার দায় ব্যক্তির না সরকারের?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd say it's a shared responsibility. Governments should… whereas individuals…",
+    "hints": [
+     "It's a shared responsibility.",
+     "Governments ought to…",
+     "Whereas individuals need to…"
+    ],
+    "seconds": 50
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "board-update",
+  "missionId": "presentation",
+  "title": "Bad news to the board",
+  "bnTitle": "বোর্ডকে খারাপ খবর দেওয়া",
+  "partner": {
+   "name": "Mr. Chowdhury",
+   "role": "Board chair"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "We understand the launch is delayed. What happened?",
+    "bn": "শুনলাম লঞ্চ পিছিয়েছে। কী হয়েছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'll be direct: we're six weeks behind because… I take responsibility for…",
+    "hints": [
+     "I'll be direct.",
+     "We're… behind because…",
+     "I take responsibility for…"
+    ],
+    "seconds": 50
+   },
+   {
+    "speaker": "them",
+    "en": "Why weren't we told earlier?",
+    "bn": "আমাদের আগে জানানো হয়নি কেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "That's a fair criticism. We hoped to recover the time, which in hindsight…",
+    "hints": [
+     "That's a fair criticism.",
+     "In hindsight, we should have…",
+     "Going forward, we'll…"
+    ],
+    "seconds": 40
+   },
+   {
+    "speaker": "them",
+    "en": "What's the financial impact?",
+    "bn": "আর্থিক প্রভাব কত?"
+   },
+   {
+    "speaker": "you",
+    "en": "We estimate an extra… mainly from… We can offset part of it by…",
+    "hints": [
+     "We estimate an additional…",
+     "Mainly due to…",
+     "We can offset part of this by…"
+    ],
+    "seconds": 40
+   },
+   {
+    "speaker": "them",
+    "en": "How confident are you in the new date?",
+    "bn": "নতুন তারিখ নিয়ে আপনি কতটা নিশ্চিত?"
+   },
+   {
+    "speaker": "you",
+    "en": "Reasonably confident, around eighty per cent, provided that…",
+    "hints": [
+     "Reasonably confident, provided that…",
+     "The main risk is…",
+     "We'll report weekly on…"
+    ],
+    "seconds": 35
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "contract-dispute",
+  "missionId": "client-call",
+  "title": "Contract dispute",
+  "bnTitle": "চুক্তি নিয়ে বিরোধ",
+  "partner": {
+   "name": "Mr. Lindqvist",
+   "role": "Client director"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Frankly, we're not paying the final invoice until the bugs are fixed.",
+    "bn": "সোজা কথা, বাগ ঠিক না হলে শেষ বিলটা আমরা দেব না।"
+   },
+   {
+    "speaker": "you",
+    "en": "I hear you, and fixing them is our priority. Can we separate the issues?",
+    "hints": [
+     "I hear your concern.",
+     "Fixing them is our top priority.",
+     "Could we separate…"
+    ],
+    "seconds": 40
+   },
+   {
+    "speaker": "them",
+    "en": "These bugs were your responsibility.",
+    "bn": "এই বাগগুলো আপনাদের দায়।"
+   },
+   {
+    "speaker": "you",
+    "en": "Some were, and we'll fix those at no cost. Others came from the change in scope…",
+    "hints": [
+     "Some of them were, and we'll…",
+     "Others stem from…",
+     "Our contract specifies…"
+    ],
+    "seconds": 50
+   },
+   {
+    "speaker": "them",
+    "en": "So what are you proposing?",
+    "bn": "তাহলে আপনার প্রস্তাব কী?"
+   },
+   {
+    "speaker": "you",
+    "en": "We fix the critical bugs this week, you release 70% now and the rest on sign-off.",
+    "hints": [
+     "Here's what I'd propose…",
+     "You release… now…",
+     "And the balance on…"
+    ],
+    "seconds": 45
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "conference-qa",
+  "missionId": "presentation",
+  "title": "Hostile question at a conference",
+  "bnTitle": "সম্মেলনে বিরূপ প্রশ্ন",
+  "partner": {
+   "name": "Prof. Adams",
+   "role": "Audience member"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Your sample is tiny. Why should anyone take these findings seriously?",
+    "bn": "আপনার নমুনা খুব ছোট। কেউ কেন এই ফলাফল গুরুত্বের সাথে নেবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "That's a legitimate concern. The sample is small, which is why I present these as preliminary…",
+    "hints": [
+     "That's a legitimate concern.",
+     "Which is precisely why…",
+     "What the data does show is…"
+    ],
+    "seconds": 50
+   },
+   {
+    "speaker": "them",
+    "en": "Isn't that just a polite way of saying the study is inconclusive?",
+    "bn": "এটা কি বলার ভদ্র উপায় যে গবেষণাটা অমীমাংসিত?"
+   },
+   {
+    "speaker": "you",
+    "en": "Not quite. It's inconclusive on X, but quite robust on Y, because…",
+    "hints": [
+     "Not quite.",
+     "It's inconclusive regarding…, but…",
+     "The next phase will…"
+    ],
+    "seconds": 45
+   },
+   {
+    "speaker": "them",
+    "en": "Thank you. I'll look forward to the follow-up.",
+    "bn": "ধন্যবাদ। পরের ধাপের অপেক্ষায় থাকব।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you; I'd welcome your input on the design.",
+    "hints": [
+     "I'd welcome your input…",
+     "Perhaps we could talk afterwards."
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "performance-review",
+  "missionId": "office",
+  "title": "Asking for a promotion",
+  "bnTitle": "প্রমোশন চাওয়া",
+  "partner": {
+   "name": "Ms. Nadia",
+   "role": "Line manager"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "You asked for this meeting. What's on your mind?",
+    "bn": "আপনি মিটিং চেয়েছিলেন। কী বলতে চান?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd like to talk about my progression. Over the past year I've…",
+    "hints": [
+     "I'd like to discuss my progression.",
+     "Over the past year, I've…",
+     "I believe I'm ready for…"
+    ],
+    "seconds": 50
+   },
+   {
+    "speaker": "them",
+    "en": "Promotions are frozen this year, I'm afraid.",
+    "bn": "এ বছর প্রমোশন বন্ধ, দুঃখিত।"
+   },
+   {
+    "speaker": "you",
+    "en": "I understand. Could we agree on clear criteria so I'm first in line when…",
+    "hints": [
+     "I understand the constraints.",
+     "Could we agree on…",
+     "In the meantime, could I take on…"
+    ],
+    "seconds": 45
+   },
+   {
+    "speaker": "them",
+    "en": "What kind of responsibilities do you have in mind?",
+    "bn": "কী ধরনের দায়িত্বের কথা ভাবছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Leading the next client project, and mentoring the two new hires.",
+    "hints": [
+     "I'd like to lead…",
+     "And mentor…",
+     "That would show…"
+    ],
+    "seconds": 35
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "embassy-followup",
+  "missionId": "visa-interview",
+  "title": "Student visa: tough follow-ups",
+  "bnTitle": "স্টুডেন্ট ভিসা: কঠিন প্রশ্ন",
+  "partner": {
+   "name": "Officer Brown",
+   "role": "Visa officer"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Why this university and not one in Bangladesh?",
+    "bn": "দেশের কোনো বিশ্ববিদ্যালয় না, এটা কেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "This programme specialises in… which isn't offered at home, and Professor… works on…",
+    "hints": [
+     "This programme specialises in…",
+     "It isn't offered in Bangladesh.",
+     "I'd like to work with…"
+    ],
+    "seconds": 45
+   },
+   {
+    "speaker": "them",
+    "en": "How will you pay for it?",
+    "bn": "খরচ কীভাবে চালাবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I have a partial scholarship, and my father is sponsoring the rest; the bank statements show…",
+    "hints": [
+     "I've been awarded…",
+     "My father is sponsoring…",
+     "The statements show…"
+    ],
+    "seconds": 40
+   },
+   {
+    "speaker": "them",
+    "en": "What will you do after you graduate?",
+    "bn": "পাশ করার পর কী করবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I plan to return and join… where the skills are in demand because…",
+    "hints": [
+     "I plan to return and…",
+     "There's growing demand for…",
+     "I already have an offer from…"
+    ],
+    "seconds": 40
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "mediation",
+  "missionId": "office",
+  "title": "Mediating a team conflict",
+  "bnTitle": "টিমের বিরোধ মেটানো",
+  "partner": {
+   "name": "Rafi and Tina",
+   "role": "Two team members"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "(Rafi) She keeps changing the designs at the last minute!",
+    "bn": "(রাফি) ও শেষ মুহূর্তে বারবার ডিজাইন বদলায়!"
+   },
+   {
+    "speaker": "you",
+    "en": "Let's slow down. Rafi, what's the impact on your work when that happens?",
+    "hints": [
+     "Let's slow down for a moment.",
+     "Rafi, what's the impact…",
+     "Tina, I'll come to you next."
+    ],
+    "seconds": 35
+   },
+   {
+    "speaker": "them",
+    "en": "(Tina) Because the client keeps changing their mind, not me.",
+    "bn": "(টিনা) কারণ ক্লায়েন্টই বারবার মত বদলায়, আমি না।"
+   },
+   {
+    "speaker": "you",
+    "en": "So the root cause sits with the client's feedback loop. Is that fair to say?",
+    "hints": [
+     "So it sounds like the root cause is…",
+     "Is that a fair summary?",
+     "Neither of you is…"
+    ],
+    "seconds": 40
+   },
+   {
+    "speaker": "them",
+    "en": "(Both) I suppose so.",
+    "bn": "(দুজনে) সম্ভবত তাই।"
+   },
+   {
+    "speaker": "you",
+    "en": "Then let's agree on a design freeze date and one person who signs off changes.",
+    "hints": [
+     "Then let's agree on…",
+     "One person will…",
+     "Shall we try it for two sprints?"
+    ],
+    "seconds": 40
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "shop-basics",
+  "missionId": "going-abroad",
+  "title": "At a corner shop",
+  "bnTitle": "দোকানে কেনাকাটা",
+  "partner": {
+   "name": "Mr. Lee",
+   "role": "Shopkeeper"
+  },
+  "minutes": 3,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Hello! Can I help you?",
+    "bn": "হ্যালো! কিছু লাগবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I want some bread and milk, please.",
+    "hints": [
+     "I want…, please.",
+     "Do you have…?"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Here you are. Anything else?",
+    "bn": "এই নিন। আর কিছু?"
+   },
+   {
+    "speaker": "you",
+    "en": "No, thank you. How much is it?",
+    "hints": [
+     "No, thank you.",
+     "How much is it?"
+    ],
+    "seconds": 10
+   },
+   {
+    "speaker": "them",
+    "en": "That's four pounds fifty.",
+    "bn": "সাড়ে চার পাউন্ড।"
+   },
+   {
+    "speaker": "you",
+    "en": "Here you are. Thank you!",
+    "hints": [
+     "Here you are.",
+     "Thank you!"
+    ],
+    "seconds": 8
+   }
+  ],
+  "level": "A1"
+ },
+ {
+  "id": "bus-directions",
+  "missionId": "going-abroad",
+  "title": "Asking for directions",
+  "bnTitle": "পথ জিজ্ঞেস করা",
+  "partner": {
+   "name": "Emma",
+   "role": "Passer-by"
+  },
+  "minutes": 3,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "You look lost. Can I help?",
+    "bn": "আপনাকে পথ হারানো মনে হচ্ছে। সাহায্য করব?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, please. How do I get to the train station?",
+    "hints": [
+     "How do I get to…?",
+     "Is it far?"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Take the number 12 bus and get off after four stops.",
+    "bn": "১২ নম্বর বাসে উঠে চার স্টপ পরে নামবেন।"
+   },
+   {
+    "speaker": "you",
+    "en": "Sorry, could you say that again more slowly?",
+    "hints": [
+     "Sorry, could you…?",
+     "more slowly"
+    ],
+    "seconds": 12
+   },
+   {
+    "speaker": "them",
+    "en": "Of course. Bus 12. Four stops. The stop is just there.",
+    "bn": "অবশ্যই। বাস ১২। চার স্টপ। স্টপটা ওখানে।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you so much for your help.",
+    "hints": [
+     "Thank you so much…"
+    ],
+    "seconds": 8
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "doctor-reception",
+  "missionId": "doctor-visit",
+  "title": "Booking at the clinic",
+  "bnTitle": "ক্লিনিকে সময় নেওয়া",
+  "partner": {
+   "name": "Anna",
+   "role": "Receptionist"
+  },
+  "minutes": 3,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Good morning, City Clinic. How can I help?",
+    "bn": "শুভ সকাল, সিটি ক্লিনিক। কীভাবে সাহায্য করতে পারি?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd like to see a doctor, please. I have a bad cough.",
+    "hints": [
+     "I'd like to see a doctor…",
+     "I have…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Is tomorrow at 10 am OK?",
+    "bn": "কাল সকাল দশটা হলে চলবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, that's fine. My name is Rupa Akter.",
+    "hints": [
+     "Yes, that's fine.",
+     "My name is…"
+    ],
+    "seconds": 12
+   },
+   {
+    "speaker": "them",
+    "en": "Could you spell your surname?",
+    "bn": "পদবির বানান বলবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "A-K-T-E-R.",
+    "hints": [
+     "A-K-T-E-R"
+    ],
+    "seconds": 8
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "phone-plan",
+  "missionId": "going-abroad",
+  "title": "Getting a phone plan",
+  "bnTitle": "মোবাইল প্ল্যান নেওয়া",
+  "partner": {
+   "name": "Jake",
+   "role": "Shop assistant"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Hi there, are you looking for a new plan?",
+    "bn": "হাই, নতুন প্ল্যান খুঁজছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I've just arrived and I need a SIM with data.",
+    "hints": [
+     "I've just arrived…",
+     "I need a SIM with…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Do you want a contract or pay-as-you-go?",
+    "bn": "চুক্তিভিত্তিক না প্রি-পেইড?"
+   },
+   {
+    "speaker": "you",
+    "en": "Pay-as-you-go, please. I'm not sure how long I'll stay.",
+    "hints": [
+     "Pay-as-you-go…",
+     "I'm not sure how long…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "This one gives 20 gigs for ten pounds a month.",
+    "bn": "এটায় মাসে দশ পাউন্ডে ২০ জিবি।"
+   },
+   {
+    "speaker": "you",
+    "en": "Does it include international calls to Bangladesh?",
+    "hints": [
+     "Does it include…?",
+     "How much are calls to…?"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "bank-account",
+  "missionId": "going-abroad",
+  "title": "Opening a bank account",
+  "bnTitle": "ব্যাংক অ্যাকাউন্ট খোলা",
+  "partner": {
+   "name": "Ms. Patel",
+   "role": "Bank officer"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Welcome. What kind of account would you like to open?",
+    "bn": "স্বাগতম। কোন ধরনের অ্যাকাউন্ট খুলতে চান?"
+   },
+   {
+    "speaker": "you",
+    "en": "A current account for my salary, please.",
+    "hints": [
+     "A current account…",
+     "for my salary"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "I'll need your passport and proof of address.",
+    "bn": "পাসপোর্ট আর ঠিকানার প্রমাণ লাগবে।"
+   },
+   {
+    "speaker": "you",
+    "en": "Here's my passport. Is a tenancy agreement OK as proof?",
+    "hints": [
+     "Here's my…",
+     "Is … OK as proof of address?"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Yes, that works. Would you like online banking?",
+    "bn": "হ্যাঁ, চলবে। অনলাইন ব্যাংকিং চান?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, please. Are there any monthly fees?",
+    "hints": [
+     "Yes, please.",
+     "Are there any…fees?"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "parent-teacher",
+  "missionId": "new-neighbours",
+  "title": "Parent–teacher meeting",
+  "bnTitle": "শিক্ষকের সাথে অভিভাবকের মিটিং",
+  "partner": {
+   "name": "Mrs. Clarke",
+   "role": "Class teacher"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Thanks for coming. Ayaan is doing well in maths.",
+    "bn": "আসার জন্য ধন্যবাদ। আয়ান অঙ্কে ভালো করছে।"
+   },
+   {
+    "speaker": "you",
+    "en": "That's great to hear. How is he getting on with reading?",
+    "hints": [
+     "That's great to hear.",
+     "How is he getting on with…?"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "He's a little behind, but he's improving.",
+    "bn": "একটু পিছিয়ে, তবে উন্নতি করছে।"
+   },
+   {
+    "speaker": "you",
+    "en": "What can we do at home to help him?",
+    "hints": [
+     "What can we do at home…?"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Read with him for fifteen minutes every evening.",
+    "bn": "প্রতি সন্ধ্যায় পনেরো মিনিট ওর সাথে পড়ুন।"
+   },
+   {
+    "speaker": "you",
+    "en": "We'll do that. Thank you for your support.",
+    "hints": [
+     "We'll do that.",
+     "Thank you for…"
+    ],
+    "seconds": 10
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "rent-negotiation",
+  "missionId": "going-abroad",
+  "title": "Negotiating rent",
+  "bnTitle": "ভাড়া নিয়ে দর-কষাকষি",
+  "partner": {
+   "name": "Mr. Brown",
+   "role": "Landlord"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "The rent is twelve hundred a month, bills not included.",
+    "bn": "ভাড়া মাসে বারোশো, বিল আলাদা।"
+   },
+   {
+    "speaker": "you",
+    "en": "I really like the flat, but that's above my budget. Is there any flexibility?",
+    "hints": [
+     "I really like…, but…",
+     "Is there any flexibility?"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "What did you have in mind?",
+    "bn": "আপনি কত ভাবছিলেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Would you consider eleven hundred if I sign for a year?",
+    "hints": [
+     "Would you consider…if I…?"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "I could do eleven fifty for a twelve-month lease.",
+    "bn": "বারো মাসের চুক্তিতে এগারোশো পঞ্চাশ দিতে পারি।"
+   },
+   {
+    "speaker": "you",
+    "en": "That sounds fair. Could we put that in writing?",
+    "hints": [
+     "That sounds fair.",
+     "Could we put that in writing?"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "job-offer-call",
+  "missionId": "job-interview",
+  "title": "The job offer call",
+  "bnTitle": "চাকরির প্রস্তাবের ফোন",
+  "partner": {
+   "name": "Sarah",
+   "role": "Recruiter"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Great news! We'd like to offer you the position.",
+    "bn": "সুখবর! আমরা আপনাকে পদটা দিতে চাই।"
+   },
+   {
+    "speaker": "you",
+    "en": "That's wonderful, thank you! Could you tell me more about the package?",
+    "hints": [
+     "That's wonderful…",
+     "Could you tell me more about…?"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "It's 55,000 with 25 days' holiday and health insurance.",
+    "bn": "৫৫ হাজার, ২৫ দিনের ছুটি আর স্বাস্থ্যবিমা।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you. Could I have a couple of days to review the contract?",
+    "hints": [
+     "Could I have…to review…?"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Of course. Can you let us know by Friday?",
+    "bn": "অবশ্যই। শুক্রবারের মধ্যে জানাবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I'll get back to you by Friday at the latest.",
+    "hints": [
+     "I'll get back to you by…"
+    ],
+    "seconds": 12
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "team-standup-problem",
+  "missionId": "office",
+  "title": "Raising a blocker at stand-up",
+  "bnTitle": "স্ট্যান্ড-আপে সমস্যা জানানো",
+  "partner": {
+   "name": "Tom",
+   "role": "Scrum master"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Morning, everyone. Any blockers today?",
+    "bn": "শুভ সকাল। আজ কারও কোনো বাধা?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I'm blocked on the payment feature. I'm waiting for API access.",
+    "hints": [
+     "I'm blocked on…",
+     "I'm waiting for…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "How long have you been waiting?",
+    "bn": "কতদিন ধরে অপেক্ষা করছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Since Monday. I've emailed IT twice but haven't heard back.",
+    "hints": [
+     "Since…",
+     "I've…but haven't…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "I'll chase them after this. What can you work on meanwhile?",
+    "bn": "আমি তাদের তাগিদ দেব। ততক্ষণ কী করবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'll write the tests and fix the login bug in the meantime.",
+    "hints": [
+     "In the meantime, I'll…"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "exit-interview",
+  "missionId": "office",
+  "title": "Exit interview",
+  "bnTitle": "চাকরি ছাড়ার সাক্ষাৎকার",
+  "partner": {
+   "name": "Linda",
+   "role": "HR"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "We're sorry to see you go. What made you decide to leave?",
+    "bn": "আপনি চলে যাচ্ছেন বলে দুঃখিত। কেন ছাড়ছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I've been offered a role with more responsibility, closer to my family.",
+    "hints": [
+     "I've been offered…",
+     "It's closer to…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Was there anything we could have done better?",
+    "bn": "আমরা কি কিছু ভালো করতে পারতাম?"
+   },
+   {
+    "speaker": "you",
+    "en": "Honestly, clearer career paths would have helped me stay longer.",
+    "hints": [
+     "Honestly,…would have helped"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Thank you. Would you recommend us to a friend?",
+    "bn": "ধন্যবাদ। বন্ধুকে কি আমাদের সুপারিশ করবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I would. The team here is excellent.",
+    "hints": [
+     "Yes, I would.",
+     "The team is…"
+    ],
+    "seconds": 10
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "budget-defence",
+  "missionId": "office",
+  "title": "Defending your budget",
+  "bnTitle": "বাজেট রক্ষা করা",
+  "partner": {
+   "name": "Mr. Haque",
+   "role": "Finance director"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Your team's budget request is thirty per cent higher than last year. Why?",
+    "bn": "আপনার টিমের বাজেট গত বছরের চেয়ে ৩০% বেশি। কেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Most of the increase covers two hires we need to meet the new client's volume.",
+    "hints": [
+     "Most of the increase covers…",
+     "to meet…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "Couldn't you use contractors instead?",
+    "bn": "এর বদলে কি চুক্তিভিত্তিক কর্মী নেওয়া যায় না?"
+   },
+   {
+    "speaker": "you",
+    "en": "We modelled that; contractors cost about 15% more over a year and slow onboarding.",
+    "hints": [
+     "We modelled that;…",
+     "over a year…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "And if the client contract falls through?",
+    "bn": "আর ক্লায়েন্টের চুক্তি যদি না হয়?"
+   },
+   {
+    "speaker": "you",
+    "en": "We'd phase the second hire, so it's only triggered once the contract is signed.",
+    "hints": [
+     "We'd phase…",
+     "so it's only triggered once…"
+    ],
+    "seconds": 30
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "media-interview",
+  "missionId": "presentation",
+  "title": "Radio interview",
+  "bnTitle": "রেডিও সাক্ষাৎকার",
+  "partner": {
+   "name": "Host",
+   "role": "Radio presenter"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Your start-up says it helps farmers. But aren't you just another middleman?",
+    "bn": "আপনার স্টার্টআপ বলে কৃষককে সাহায্য করে। কিন্তু আপনারাও কি আরেক মধ্যস্বত্বভোগী না?"
+   },
+   {
+    "speaker": "you",
+    "en": "That's a fair challenge. The difference is transparency: farmers see the final price.",
+    "hints": [
+     "That's a fair challenge.",
+     "The difference is…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "How do you make money, then?",
+    "bn": "তাহলে আয় করেন কীভাবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "We take a fixed five per cent fee, which is disclosed on every receipt.",
+    "hints": [
+     "We take a fixed…fee",
+     "which is disclosed…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "What's the biggest risk to your model?",
+    "bn": "আপনার মডেলের সবচেয়ে বড় ঝুঁকি কী?"
+   },
+   {
+    "speaker": "you",
+    "en": "Logistics. Spoilage is our biggest cost, so we're investing in cold storage.",
+    "hints": [
+     "Logistics.",
+     "…is our biggest cost, so…"
+    ],
+    "seconds": 25
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "supplier-negotiation",
+  "missionId": "client-call",
+  "title": "Supplier price negotiation",
+  "bnTitle": "সরবরাহকারীর সাথে দর-কষাকষি",
+  "partner": {
+   "name": "Mr. Wang",
+   "role": "Supplier"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Due to rising costs, our prices will go up twelve per cent next quarter.",
+    "bn": "খরচ বাড়ায় আগামী প্রান্তিকে দাম ১২% বাড়বে।"
+   },
+   {
+    "speaker": "you",
+    "en": "I understand the pressure, but twelve per cent would make us uncompetitive.",
+    "hints": [
+     "I understand…, but…would make us…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "What would you propose?",
+    "bn": "আপনার প্রস্তাব কী?"
+   },
+   {
+    "speaker": "you",
+    "en": "If we commit to double the volume, could you hold the increase at five?",
+    "hints": [
+     "If we commit to…, could you…?"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Seven, with a two-year commitment.",
+    "bn": "দুই বছরের চুক্তিতে সাত।"
+   },
+   {
+    "speaker": "you",
+    "en": "Six with a two-year term and quarterly reviews, and we have a deal.",
+    "hints": [
+     "…and we have a deal."
+    ],
+    "seconds": 20
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "difficult-colleague",
+  "missionId": "office",
+  "title": "Talking to a difficult colleague",
+  "bnTitle": "কঠিন সহকর্মীর সাথে কথা",
+  "partner": {
+   "name": "Rina",
+   "role": "Colleague"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "What's this about? I'm busy.",
+    "bn": "কী ব্যাপার? আমি ব্যস্ত।"
+   },
+   {
+    "speaker": "you",
+    "en": "I won't take long. I wanted to talk about yesterday's meeting.",
+    "hints": [
+     "I won't take long.",
+     "I wanted to talk about…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "If it's about me interrupting you, everyone does it.",
+    "bn": "আমার কথার মাঝে বাধা দেওয়া নিয়ে হলে, সবাই তো করে।"
+   },
+   {
+    "speaker": "you",
+    "en": "Maybe, but when it happens, I lose my train of thought, and my ideas get missed.",
+    "hints": [
+     "When it happens, I…",
+     "and…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "I didn't realise it bothered you that much.",
+    "bn": "জানতাম না এতে আপনি এত বিরক্ত হন।"
+   },
+   {
+    "speaker": "you",
+    "en": "I appreciate you hearing me out. Could we try letting each other finish?",
+    "hints": [
+     "I appreciate…",
+     "Could we try…?"
+    ],
+    "seconds": 20
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "ielts-part2",
+  "missionId": "ielts-speaking",
+  "title": "IELTS Part 2: a long turn",
+  "bnTitle": "আইইএলটিএস পার্ট ২",
+  "partner": {
+   "name": "Examiner",
+   "role": "IELTS examiner"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Describe a time you helped someone. You have one minute to prepare.",
+    "bn": "এমন একটা সময়ের বর্ণনা দিন যখন কাউকে সাহায্য করেছিলেন। প্রস্তুতির জন্য এক মিনিট।"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd like to talk about the time I helped my neighbour after the flood in Sylhet…",
+    "hints": [
+     "I'd like to talk about…",
+     "What happened was…",
+     "Looking back, I feel…"
+    ],
+    "seconds": 120
+   },
+   {
+    "speaker": "them",
+    "en": "Do you think people help each other less than before?",
+    "bn": "আপনার কি মনে হয় মানুষ আগের চেয়ে কম সাহায্য করে?"
+   },
+   {
+    "speaker": "you",
+    "en": "In cities, perhaps, because people are busier and more anonymous, but crises bring people together.",
+    "hints": [
+     "In cities, perhaps, because…",
+     "but…"
+    ],
+    "seconds": 30
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "academic-supervisor",
+  "missionId": "presentation",
+  "title": "Meeting a PhD supervisor",
+  "bnTitle": "পিএইচডি সুপারভাইজারের সাথে মিটিং",
+  "partner": {
+   "name": "Prof. Hughes",
+   "role": "Supervisor"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "I read your chapter. The argument is interesting, but the methodology feels thin.",
+    "bn": "অধ্যায়টা পড়লাম। যুক্তি আকর্ষণীয়, কিন্তু পদ্ধতিটা দুর্বল মনে হচ্ছে।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you. Could you point me to where it feels thinnest?",
+    "hints": [
+     "Thank you.",
+     "Could you point me to…?"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Mainly your sampling. Why only one district?",
+    "bn": "মূলত নমুনা। শুধু একটা জেলা কেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Access was limited, but I can frame it as an in-depth case study and acknowledge the limitation.",
+    "hints": [
+     "Access was limited, but…",
+     "and acknowledge…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "That could work if you justify it theoretically.",
+    "bn": "তাত্ত্বিকভাবে যথার্থতা দেখালে কাজ করতে পারে।"
+   },
+   {
+    "speaker": "you",
+    "en": "I'll draw on case-study literature and send a revised section next week.",
+    "hints": [
+     "I'll draw on…",
+     "and send…by…"
+    ],
+    "seconds": 20
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "crisis-press",
+  "missionId": "presentation",
+  "title": "Press conference after a crisis",
+  "bnTitle": "সংকটের পর সংবাদ সম্মেলন",
+  "partner": {
+   "name": "Journalists",
+   "role": "Press"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Your factory fire injured twelve workers. Who's responsible?",
+    "bn": "আপনার কারখানার আগুনে বারোজন আহত। দায়ী কে?"
+   },
+   {
+    "speaker": "you",
+    "en": "First, our thoughts are with the injured and their families. Ultimately, the responsibility is ours.",
+    "hints": [
+     "First, our thoughts are with…",
+     "Ultimately, the responsibility…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "Were the fire exits locked, as workers claim?",
+    "bn": "শ্রমিকরা যেমন বলছে, অগ্নিনির্গমন পথ কি তালাবদ্ধ ছিল?"
+   },
+   {
+    "speaker": "you",
+    "en": "An independent investigation is under way, and I won't pre-empt it, but we'll publish its findings in full.",
+    "hints": [
+     "…is under way, and I won't pre-empt it, but…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "Isn't that just a way to avoid the question?",
+    "bn": "এটা কি প্রশ্ন এড়ানোর একটা উপায় না?"
+   },
+   {
+    "speaker": "you",
+    "en": "I understand why it sounds that way. What I can commit to today is full medical costs and wages for every worker affected.",
+    "hints": [
+     "I understand why it sounds…",
+     "What I can commit to today is…"
+    ],
+    "seconds": 30
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "board-pitch-merger",
+  "missionId": "office",
+  "title": "Pitching a merger to the board",
+  "bnTitle": "বোর্ডে একীভূতকরণের প্রস্তাব",
+  "partner": {
+   "name": "Ms. Rahman",
+   "role": "Board chair"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "You're proposing we merge with our biggest competitor. Convince us.",
+    "bn": "আপনি সবচেয়ে বড় প্রতিদ্বন্দ্বীর সাথে একীভূত হওয়ার প্রস্তাব দিচ্ছেন। আমাদের বোঝান।"
+   },
+   {
+    "speaker": "you",
+    "en": "Together we'd control forty per cent of the market and cut duplicated costs by roughly a fifth.",
+    "hints": [
+     "Together we'd…",
+     "and cut…by…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "And the cultural clash? Their teams are very different.",
+    "bn": "আর সাংস্কৃতিক সংঘাত? তাদের দল একেবারে আলাদা।"
+   },
+   {
+    "speaker": "you",
+    "en": "That's the biggest risk, which is why I'm proposing a joint integration team for the first year.",
+    "hints": [
+     "That's the biggest risk, which is why…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "What if regulators block it?",
+    "bn": "নিয়ন্ত্রক সংস্থা আটকে দিলে?"
+   },
+   {
+    "speaker": "you",
+    "en": "We've had preliminary talks; the main condition would be divesting one brand, which we've already modelled.",
+    "hints": [
+     "We've had preliminary talks;…",
+     "which we've already modelled"
+    ],
+    "seconds": 30
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "debate-final",
+  "missionId": "ielts-speaking",
+  "title": "Formal debate rebuttal",
+  "bnTitle": "আনুষ্ঠানিক বিতর্কে খণ্ডন",
+  "partner": {
+   "name": "Opposition",
+   "role": "Debate speaker"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Banning cars from city centres would destroy small businesses.",
+    "bn": "শহরের কেন্দ্রে গাড়ি নিষিদ্ধ করলে ছোট ব্যবসা ধ্বংস হবে।"
+   },
+   {
+    "speaker": "you",
+    "en": "My opponent assumes customers arrive by car, yet evidence from Oslo shows footfall rose after pedestrianisation.",
+    "hints": [
+     "My opponent assumes…, yet evidence from…shows…"
+    ],
+    "seconds": 35
+   },
+   {
+    "speaker": "them",
+    "en": "Oslo is wealthy. Dhaka is not.",
+    "bn": "অসলো ধনী। ঢাকা নয়।"
+   },
+   {
+    "speaker": "you",
+    "en": "Precisely, which is why most Dhaka shoppers already walk or take rickshaws; cars serve a small, affluent minority.",
+    "hints": [
+     "Precisely, which is why…",
+     "…serve a small minority"
+    ],
+    "seconds": 35
+   },
+   {
+    "speaker": "them",
+    "en": "So you'd ignore that minority?",
+    "bn": "তাহলে সেই সংখ্যালঘুকে উপেক্ষা করবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Not at all; delivery access and parking at the edge address their needs without sacrificing everyone else's.",
+    "hints": [
+     "Not at all;…address their needs without…"
+    ],
+    "seconds": 30
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "ethics-whistle",
+  "missionId": "office",
+  "title": "Reporting misconduct to a director",
+  "bnTitle": "অনিয়মের কথা পরিচালককে জানানো",
+  "partner": {
+   "name": "Mr. Karim",
+   "role": "Director"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "You asked to see me privately. What's going on?",
+    "bn": "আপনি আলাদা দেখা করতে চেয়েছেন। কী ব্যাপার?"
+   },
+   {
+    "speaker": "you",
+    "en": "I've found discrepancies in the procurement records that I believe warrant investigation.",
+    "hints": [
+     "I've found discrepancies in…",
+     "that I believe warrant…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "That's a serious allegation. Are you sure?",
+    "bn": "এটা গুরুতর অভিযোগ। আপনি নিশ্চিত?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm not making an accusation; I'm presenting evidence, and I'd rather be wrong than stay silent.",
+    "hints": [
+     "I'm not making an accusation;…",
+     "I'd rather…than…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "Who else knows about this?",
+    "bn": "আর কে কে জানে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Only you. I'd ask that this be handled through the formal channel, with my identity protected.",
+    "hints": [
+     "Only you.",
+     "I'd ask that this be handled…"
+    ],
+    "seconds": 25
+   }
+  ],
+  "level": "C2"
+ },
+ {
+  "id": "airport-checkin",
+  "missionId": "airport-travel",
+  "title": "Airport check-in",
+  "bnTitle": "বিমানবন্দরে চেক-ইন",
+  "partner": {
+   "name": "Agent",
+   "role": "Airline staff"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Good morning. Passport and ticket, please.",
+    "bn": "শুভ সকাল। পাসপোর্ট আর টিকিট দিন।"
+   },
+   {
+    "speaker": "you",
+    "en": "Here you are. I'm flying to London.",
+    "hints": [
+     "Here you are.",
+     "I'm flying to…"
+    ],
+    "seconds": 10
+   },
+   {
+    "speaker": "them",
+    "en": "How many bags are you checking in?",
+    "bn": "কয়টা ব্যাগ চেক-ইন করবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Just one, and this small bag is hand luggage.",
+    "hints": [
+     "Just one…",
+     "…is hand luggage"
+    ],
+    "seconds": 12
+   },
+   {
+    "speaker": "them",
+    "en": "Would you like a window or an aisle seat?",
+    "bn": "জানালার পাশে না আইলের পাশে বসবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "A window seat, please. What time does boarding start?",
+    "hints": [
+     "A window seat, please.",
+     "What time does…?"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "lost-luggage",
+  "missionId": "airport-travel",
+  "title": "Lost luggage desk",
+  "bnTitle": "হারানো ব্যাগের কাউন্টার",
+  "partner": {
+   "name": "Ms. Kelly",
+   "role": "Baggage services"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "How can I help you?",
+    "bn": "কীভাবে সাহায্য করতে পারি?"
+   },
+   {
+    "speaker": "you",
+    "en": "My suitcase didn't arrive on the flight from Dubai.",
+    "hints": [
+     "My suitcase didn't arrive…",
+     "on the flight from…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Can you describe the bag?",
+    "bn": "ব্যাগটার বর্ণনা দেবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "It's a large black suitcase with a red ribbon on the handle.",
+    "hints": [
+     "It's a…suitcase with…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "We'll deliver it to your address within 48 hours.",
+    "bn": "৪৮ ঘণ্টার মধ্যে আপনার ঠিকানায় পৌঁছে দেব।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you. Can I claim for essentials I need to buy meanwhile?",
+    "hints": [
+     "Can I claim for…?",
+     "in the meantime"
+    ],
+    "seconds": 20
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "flight-cancelled",
+  "missionId": "airport-travel",
+  "title": "Cancelled flight",
+  "bnTitle": "ফ্লাইট বাতিল",
+  "partner": {
+   "name": "Mr. Ortiz",
+   "role": "Airline supervisor"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "I'm sorry, your flight has been cancelled due to the storm.",
+    "bn": "দুঃখিত, ঝড়ের কারণে ফ্লাইট বাতিল হয়েছে।"
+   },
+   {
+    "speaker": "you",
+    "en": "I understand, but I have a job interview tomorrow. What are my options?",
+    "hints": [
+     "I understand, but…",
+     "What are my options?"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "The next flight with seats is tomorrow evening.",
+    "bn": "পরের খালি ফ্লাইট কাল সন্ধ্যায়।"
+   },
+   {
+    "speaker": "you",
+    "en": "Is there any chance of a seat on a partner airline tonight?",
+    "hints": [
+     "Is there any chance of…?"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Let me check. There's one seat via Doha, arriving at 9 am.",
+    "bn": "দেখছি। দোহা হয়ে একটা সিট আছে, সকাল নয়টায় পৌঁছাবে।"
+   },
+   {
+    "speaker": "you",
+    "en": "That works. Could you also arrange a meal voucher while I wait?",
+    "hints": [
+     "That works.",
+     "Could you also arrange…?"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "freelance-discovery",
+  "missionId": "freelance-work",
+  "title": "First call with a new client",
+  "bnTitle": "নতুন ক্লায়েন্টের সাথে প্রথম কল",
+  "partner": {
+   "name": "Mark",
+   "role": "Client in Canada"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Thanks for jumping on a call. Tell me a bit about your work.",
+    "bn": "কলে আসার জন্য ধন্যবাদ। আপনার কাজ সম্পর্কে একটু বলুন।"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm a web designer with five years of experience, mostly with small businesses.",
+    "hints": [
+     "I'm a…with…years of experience",
+     "mostly with…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "We need a new website for our bakery. Where would you start?",
+    "bn": "আমাদের বেকারির জন্য নতুন ওয়েবসাইট চাই। কোথা থেকে শুরু করবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "First, I'd like to understand your customers and what you want the site to do.",
+    "hints": [
+     "First, I'd like to understand…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Mostly online orders and opening hours.",
+    "bn": "মূলত অনলাইন অর্ডার আর খোলার সময়।"
+   },
+   {
+    "speaker": "you",
+    "en": "Great. I'll send you a proposal with a timeline and price by Thursday.",
+    "hints": [
+     "I'll send you a proposal with…by…"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "freelance-feedback",
+  "missionId": "freelance-work",
+  "title": "Client unhappy with the design",
+  "bnTitle": "ক্লায়েন্ট ডিজাইনে অখুশি",
+  "partner": {
+   "name": "Julia",
+   "role": "Client in Germany"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Honestly, I don't love the first draft. It feels too plain.",
+    "bn": "সত্যি বলতে, প্রথম খসড়াটা ভালো লাগেনি। খুব সাদামাটা।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thanks for being honest. Could you show me a site whose style you like?",
+    "hints": [
+     "Thanks for being honest.",
+     "Could you show me…?"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Something bolder, with more colour, like this one.",
+    "bn": "আরও সাহসী, আরও রঙিন, এটার মতো।"
+   },
+   {
+    "speaker": "you",
+    "en": "That helps a lot. I'll explore a bolder palette and send two options by Monday.",
+    "hints": [
+     "That helps a lot.",
+     "I'll explore…and send…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Will this cost extra?",
+    "bn": "এতে কি বাড়তি খরচ হবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "No, this is within the two rounds of revisions we agreed.",
+    "hints": [
+     "No, this is within…we agreed"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "freelance-dispute",
+  "missionId": "freelance-work",
+  "title": "Client refuses to pay",
+  "bnTitle": "ক্লায়েন্ট টাকা দিতে চায় না",
+  "partner": {
+   "name": "Derek",
+   "role": "Client in the US"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "We've decided not to use the logo, so we won't be paying the final invoice.",
+    "bn": "লোগো ব্যবহার করব না ঠিক করেছি, তাই শেষ বিল দেব না।"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm sorry it didn't work out, but the contract covers the work delivered, not whether it's used.",
+    "hints": [
+     "I'm sorry…, but the contract covers…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "We never approved the final version.",
+    "bn": "আমরা কখনো চূড়ান্ত সংস্করণ অনুমোদন করিনি।"
+   },
+   {
+    "speaker": "you",
+    "en": "You approved it by email on the 12th; I can forward that message.",
+    "hints": [
+     "You approved it…on…",
+     "I can forward…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Fine, but we can only pay half.",
+    "bn": "ঠিক আছে, তবে অর্ধেক দিতে পারব।"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd accept 80% if it's paid this week; otherwise I'll raise a dispute through the platform.",
+    "hints": [
+     "I'd accept…if…;",
+     "otherwise I'll…"
+    ],
+    "seconds": 25
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "remote-interview",
+  "missionId": "remote-job",
+  "title": "Remote job video interview",
+  "bnTitle": "রিমোট চাকরির ভিডিও ইন্টারভিউ",
+  "partner": {
+   "name": "Priya",
+   "role": "Engineering manager"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Can you hear me OK? Great. Have you worked remotely before?",
+    "bn": "শুনতে পাচ্ছেন? ভালো। আগে কি রিমোট কাজ করেছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, for two years with a team in Singapore, across three time zones.",
+    "hints": [
+     "Yes, for…with a team in…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "How do you stay productive without an office?",
+    "bn": "অফিস ছাড়া কীভাবে কাজে মন রাখেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I keep fixed hours, plan my day each morning and share progress in writing.",
+    "hints": [
+     "I keep…",
+     "I plan…",
+     "I share…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "How would you handle a 10 pm meeting for us?",
+    "bn": "রাত দশটার মিটিং হলে কী করবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm happy to overlap a few hours, and I'd suggest rotating late meetings fairly.",
+    "hints": [
+     "I'm happy to overlap…",
+     "I'd suggest…"
+    ],
+    "seconds": 20
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "remote-async",
+  "missionId": "remote-job",
+  "title": "Clarifying a task over video",
+  "bnTitle": "ভিডিও কলে কাজ বুঝে নেওয়া",
+  "partner": {
+   "name": "Ben",
+   "role": "Product manager"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "So, the ticket says 'improve onboarding'. Any questions?",
+    "bn": "টিকিটে লেখা 'অনবোর্ডিং উন্নত করো'। কোনো প্রশ্ন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes. What does success look like? Fewer drop-offs, or faster sign-ups?",
+    "hints": [
+     "What does success look like?",
+     "…or…?"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Fewer drop-offs, mainly at the payment step.",
+    "bn": "মূলত পেমেন্ট ধাপে ঝরে পড়া কমানো।"
+   },
+   {
+    "speaker": "you",
+    "en": "Got it. Do we have data on where exactly users leave?",
+    "hints": [
+     "Got it.",
+     "Do we have data on…?"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "I'll share the dashboard. Can you propose something by Wednesday?",
+    "bn": "ড্যাশবোর্ড শেয়ার করছি। বুধবারের মধ্যে প্রস্তাব দিতে পারবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes. I'll post a short written proposal in the channel by Wednesday noon.",
+    "hints": [
+     "I'll post…by…"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "remote-performance",
+  "missionId": "remote-job",
+  "title": "Remote performance check-in",
+  "bnTitle": "রিমোট কাজের মূল্যায়ন",
+  "partner": {
+   "name": "Hannah",
+   "role": "Team lead"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Your work is great, but people say you're hard to reach during the day.",
+    "bn": "আপনার কাজ চমৎকার, কিন্তু সবাই বলছে দিনে আপনাকে পাওয়া কঠিন।"
+   },
+   {
+    "speaker": "you",
+    "en": "That's useful to hear. I've been blocking long focus periods, which may be the cause.",
+    "hints": [
+     "That's useful to hear.",
+     "…which may be the cause"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "How could we fix that?",
+    "bn": "কীভাবে সমাধান করা যায়?"
+   },
+   {
+    "speaker": "you",
+    "en": "I could set two fixed hours of availability and show my focus time on the calendar.",
+    "hints": [
+     "I could…and…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "That sounds reasonable. Anything you need from me?",
+    "bn": "যুক্তিসংগত মনে হচ্ছে। আমার কাছ থেকে কিছু লাগবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Clearer priorities each Monday would help me choose what to focus on.",
+    "hints": [
+     "…would help me…"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "shop-sales",
+  "missionId": "sales-pitch",
+  "title": "Helping a customer choose",
+  "bnTitle": "ক্রেতাকে পণ্য বাছতে সাহায্য",
+  "partner": {
+   "name": "Customer",
+   "role": "Shopper"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "I'm looking for a laptop for my son. He's starting university.",
+    "bn": "ছেলের জন্য ল্যাপটপ খুঁজছি। ও বিশ্ববিদ্যালয়ে ভর্তি হচ্ছে।"
+   },
+   {
+    "speaker": "you",
+    "en": "Great. What will he mainly use it for, and what's your budget?",
+    "hints": [
+     "What will he mainly use it for…?",
+     "What's your budget?"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Mostly studying, maybe some design. Around 70,000 taka.",
+    "bn": "মূলত পড়াশোনা, হয়তো কিছু ডিজাইন। সত্তর হাজারের মতো।"
+   },
+   {
+    "speaker": "you",
+    "en": "This model fits well: it's light, has a long battery and enough power for design.",
+    "hints": [
+     "This model fits well:…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Does it come with a warranty?",
+    "bn": "ওয়ারেন্টি আছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, two years, and we offer free setup today.",
+    "hints": [
+     "Yes,…and we offer…"
+    ],
+    "seconds": 12
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "b2b-pitch",
+  "missionId": "sales-pitch",
+  "title": "Pitching to a business",
+  "bnTitle": "ব্যবসায়ী ক্রেতার কাছে পিচ",
+  "partner": {
+   "name": "Mr. Hossain",
+   "role": "Restaurant owner"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "You've got five minutes. Why should I switch suppliers?",
+    "bn": "পাঁচ মিনিট সময় দিলাম। সরবরাহকারী কেন বদলাব?"
+   },
+   {
+    "speaker": "you",
+    "en": "Because we deliver vegetables the same morning they're harvested, at prices 10% lower.",
+    "hints": [
+     "Because we…",
+     "at prices…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Everyone says that. What's different?",
+    "bn": "সবাই তা-ই বলে। আলাদা কী?"
+   },
+   {
+    "speaker": "you",
+    "en": "We guarantee it: if anything's not fresh, we replace it within two hours, free.",
+    "hints": [
+     "We guarantee it:…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "I'm locked into a contract until March.",
+    "bn": "মার্চ পর্যন্ত আমার চুক্তি আছে।"
+   },
+   {
+    "speaker": "you",
+    "en": "Then let's start small: a one-week free trial alongside your current supplier.",
+    "hints": [
+     "Then let's start small:…"
+    ],
+    "seconds": 20
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "objection-handling",
+  "missionId": "sales-pitch",
+  "title": "Handling a price objection",
+  "bnTitle": "দামের আপত্তি সামলানো",
+  "partner": {
+   "name": "Ms. Ahmed",
+   "role": "Procurement head"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Your software is good, but it's twice the price of the competitor.",
+    "bn": "আপনার সফটওয়্যার ভালো, কিন্তু প্রতিদ্বন্দ্বীর দ্বিগুণ দাম।"
+   },
+   {
+    "speaker": "you",
+    "en": "That's fair. Can I ask what the competitor includes for that price?",
+    "hints": [
+     "That's fair.",
+     "Can I ask what…includes?"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "The basic features, no training or support.",
+    "bn": "মূল ফিচার, প্রশিক্ষণ বা সাপোর্ট নেই।"
+   },
+   {
+    "speaker": "you",
+    "en": "Then the real comparison is total cost: our support typically saves clients two staff days a month.",
+    "hints": [
+     "Then the real comparison is…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Can you prove that?",
+    "bn": "প্রমাণ করতে পারবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'll connect you with two clients your size, and we can run a 30-day pilot with clear targets.",
+    "hints": [
+     "I'll connect you with…",
+     "we can run…"
+    ],
+    "seconds": 25
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "office-hours",
+  "missionId": "university-life",
+  "title": "Professor's office hours",
+  "bnTitle": "শিক্ষকের অফিস আওয়ার",
+  "partner": {
+   "name": "Dr. Evans",
+   "role": "Lecturer"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Come in. What can I help you with?",
+    "bn": "আসুন। কী সাহায্য লাগবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm struggling with the statistics part of the assignment.",
+    "hints": [
+     "I'm struggling with…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Which part exactly?",
+    "bn": "ঠিক কোন অংশে?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm not sure which test to use for comparing two groups.",
+    "hints": [
+     "I'm not sure which…to use for…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Good question. Look at chapter four, and try a t-test first.",
+    "bn": "ভালো প্রশ্ন। চতুর্থ অধ্যায় দেখুন, প্রথমে t-test চেষ্টা করুন।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you. Could I email you if I'm still stuck?",
+    "hints": [
+     "Could I email you if…?"
+    ],
+    "seconds": 10
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "group-project",
+  "missionId": "university-life",
+  "title": "Group project conflict",
+  "bnTitle": "গ্রুপ প্রজেক্টে সমস্যা",
+  "partner": {
+   "name": "Liam",
+   "role": "Classmate"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Look, I've been busy. I'll do my part the night before.",
+    "bn": "শোনো, ব্যস্ত ছিলাম। আগের রাতে আমার অংশ করে দেব।"
+   },
+   {
+    "speaker": "you",
+    "en": "I get that you're busy, but the rest of us need your section to finish ours.",
+    "hints": [
+     "I get that…, but…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Fine. When do you need it?",
+    "bn": "ঠিক আছে। কবে লাগবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "By Friday, so we have the weekend to put it together.",
+    "hints": [
+     "By…, so we have…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "OK, but I might need help with the data.",
+    "bn": "ঠিক আছে, তবে ডেটায় সাহায্য লাগতে পারে।"
+   },
+   {
+    "speaker": "you",
+    "en": "Sure, let's meet on Wednesday for an hour and go through it together.",
+    "hints": [
+     "Sure, let's meet…"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "seminar-discussion",
+  "missionId": "university-life",
+  "title": "Seminar discussion",
+  "bnTitle": "সেমিনারে আলোচনা",
+  "partner": {
+   "name": "Prof. Moore",
+   "role": "Seminar leader"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "So, does globalisation reduce poverty? Rumana, what do you think?",
+    "bn": "তাহলে, বিশ্বায়ন কি দারিদ্র্য কমায়? রুমানা, তোমার মত?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd say it has, on aggregate, but the gains have been very unevenly distributed.",
+    "hints": [
+     "I'd say…, but…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "Can you give an example?",
+    "bn": "উদাহরণ দিতে পারো?"
+   },
+   {
+    "speaker": "you",
+    "en": "Bangladesh's garment sector lifted millions, yet wages remain low and the work precarious.",
+    "hints": [
+     "…lifted millions, yet…"
+    ],
+    "seconds": 30
+   },
+   {
+    "speaker": "them",
+    "en": "So is it a net positive?",
+    "bn": "তাহলে মোট হিসেবে কি ইতিবাচক?"
+   },
+   {
+    "speaker": "you",
+    "en": "Arguably yes, but only where labour rights keep pace with growth.",
+    "hints": [
+     "Arguably yes, but only where…"
+    ],
+    "seconds": 20
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "care-interview",
+  "missionId": "care-work",
+  "title": "Care worker interview",
+  "bnTitle": "সেবাকর্মীর ইন্টারভিউ",
+  "partner": {
+   "name": "Ms. Green",
+   "role": "Care home manager"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Why do you want to work in a care home?",
+    "bn": "কেন কেয়ার হোমে কাজ করতে চান?"
+   },
+   {
+    "speaker": "you",
+    "en": "I cared for my grandmother for three years, and I enjoy helping older people.",
+    "hints": [
+     "I cared for…",
+     "and I enjoy…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "How would you handle a resident who refuses to eat?",
+    "bn": "কোনো বাসিন্দা খেতে না চাইলে কী করবেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd stay calm, ask gently what's wrong, offer something else, and tell the nurse.",
+    "hints": [
+     "I'd stay calm,…and…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Our shifts include nights and weekends. Is that OK?",
+    "bn": "রাত আর সপ্তাহান্তেও শিফট আছে। চলবে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I'm flexible with shifts.",
+    "hints": [
+     "Yes, I'm flexible…"
+    ],
+    "seconds": 8
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "care-handover",
+  "missionId": "care-work",
+  "title": "Shift handover",
+  "bnTitle": "শিফট হস্তান্তর",
+  "partner": {
+   "name": "Nurse Amy",
+   "role": "Senior nurse"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Before you go, anything I should know about Mr. Jones?",
+    "bn": "যাওয়ার আগে, মি. জোন্সের ব্যাপারে কিছু জানার আছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, he was confused this afternoon and didn't drink much water.",
+    "hints": [
+     "Yes, he was…and…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Did you record his fluid intake?",
+    "bn": "পানি খাওয়ার পরিমাণ লিখেছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, it's on the chart: about 600 millilitres since breakfast.",
+    "hints": [
+     "Yes, it's on the chart:…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Anything else?",
+    "bn": "আর কিছু?"
+   },
+   {
+    "speaker": "you",
+    "en": "His daughter called and will visit at ten tomorrow.",
+    "hints": [
+     "His…called and will…"
+    ],
+    "seconds": 12
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "care-family",
+  "missionId": "care-work",
+  "title": "Speaking to a worried relative",
+  "bnTitle": "উদ্বিগ্ন আত্মীয়ের সাথে কথা",
+  "partner": {
+   "name": "Mrs. Patel",
+   "role": "Resident's daughter"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Mum looks thinner every time I visit. Is anyone actually feeding her?",
+    "bn": "প্রতিবার এসে দেখি মা আরও শুকিয়ে যাচ্ছে। কেউ কি সত্যিই খাওয়াচ্ছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "I understand your worry. She's eating less, and we've been tracking every meal.",
+    "hints": [
+     "I understand your worry.",
+     "…and we've been tracking…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "So why isn't it working?",
+    "bn": "তাহলে কাজ হচ্ছে না কেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Her appetite has dropped, which is common with her condition; we've asked the GP to review her.",
+    "hints": [
+     "…which is common with…;",
+     "we've asked…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "I want to be told about these things.",
+    "bn": "এসব বিষয়ে আমাকে জানানো উচিত।"
+   },
+   {
+    "speaker": "you",
+    "en": "You're right. I'll call you weekly with an update, starting this Friday.",
+    "hints": [
+     "You're right.",
+     "I'll call you…"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "party-small-talk",
+  "missionId": "social-events",
+  "title": "Small talk at a party",
+  "bnTitle": "অনুষ্ঠানে হালকা আলাপ",
+  "partner": {
+   "name": "Chloe",
+   "role": "Guest"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Hi! I don't think we've met. I'm Chloe.",
+    "bn": "হাই! মনে হয় আমাদের আগে দেখা হয়নি। আমি ক্লো।"
+   },
+   {
+    "speaker": "you",
+    "en": "Hi Chloe, I'm Sami. How do you know the host?",
+    "hints": [
+     "Hi…, I'm…",
+     "How do you know…?"
+    ],
+    "seconds": 12
+   },
+   {
+    "speaker": "them",
+    "en": "We work together. And you?",
+    "bn": "আমরা একসাথে কাজ করি। আপনি?"
+   },
+   {
+    "speaker": "you",
+    "en": "We were at university together. This food is great, isn't it?",
+    "hints": [
+     "We were…together.",
+     "…isn't it?"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "The biryani is amazing. Did you try it?",
+    "bn": "বিরিয়ানিটা অসাধারণ। খেয়েছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Not yet. Let's get some before it's gone!",
+    "hints": [
+     "Not yet.",
+     "Let's…"
+    ],
+    "seconds": 10
+   }
+  ],
+  "level": "A2"
+ },
+ {
+  "id": "wedding-toast",
+  "missionId": "social-events",
+  "title": "Giving a wedding toast",
+  "bnTitle": "বিয়েতে অভিনন্দন বক্তৃতা",
+  "partner": {
+   "name": "Guests",
+   "role": "Wedding guests"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "(The host hands you the microphone.)",
+    "bn": "(আয়োজক আপনার হাতে মাইক দিলেন।)"
+   },
+   {
+    "speaker": "you",
+    "en": "Good evening, everyone. For those who don't know me, I'm Rafi, the groom's oldest friend…",
+    "hints": [
+     "For those who don't know me, I'm…",
+     "I've known…since…"
+    ],
+    "seconds": 45
+   },
+   {
+    "speaker": "them",
+    "en": "(The guests laugh at your story.)",
+    "bn": "(আপনার গল্পে অতিথিরা হাসলেন।)"
+   },
+   {
+    "speaker": "you",
+    "en": "So please raise your glasses to Nadia and Sami: may your life be full of laughter.",
+    "hints": [
+     "So please raise your glasses to…"
+    ],
+    "seconds": 20
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "networking-event",
+  "missionId": "social-events",
+  "title": "Networking event",
+  "bnTitle": "নেটওয়ার্কিং অনুষ্ঠান",
+  "partner": {
+   "name": "Daniel",
+   "role": "Industry leader"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "So, what brings you here tonight?",
+    "bn": "আজ রাতে এখানে কী মনে করে?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm exploring opportunities in fintech, and I've followed your company's work for a while.",
+    "hints": [
+     "I'm exploring…, and I've followed…"
+    ],
+    "seconds": 25
+   },
+   {
+    "speaker": "them",
+    "en": "Oh? What caught your attention?",
+    "bn": "তাই? কী চোখে পড়ল?"
+   },
+   {
+    "speaker": "you",
+    "en": "Your rural payments project; I worked on something similar in Bangladesh.",
+    "hints": [
+     "Your…project;",
+     "I worked on something similar…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Interesting. We're hiring next quarter.",
+    "bn": "আকর্ষণীয়। আগামী প্রান্তিকে আমরা নিয়োগ দিচ্ছি।"
+   },
+   {
+    "speaker": "you",
+    "en": "I'd love to stay in touch. Would it be OK to connect on LinkedIn?",
+    "hints": [
+     "I'd love to stay in touch.",
+     "Would it be OK to…?"
+    ],
+    "seconds": 15
+   }
+  ],
+  "level": "C1"
+ },
+ {
+  "id": "report-theft",
+  "missionId": "police-legal",
+  "title": "Reporting a stolen phone",
+  "bnTitle": "চুরি যাওয়া ফোনের অভিযোগ",
+  "partner": {
+   "name": "Officer Smith",
+   "role": "Police officer"
+  },
+  "minutes": 5,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "What happened?",
+    "bn": "কী হয়েছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Someone took my phone from my bag on the bus about an hour ago.",
+    "hints": [
+     "Someone took…from…",
+     "about…ago"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "Did you see the person?",
+    "bn": "লোকটাকে দেখেছেন?"
+   },
+   {
+    "speaker": "you",
+    "en": "Not clearly. He was tall, wearing a grey hoodie.",
+    "hints": [
+     "Not clearly.",
+     "He was…, wearing…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "I'll give you a crime reference number for your insurance.",
+    "bn": "বিমার জন্য একটা অপরাধ রেফারেন্স নম্বর দিচ্ছি।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you. Can I also block the phone using this report?",
+    "hints": [
+     "Can I also…using…?"
+    ],
+    "seconds": 12
+   }
+  ],
+  "level": "B1"
+ },
+ {
+  "id": "traffic-stop",
+  "missionId": "police-legal",
+  "title": "Stopped by traffic police",
+  "bnTitle": "ট্রাফিক পুলিশের থামানো",
+  "partner": {
+   "name": "Officer Lee",
+   "role": "Traffic officer"
+  },
+  "minutes": 4,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Do you know why I stopped you?",
+    "bn": "জানেন কেন থামালাম?"
+   },
+   {
+    "speaker": "you",
+    "en": "I'm not sure, officer. Was I going too fast?",
+    "hints": [
+     "I'm not sure, officer.",
+     "Was I…?"
+    ],
+    "seconds": 12
+   },
+   {
+    "speaker": "them",
+    "en": "You were doing 60 in a 40 zone. Licence, please.",
+    "bn": "৪০-এর জায়গায় ৬০-এ চালাচ্ছিলেন। লাইসেন্স দিন।"
+   },
+   {
+    "speaker": "you",
+    "en": "Here it is. I'm sorry, I didn't see the sign. I'm new to the area.",
+    "hints": [
+     "Here it is.",
+     "I'm sorry, I didn't…"
+    ],
+    "seconds": 15
+   },
+   {
+    "speaker": "them",
+    "en": "I'll issue a warning this time.",
+    "bn": "এবার শুধু সতর্ক করছি।"
+   },
+   {
+    "speaker": "you",
+    "en": "Thank you, officer. I'll be more careful.",
+    "hints": [
+     "Thank you, officer.",
+     "I'll be more careful."
+    ],
+    "seconds": 8
+   }
+  ],
+  "level": "B2"
+ },
+ {
+  "id": "lawyer-consult",
+  "missionId": "police-legal",
+  "title": "Consulting a lawyer",
+  "bnTitle": "আইনজীবীর পরামর্শ",
+  "partner": {
+   "name": "Ms. Shah",
+   "role": "Employment lawyer"
+  },
+  "minutes": 6,
+  "lines": [
+   {
+    "speaker": "them",
+    "en": "Tell me what happened with your employer.",
+    "bn": "আপনার নিয়োগকর্তার সাথে কী হয়েছে বলুন।"
+   },
+   {
+    "speaker": "you",
+    "en": "I was dismissed without notice after I raised a safety concern.",
+    "hints": [
+     "I was dismissed without…after I…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "Do you have that concern in writing?",
+    "bn": "উদ্বেগটা কি লিখিত আছে?"
+   },
+   {
+    "speaker": "you",
+    "en": "Yes, I emailed my manager on the 3rd, and I was let go a week later.",
+    "hints": [
+     "Yes, I emailed…on…, and…"
+    ],
+    "seconds": 20
+   },
+   {
+    "speaker": "them",
+    "en": "That could amount to unfair dismissal. What outcome do you want?",
+    "bn": "এটা অন্যায় বরখাস্ত হতে পারে। কী ফলাফল চান?"
+   },
+   {
+    "speaker": "you",
+    "en": "Ideally compensation and a fair reference; I don't want to return.",
+    "hints": [
+     "Ideally…;",
+     "I don't want to…"
+    ],
+    "seconds": 20
+   }
+  ],
+  "level": "C1"
+ }
+]

@@ -1,0 +1,1222 @@
+[
+ {
+  "id": "s1",
+  "text": "Could you tell me a bit more about the role?",
+  "bnTranslation": "পদটি সম্পর্কে আরেকটু বলবেন?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 2600,
+  "level": "A2",
+  "topic": "Interview"
+ },
+ {
+  "id": "s2",
+  "text": "I've been working as a sales executive for two years.",
+  "bnTranslation": "আমি দুই বছর ধরে সেলস এক্সিকিউটিভ হিসেবে কাজ করছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3000,
+  "level": "B1",
+  "topic": "Interview"
+ },
+ {
+  "id": "s3",
+  "text": "I'm here to study for a master's degree in public health.",
+  "bnTranslation": "আমি পাবলিক হেলথে মাস্টার্স করতে এসেছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3200,
+  "level": "B1",
+  "topic": "Visa"
+ },
+ {
+  "id": "s4",
+  "text": "Sorry, could you say that again a little slower?",
+  "bnTranslation": "দুঃখিত, আরেকটু ধীরে আবার বলবেন?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 2800,
+  "level": "A2",
+  "topic": "Everyday"
+ },
+ {
+  "id": "s5",
+  "text": "Let me check and get back to you by this evening.",
+  "bnTranslation": "দেখে আজ সন্ধ্যার মধ্যে জানাচ্ছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 2800,
+  "level": "B1",
+  "topic": "Office"
+ },
+ {
+  "id": "s6",
+  "text": "Which gate does the flight to Toronto leave from?",
+  "bnTranslation": "টরন্টোর ফ্লাইট কোন গেট থেকে ছাড়বে?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 2900,
+  "level": "B1",
+  "topic": "Travel"
+ },
+ {
+  "id": "sm1",
+  "text": "I'm a quick learner, and I enjoy working with people.",
+  "bnTranslation": "আমি দ্রুত শিখি, আর মানুষের সাথে কাজ করতে ভালোবাসি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3925,
+  "level": "B1",
+  "topic": "Interview"
+ },
+ {
+  "id": "sm2",
+  "text": "In my last role, I managed a team of five.",
+  "bnTranslation": "আগের চাকরিতে পাঁচজনের একটা দল সামলাতাম।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3650,
+  "level": "B1",
+  "topic": "Interview"
+ },
+ {
+  "id": "sm3",
+  "text": "I'm looking for a role where I can keep growing.",
+  "bnTranslation": "এমন একটা পদ খুঁজছি যেখানে বাড়তে থাকতে পারব।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3800,
+  "level": "B1",
+  "topic": "Interview"
+ },
+ {
+  "id": "sm4",
+  "text": "That's a good question. Let me think for a second.",
+  "bnTranslation": "ভালো প্রশ্ন। এক সেকেন্ড ভেবে নিই।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3850,
+  "level": "A2",
+  "topic": "Interview"
+ },
+ {
+  "id": "sm5",
+  "text": "I'd describe myself as calm, organised and reliable.",
+  "bnTranslation": "নিজেকে বলব শান্ত, গোছানো আর নির্ভরযোগ্য।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3900,
+  "level": "B1",
+  "topic": "Interview"
+ },
+ {
+  "id": "sm6",
+  "text": "Thank you for the opportunity. I look forward to hearing from you.",
+  "bnTranslation": "সুযোগের জন্য ধন্যবাদ। আপনাদের খবরের অপেক্ষায় থাকব।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4250,
+  "level": "B1",
+  "topic": "Interview"
+ },
+ {
+  "id": "sm7",
+  "text": "Just to confirm, the deadline is next Friday?",
+  "bnTranslation": "নিশ্চিত হয়ে নিই, ডেডলাইন আগামী শুক্রবার তো?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3725,
+  "level": "B1",
+  "topic": "Client call"
+ },
+ {
+  "id": "sm8",
+  "text": "I'll send you a quick update by the end of the day.",
+  "bnTranslation": "দিনের শেষে একটা ছোট আপডেট পাঠাব।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3875,
+  "level": "B1",
+  "topic": "Client call"
+ },
+ {
+  "id": "sm9",
+  "text": "Could you share a few examples of designs you like?",
+  "bnTranslation": "আপনার পছন্দের কয়েকটা ডিজাইনের নমুনা দেবেন?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3875,
+  "level": "B1",
+  "topic": "Client call"
+ },
+ {
+  "id": "sm10",
+  "text": "Sorry, you're breaking up. Could you say that again?",
+  "bnTranslation": "দুঃখিত, আওয়াজ কেটে যাচ্ছে। আবার বলবেন?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3900,
+  "level": "A2",
+  "topic": "Client call"
+ },
+ {
+  "id": "sm11",
+  "text": "Can we push the meeting to three o'clock?",
+  "bnTranslation": "মিটিংটা তিনটায় সরানো যায়?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3625,
+  "level": "A2",
+  "topic": "Office"
+ },
+ {
+  "id": "sm12",
+  "text": "I've attached the report. Let me know if anything's missing.",
+  "bnTranslation": "রিপোর্ট সংযুক্ত করেছি। কিছু বাদ পড়লে জানাবেন।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4100,
+  "level": "B1",
+  "topic": "Office"
+ },
+ {
+  "id": "sm13",
+  "text": "I'm working from home today, but I'm online all day.",
+  "bnTranslation": "আজ বাসা থেকে কাজ করছি, তবে সারাদিন অনলাইনে আছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3900,
+  "level": "B1",
+  "topic": "Office"
+ },
+ {
+  "id": "sm14",
+  "text": "Thank you for calling. How may I help you today?",
+  "bnTranslation": "ফোন করার জন্য ধন্যবাদ। আজ কীভাবে সাহায্য করতে পারি?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3800,
+  "level": "A2",
+  "topic": "Call centre"
+ },
+ {
+  "id": "sm15",
+  "text": "I completely understand. Let me fix this for you.",
+  "bnTranslation": "পুরোপুরি বুঝতে পারছি। আমি ঠিক করে দিচ্ছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3825,
+  "level": "B1",
+  "topic": "Call centre"
+ },
+ {
+  "id": "sm16",
+  "text": "May I place you on hold for just a moment?",
+  "bnTranslation": "এক মুহূর্ত লাইনে রাখতে পারি?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3650,
+  "level": "B1",
+  "topic": "Call centre"
+ },
+ {
+  "id": "sm17",
+  "text": "Is there anything else I can help you with?",
+  "bnTranslation": "আর কোনো বিষয়ে সাহায্য করতে পারি?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3675,
+  "level": "A2",
+  "topic": "Call centre"
+ },
+ {
+  "id": "sm18",
+  "text": "Today, I'd like to talk about three main points.",
+  "bnTranslation": "আজ তিনটা মূল বিষয় নিয়ে বলতে চাই।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3800,
+  "level": "B1",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sm19",
+  "text": "As you can see from this chart, sales doubled.",
+  "bnTranslation": "এই চার্টে দেখছেন, বিক্রি দ্বিগুণ হয়েছে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3750,
+  "level": "B1",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sm20",
+  "text": "To sum up, we need more time and a bigger team.",
+  "bnTranslation": "সংক্ষেপে, আমাদের আরও সময় আর বড় দল দরকার।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3775,
+  "level": "B1",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sm21",
+  "text": "Personally, I think it depends on the situation.",
+  "bnTranslation": "ব্যক্তিগতভাবে মনে করি, এটা পরিস্থিতির ওপর নির্ভর করে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3800,
+  "level": "B1",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sm22",
+  "text": "When I was a child, I used to spend summers in my village.",
+  "bnTranslation": "ছোটবেলায় গ্রীষ্মের ছুটি গ্রামে কাটাতাম।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4050,
+  "level": "B1",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sm23",
+  "text": "One reason is cost; another is convenience.",
+  "bnTranslation": "একটা কারণ খরচ, আরেকটা সুবিধা।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3675,
+  "level": "B2",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sm24",
+  "text": "Could I have a window seat, please?",
+  "bnTranslation": "জানালার পাশের সিট দেবেন?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3475,
+  "level": "A2",
+  "topic": "Travel"
+ },
+ {
+  "id": "sm25",
+  "text": "Excuse me, does this bus go to the city centre?",
+  "bnTranslation": "মাফ করবেন, এই বাস কি শহরের কেন্দ্রে যায়?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3775,
+  "level": "A2",
+  "topic": "Travel"
+ },
+ {
+  "id": "sm26",
+  "text": "My luggage didn't arrive. Where should I report it?",
+  "bnTranslation": "আমার ব্যাগ আসেনি। কোথায় জানাব?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3875,
+  "level": "B1",
+  "topic": "Travel"
+ },
+ {
+  "id": "sm27",
+  "text": "I've had a sore throat since Monday.",
+  "bnTranslation": "সোমবার থেকে গলাব্যথা।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3500,
+  "level": "B1",
+  "topic": "Health"
+ },
+ {
+  "id": "sm28",
+  "text": "How many times a day should I take this?",
+  "bnTranslation": "দিনে কয়বার খেতে হবে?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3600,
+  "level": "A2",
+  "topic": "Health"
+ },
+ {
+  "id": "sm29",
+  "text": "I'd like to make an appointment for tomorrow morning.",
+  "bnTranslation": "কাল সকালের জন্য একটা সময় নিতে চাই।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3925,
+  "level": "A2",
+  "topic": "Health"
+ },
+ {
+  "id": "sm30",
+  "text": "Nice to meet you. I've just moved in next door.",
+  "bnTranslation": "পরিচিত হয়ে ভালো লাগল। পাশের বাসায় নতুন এসেছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3775,
+  "level": "A2",
+  "topic": "Neighbours"
+ },
+ {
+  "id": "sm31",
+  "text": "Would you like to come over for tea this weekend?",
+  "bnTranslation": "এই সপ্তাহান্তে চা খেতে আসবেন?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3825,
+  "level": "B1",
+  "topic": "Neighbours"
+ },
+ {
+  "id": "sm32",
+  "text": "Could you keep it down a little after ten, please?",
+  "bnTranslation": "দশটার পর একটু আস্তে করলে ভালো হয়।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3850,
+  "level": "B1",
+  "topic": "Neighbours"
+ },
+ {
+  "id": "sm33",
+  "text": "Can I pay by card, or is it cash only?",
+  "bnTranslation": "কার্ডে দেওয়া যাবে, নাকি শুধু নগদ?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3550,
+  "level": "A2",
+  "topic": "Everyday"
+ },
+ {
+  "id": "sm34",
+  "text": "Do you have this in a smaller size?",
+  "bnTranslation": "এটা কি ছোট মাপে আছে?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3475,
+  "level": "A2",
+  "topic": "Everyday"
+ },
+ {
+  "id": "sx1",
+  "text": "Hello, my name is Rafi. Nice to meet you.",
+  "bnTranslation": "হ্যালো, আমার নাম রাফি। পরিচিত হয়ে ভালো লাগল।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3625,
+  "level": "A1",
+  "topic": "Everyday"
+ },
+ {
+  "id": "sx2",
+  "text": "I live in Dhaka with my family.",
+  "bnTranslation": "আমি পরিবারের সাথে ঢাকায় থাকি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3375,
+  "level": "A1",
+  "topic": "Everyday"
+ },
+ {
+  "id": "sx3",
+  "text": "Can I have a cup of tea, please?",
+  "bnTranslation": "এক কাপ চা দেবেন, প্লিজ?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3400,
+  "level": "A1",
+  "topic": "Everyday"
+ },
+ {
+  "id": "sx4",
+  "text": "What time does the shop open?",
+  "bnTranslation": "দোকান কয়টায় খোলে?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3325,
+  "level": "A1",
+  "topic": "Everyday"
+ },
+ {
+  "id": "sx5",
+  "text": "I'm sorry, I don't understand.",
+  "bnTranslation": "দুঃখিত, বুঝতে পারছি না।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3350,
+  "level": "A1",
+  "topic": "Everyday"
+ },
+ {
+  "id": "sx6",
+  "text": "Where is the nearest bus stop?",
+  "bnTranslation": "সবচেয়ে কাছের বাস স্টপ কোথায়?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3350,
+  "level": "A2",
+  "topic": "Travel"
+ },
+ {
+  "id": "sx7",
+  "text": "I'd like a single ticket to London, please.",
+  "bnTranslation": "লন্ডনের একটা একমুখী টিকিট চাই।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3675,
+  "level": "A2",
+  "topic": "Travel"
+ },
+ {
+  "id": "sx8",
+  "text": "My flight leaves at seven in the morning.",
+  "bnTranslation": "আমার ফ্লাইট সকাল সাতটায়।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3625,
+  "level": "A2",
+  "topic": "Travel"
+ },
+ {
+  "id": "sx9",
+  "text": "I usually get up at six and go for a walk.",
+  "bnTranslation": "সাধারণত ছয়টায় উঠে হাঁটতে যাই।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3650,
+  "level": "A2",
+  "topic": "Everyday"
+ },
+ {
+  "id": "sx10",
+  "text": "Could you show me where the toilets are?",
+  "bnTranslation": "টয়লেট কোথায় দেখিয়ে দেবেন?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3600,
+  "level": "A2",
+  "topic": "Travel"
+ },
+ {
+  "id": "sx11",
+  "text": "I've got a headache and a slight fever.",
+  "bnTranslation": "মাথাব্যথা আর হালকা জ্বর আছে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3575,
+  "level": "A2",
+  "topic": "Health"
+ },
+ {
+  "id": "sx12",
+  "text": "Is this seat free?",
+  "bnTranslation": "এই সিটটা কি খালি?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3050,
+  "level": "A2",
+  "topic": "Everyday"
+ },
+ {
+  "id": "sx13",
+  "text": "Sorry I'm late. The traffic was terrible.",
+  "bnTranslation": "দেরির জন্য দুঃখিত। যানজট ভয়াবহ ছিল।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3625,
+  "level": "A2",
+  "topic": "Everyday"
+ },
+ {
+  "id": "sx14",
+  "text": "I've been learning English for about three years.",
+  "bnTranslation": "প্রায় তিন বছর ধরে ইংরেজি শিখছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3825,
+  "level": "B1",
+  "topic": "Everyday"
+ },
+ {
+  "id": "sx15",
+  "text": "Could you send me the details by email?",
+  "bnTranslation": "বিস্তারিত ইমেইলে পাঠাবেন?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3575,
+  "level": "B1",
+  "topic": "Office"
+ },
+ {
+  "id": "sx16",
+  "text": "I'm afraid I can't make it to the meeting today.",
+  "bnTranslation": "দুঃখিত, আজ মিটিংয়ে আসতে পারছি না।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3800,
+  "level": "B1",
+  "topic": "Office"
+ },
+ {
+  "id": "sx17",
+  "text": "Let me know if you need anything else.",
+  "bnTranslation": "আর কিছু লাগলে জানাবেন।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3550,
+  "level": "B1",
+  "topic": "Office"
+ },
+ {
+  "id": "sx18",
+  "text": "I'd like to make a complaint about my order.",
+  "bnTranslation": "আমার অর্ডার নিয়ে একটা অভিযোগ করতে চাই।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3700,
+  "level": "B1",
+  "topic": "Call centre"
+ },
+ {
+  "id": "sx19",
+  "text": "The room is lovely, but the Wi-Fi doesn't work.",
+  "bnTranslation": "রুমটা সুন্দর, কিন্তু ওয়াইফাই কাজ করছে না।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3775,
+  "level": "B1",
+  "topic": "Travel"
+ },
+ {
+  "id": "sx20",
+  "text": "I'm staying at my cousin's house for two weeks.",
+  "bnTranslation": "দুই সপ্তাহ চাচাতো ভাইয়ের বাসায় থাকছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3775,
+  "level": "B1",
+  "topic": "Visa"
+ },
+ {
+  "id": "sx21",
+  "text": "My company has given me a letter of support.",
+  "bnTranslation": "আমার কোম্পানি একটা সমর্থনপত্র দিয়েছে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3700,
+  "level": "B1",
+  "topic": "Visa"
+ },
+ {
+  "id": "sx22",
+  "text": "I've worked here since I graduated.",
+  "bnTranslation": "পাশ করার পর থেকেই এখানে কাজ করছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3475,
+  "level": "B1",
+  "topic": "Interview"
+ },
+ {
+  "id": "sx23",
+  "text": "I enjoy working in a team, but I can also work alone.",
+  "bnTranslation": "দলে কাজ করতে ভালো লাগে, আবার একাও পারি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3925,
+  "level": "B1",
+  "topic": "Interview"
+ },
+ {
+  "id": "sx24",
+  "text": "The best thing about my city is the food.",
+  "bnTranslation": "আমার শহরের সবচেয়ে ভালো দিক খাবার।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3625,
+  "level": "B1",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx25",
+  "text": "I used to be shy, but I've become more confident.",
+  "bnTranslation": "আগে লাজুক ছিলাম, এখন অনেক আত্মবিশ্বাসী।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3825,
+  "level": "B1",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx26",
+  "text": "Could you tell me how long the treatment will take?",
+  "bnTranslation": "চিকিৎসায় কতদিন লাগবে বলবেন?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3875,
+  "level": "B1",
+  "topic": "Health"
+ },
+ {
+  "id": "sx27",
+  "text": "We're planning a small party for her birthday.",
+  "bnTranslation": "তার জন্মদিনে ছোট একটা অনুষ্ঠানের পরিকল্পনা করছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3750,
+  "level": "B1",
+  "topic": "Neighbours"
+ },
+ {
+  "id": "sx28",
+  "text": "I'd like to walk you through the main findings.",
+  "bnTranslation": "মূল ফলাফলগুলো ধাপে ধাপে দেখাতে চাই।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3775,
+  "level": "B2",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sx29",
+  "text": "Just to recap, we've agreed on three action points.",
+  "bnTranslation": "সংক্ষেপে আবার বলি, আমরা তিনটা করণীয়তে একমত হয়েছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3875,
+  "level": "B2",
+  "topic": "Office"
+ },
+ {
+  "id": "sx30",
+  "text": "I take your point, but I see it slightly differently.",
+  "bnTranslation": "আপনার কথা বুঝি, তবে আমি একটু অন্যভাবে দেখি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3925,
+  "level": "B2",
+  "topic": "Office"
+ },
+ {
+  "id": "sx31",
+  "text": "We're running slightly behind, but we'll catch up by Friday.",
+  "bnTranslation": "একটু পিছিয়ে আছি, তবে শুক্রবারের মধ্যে ধরে ফেলব।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4100,
+  "level": "B2",
+  "topic": "Client call"
+ },
+ {
+  "id": "sx32",
+  "text": "Could we revisit the budget before we commit?",
+  "bnTranslation": "চূড়ান্ত করার আগে বাজেটটা আবার দেখা যায়?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3725,
+  "level": "B2",
+  "topic": "Client call"
+ },
+ {
+  "id": "sx33",
+  "text": "In my previous role, I led a team of eight developers.",
+  "bnTranslation": "আগের পদে আটজন ডেভেলপারের দল পরিচালনা করেছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3950,
+  "level": "B2",
+  "topic": "Interview"
+ },
+ {
+  "id": "sx34",
+  "text": "What I find most rewarding is solving real problems.",
+  "bnTranslation": "আমার কাছে সবচেয়ে তৃপ্তির হলো সত্যিকারের সমস্যা সমাধান।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3900,
+  "level": "B2",
+  "topic": "Interview"
+ },
+ {
+  "id": "sx35",
+  "text": "I completely understand your frustration, and I'll sort it out.",
+  "bnTranslation": "আপনার বিরক্তি পুরোপুরি বুঝি, আমি সমাধান করে দিচ্ছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4175,
+  "level": "B2",
+  "topic": "Call centre"
+ },
+ {
+  "id": "sx36",
+  "text": "As you can see, there's been a sharp rise since March.",
+  "bnTranslation": "দেখছেন, মার্চ থেকে তীব্র বৃদ্ধি হয়েছে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3950,
+  "level": "B2",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sx37",
+  "text": "On the one hand it's convenient; on the other, it's expensive.",
+  "bnTranslation": "একদিকে সুবিধাজনক, অন্যদিকে ব্যয়বহুল।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4150,
+  "level": "B2",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx38",
+  "text": "It largely depends on how you define success.",
+  "bnTranslation": "এটা মূলত নির্ভর করে সাফল্যকে কীভাবে সংজ্ঞায়িত করেন তার ওপর।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3725,
+  "level": "B2",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx39",
+  "text": "I'm calling to follow up on the proposal I sent last week.",
+  "bnTranslation": "গত সপ্তাহে পাঠানো প্রস্তাবের ফলো আপ করতে ফোন করছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4050,
+  "level": "B2",
+  "topic": "Client call"
+ },
+ {
+  "id": "sx40",
+  "text": "I'd be happy to take on more responsibility.",
+  "bnTranslation": "আরও দায়িত্ব নিতে পেরে খুশি হব।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3700,
+  "level": "B2",
+  "topic": "Interview"
+ },
+ {
+  "id": "sx41",
+  "text": "Would it be possible to extend the deadline by two days?",
+  "bnTranslation": "ডেডলাইন দুই দিন বাড়ানো যাবে কি?",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4000,
+  "level": "B2",
+  "topic": "Office"
+ },
+ {
+  "id": "sx42",
+  "text": "I've been experiencing chest pain when I climb stairs.",
+  "bnTranslation": "সিঁড়ি বাইতে গেলে বুকে ব্যথা হচ্ছে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3950,
+  "level": "B2",
+  "topic": "Health"
+ },
+ {
+  "id": "sx43",
+  "text": "We'd like to propose a joint pilot for three months.",
+  "bnTranslation": "তিন মাসের একটা যৌথ পাইলটের প্রস্তাব দিতে চাই।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3900,
+  "level": "B2",
+  "topic": "Client call"
+ },
+ {
+  "id": "sx44",
+  "text": "Let's agree on the next steps before we wrap up.",
+  "bnTranslation": "শেষ করার আগে পরের ধাপগুলোতে একমত হই।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3800,
+  "level": "B2",
+  "topic": "Office"
+ },
+ {
+  "id": "sx45",
+  "text": "With respect, I think the data points in a different direction.",
+  "bnTranslation": "সম্মান রেখেই বলছি, ডেটা অন্য দিকে ইঙ্গিত করছে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4175,
+  "level": "C1",
+  "topic": "Office"
+ },
+ {
+  "id": "sx46",
+  "text": "I'd like to flag a risk before we finalise the plan.",
+  "bnTranslation": "পরিকল্পনা চূড়ান্ত করার আগে একটা ঝুঁকির কথা জানাতে চাই।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3900,
+  "level": "C1",
+  "topic": "Office"
+ },
+ {
+  "id": "sx47",
+  "text": "The key takeaway is that small habits compound over time.",
+  "bnTranslation": "মূল শিক্ষা হলো ছোট অভ্যাস সময়ের সাথে বহুগুণ ফল দেয়।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4025,
+  "level": "C1",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sx48",
+  "text": "That's a legitimate concern, and it deserves a proper answer.",
+  "bnTranslation": "এটা যথার্থ উদ্বেগ, আর এর যথাযথ উত্তর প্রাপ্য।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4125,
+  "level": "C1",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sx49",
+  "text": "Arguably, the onus lies with policymakers rather than individuals.",
+  "bnTranslation": "যুক্তিসাপেক্ষে, দায় ব্যক্তির চেয়ে নীতিনির্ধারকদের বেশি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4250,
+  "level": "C1",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx50",
+  "text": "It would be an oversimplification to blame technology alone.",
+  "bnTranslation": "শুধু প্রযুক্তিকে দোষ দেওয়া অতি সরলীকরণ হবে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4100,
+  "level": "C1",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx51",
+  "text": "While I have some reservations, I'll fully support the decision.",
+  "bnTranslation": "কিছু দ্বিধা থাকলেও সিদ্ধান্তকে পুরো সমর্থন করব।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4200,
+  "level": "C1",
+  "topic": "Office"
+ },
+ {
+  "id": "sx52",
+  "text": "We remain committed to delivering on schedule.",
+  "bnTranslation": "আমরা সময়মতো সরবরাহে প্রতিশ্রুতিবদ্ধ।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3750,
+  "level": "C1",
+  "topic": "Client call"
+ },
+ {
+  "id": "sx53",
+  "text": "I take full responsibility, and here's how we'll put it right.",
+  "bnTranslation": "পুরো দায় নিচ্ছি, আর এভাবে আমরা ঠিক করব।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4150,
+  "level": "C1",
+  "topic": "Office"
+ },
+ {
+  "id": "sx54",
+  "text": "What drew me to this role was the chance to shape strategy.",
+  "bnTranslation": "এই পদে আমাকে টেনেছে কৌশল গড়ার সুযোগ।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4075,
+  "level": "C1",
+  "topic": "Interview"
+ },
+ {
+  "id": "sx55",
+  "text": "If I'm honest, the hardest part was letting go of control.",
+  "bnTranslation": "সত্যি বলতে, সবচেয়ে কঠিন ছিল নিয়ন্ত্রণ ছেড়ে দেওয়া।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4050,
+  "level": "C1",
+  "topic": "Interview"
+ },
+ {
+  "id": "sx56",
+  "text": "This, in turn, gives rise to a host of secondary problems.",
+  "bnTranslation": "এর ফলে আবার নানা গৌণ সমস্যা দেখা দেয়।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4050,
+  "level": "C1",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx57",
+  "text": "Paradoxically, the more connected we are, the lonelier we feel.",
+  "bnTranslation": "আপাতবিরোধীভাবে, যত সংযুক্ত হই, তত একা লাগে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4175,
+  "level": "C1",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx58",
+  "text": "I'd welcome your input on how we frame the proposal.",
+  "bnTranslation": "প্রস্তাবটা কীভাবে সাজাব, তাতে আপনার মতামত চাই।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3900,
+  "level": "C1",
+  "topic": "Client call"
+ },
+ {
+  "id": "sx59",
+  "text": "The evidence suggests, albeit tentatively, that demand will rise.",
+  "bnTranslation": "প্রমাণ, যদিও সতর্কভাবে, ইঙ্গিত দেয় চাহিদা বাড়বে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4225,
+  "level": "C1",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sx60",
+  "text": "Let me play devil's advocate for a moment.",
+  "bnTranslation": "এক মুহূর্তের জন্য উল্টো দিকটা ধরি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3650,
+  "level": "C1",
+  "topic": "Office"
+ },
+ {
+  "id": "sx61",
+  "text": "I appreciate the candour; it gives me something concrete to work on.",
+  "bnTranslation": "অকপটতার জন্য ধন্যবাদ; এতে কাজের সুনির্দিষ্ট কিছু পেলাম।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4300,
+  "level": "C1",
+  "topic": "Office"
+ },
+ {
+  "id": "sx62",
+  "text": "We'd need to see a clear return before scaling further.",
+  "bnTranslation": "আরও বড় করার আগে স্পষ্ট মুনাফা দেখতে হবে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3975,
+  "level": "C1",
+  "topic": "Client call"
+ },
+ {
+  "id": "sx63",
+  "text": "Upon completing my degree, I intend to return to Dhaka.",
+  "bnTranslation": "ডিগ্রি শেষ করে ঢাকায় ফেরার ইচ্ছা আছে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3975,
+  "level": "C1",
+  "topic": "Visa"
+ },
+ {
+  "id": "sx64",
+  "text": "I have strong professional and family ties to Bangladesh.",
+  "bnTranslation": "বাংলাদেশে আমার শক্ত পেশাগত আর পারিবারিক বন্ধন আছে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4025,
+  "level": "C1",
+  "topic": "Visa"
+ },
+ {
+  "id": "sx65",
+  "text": "To say it was challenging would be something of an understatement.",
+  "bnTranslation": "কঠিন ছিল বললে কম বলা হবে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4250,
+  "level": "C2",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx66",
+  "text": "With the benefit of hindsight, I'd have approached it quite differently.",
+  "bnTranslation": "পেছন ফিরে দেখলে, আমি একেবারে অন্যভাবে এগোতাম।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4400,
+  "level": "C2",
+  "topic": "Interview"
+ },
+ {
+  "id": "sx67",
+  "text": "I'm not prepared to sign off on something that conflicts with our values.",
+  "bnTranslation": "আমাদের মূল্যবোধের সাথে সাংঘর্ষিক কিছুতে আমি সই করব না।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4425,
+  "level": "C2",
+  "topic": "Office"
+ },
+ {
+  "id": "sx68",
+  "text": "Far from being a weakness, ambiguity can be a source of creativity.",
+  "bnTranslation": "দুর্বলতা হওয়া তো দূরের কথা, অস্পষ্টতা সৃজনশীলতার উৎস হতে পারে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4275,
+  "level": "C2",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sx69",
+  "text": "Not only did sales recover, but they surpassed pre-crisis levels.",
+  "bnTranslation": "বিক্রি শুধু ফেরেনি, সংকটের আগের মাত্রাও ছাড়িয়ে গেছে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4225,
+  "level": "C2",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sx70",
+  "text": "Rarely have I seen a team so committed under such pressure.",
+  "bnTranslation": "এত চাপে এমন নিবেদিত দল খুব কমই দেখেছি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4075,
+  "level": "C2",
+  "topic": "Office"
+ },
+ {
+  "id": "sx71",
+  "text": "Were we to delay, we'd risk losing the market altogether.",
+  "bnTranslation": "দেরি করলে পুরো বাজারই হারানোর ঝুঁকি।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4025,
+  "level": "C2",
+  "topic": "Office"
+ },
+ {
+  "id": "sx72",
+  "text": "What concerns me is not the cost, but the precedent it sets.",
+  "bnTranslation": "আমাকে যা ভাবাচ্ছে তা খরচ নয়, এর থেকে তৈরি হওয়া নজির।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4100,
+  "level": "C2",
+  "topic": "Office"
+ },
+ {
+  "id": "sx73",
+  "text": "The long-term ramifications are likely to be far-reaching.",
+  "bnTranslation": "দীর্ঘমেয়াদি প্রভাব সম্ভবত সুদূরপ্রসারী হবে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4050,
+  "level": "C2",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx74",
+  "text": "I'll concede the point; your reading of the situation was sharper.",
+  "bnTranslation": "মেনে নিচ্ছি; পরিস্থিতি আপনি আরও নিখুঁতভাবে বুঝেছিলেন।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4250,
+  "level": "C2",
+  "topic": "Office"
+ },
+ {
+  "id": "sx75",
+  "text": "It's precisely because the stakes are high that we must act cautiously.",
+  "bnTranslation": "ঝুঁকি বেশি বলেই আমাদের সতর্কভাবে এগোতে হবে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4375,
+  "level": "C2",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sx76",
+  "text": "Such was the demand that we sold out within an hour.",
+  "bnTranslation": "চাহিদা এতটাই ছিল যে এক ঘণ্টায় সব বিক্রি হয়ে গেল।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3900,
+  "level": "C2",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sx77",
+  "text": "Strange as it may seem, the crisis made us stronger.",
+  "bnTranslation": "অদ্ভুত শোনালেও, সংকট আমাদের আরও শক্তিশালী করেছে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 3900,
+  "level": "C2",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx78",
+  "text": "Had I known the full picture, I would have spoken up sooner.",
+  "bnTranslation": "পুরো চিত্র জানলে আগেই মুখ খুলতাম।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4100,
+  "level": "C2",
+  "topic": "Office"
+ },
+ {
+  "id": "sx79",
+  "text": "The question is not whether we can, but whether we should.",
+  "bnTranslation": "প্রশ্ন এটা নয় যে আমরা পারি কি না, প্রশ্ন হলো করা উচিত কি না।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4050,
+  "level": "C2",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sx80",
+  "text": "I'd venture to say that remote work will soon be the norm.",
+  "bnTranslation": "বলার সাহস করি, দূর থেকে কাজই শিগগির নিয়ম হবে।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4050,
+  "level": "C2",
+  "topic": "IELTS"
+ },
+ {
+  "id": "sx81",
+  "text": "Let me be unequivocal: safety will never be compromised.",
+  "bnTranslation": "স্পষ্ট করে বলছি: নিরাপত্তায় কখনো আপস হবে না।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4000,
+  "level": "C2",
+  "topic": "Presentation"
+ },
+ {
+  "id": "sx82",
+  "text": "It's not so much a question of money as one of priorities.",
+  "bnTranslation": "এটা টাকার প্রশ্ন যতটা না, তার চেয়ে বেশি অগ্রাধিকারের।",
+  "ipa": null,
+  "audioUrl": "",
+  "durationMs": 4050,
+  "level": "C2",
+  "topic": "IELTS"
+ }
+]

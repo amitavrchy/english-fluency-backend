@@ -1,0 +1,1866 @@
+[
+ {
+  "id": "f-myself",
+  "wrong": "Myself Rahim.",
+  "right": "I'm Rahim.",
+  "bnWhy": "“Myself” একা বাক্য শুরু করতে পারে না। নিজের নাম বলতে “I'm” বা “My name is” বলুন।",
+  "category": "introductions",
+  "level": "A2"
+ },
+ {
+  "id": "f-goodname",
+  "wrong": "What is your good name?",
+  "right": "What's your name?",
+  "bnWhy": "“ভালো নাম” বাংলা থেকে আসা। ইংরেজিতে “good name” বলে কিছু নেই।",
+  "category": "introductions",
+  "level": "A2"
+ },
+ {
+  "id": "f-passout",
+  "wrong": "I passed out from Dhaka University.",
+  "right": "I graduated from Dhaka University.",
+  "bnWhy": "“Pass out” মানে অজ্ঞান হয়ে যাওয়া! পাস করা মানে “graduate”।",
+  "category": "introductions",
+  "level": "A2"
+ },
+ {
+  "id": "f-having",
+  "wrong": "I am having two brothers.",
+  "right": "I have two brothers.",
+  "bnWhy": "মালিকানা বা সম্পর্ক বোঝাতে “have” সাধারণত -ing নেয় না।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-agree",
+  "wrong": "I am agree.",
+  "right": "I agree.",
+  "bnWhy": "“Agree” নিজেই ক্রিয়া, তাই “am” লাগে না।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-where",
+  "wrong": "Where you are going?",
+  "right": "Where are you going?",
+  "bnWhy": "প্রশ্নে “are” আগে আসে, তারপর “you”।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-discuss",
+  "wrong": "Let's discuss about the project.",
+  "right": "Let's discuss the project.",
+  "bnWhy": "“Discuss” এর পরে “about” লাগে না। “Talk about” বললে লাগে।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-revert",
+  "wrong": "Please revert back soon.",
+  "right": "Please reply soon.",
+  "bnWhy": "“Revert” মানে আগের অবস্থায় ফেরা। উত্তর চাইলে “reply” বা “get back to me”।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-needful",
+  "wrong": "Kindly do the needful.",
+  "right": "Could you please take care of this?",
+  "bnWhy": "পুরনো অফিসের ভাষা। বিদেশি ক্লায়েন্ট বুঝবে না কী করতে হবে। কাজটা স্পষ্ট করে বলুন।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-prepone",
+  "wrong": "Can we prepone the meeting?",
+  "right": "Can we bring the meeting forward?",
+  "bnWhy": "“Prepone” উপমহাদেশের বাইরে চলে না।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-centpercent",
+  "wrong": "I am cent percent sure.",
+  "right": "I'm a hundred percent sure.",
+  "bnWhy": "“Cent percent” আমাদের দিকের ইংরেজি। “A hundred percent” বলুন।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-cousin",
+  "wrong": "He is my cousin brother.",
+  "right": "He is my cousin.",
+  "bnWhy": "ইংরেজিতে “cousin” ছেলে-মেয়ে দুই অর্থেই চলে।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-openlight",
+  "wrong": "Please open the light.",
+  "right": "Please turn on the light.",
+  "bnWhy": "“বাতি খোলা” বাংলা থেকে। লাইট ও ফ্যানের জন্য “turn on / turn off”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-todaymorning",
+  "wrong": "I called him today morning.",
+  "right": "I called him this morning.",
+  "bnWhy": "“আজ সকালে” = “this morning”, “আজ রাতে” = “tonight”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-giveexam",
+  "wrong": "I will give my exam tomorrow.",
+  "right": "I will take my exam tomorrow.",
+  "bnWhy": "পরীক্ষা “দেওয়া” হয় না, “take” বা “sit” করা হয়।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-mentionnot",
+  "wrong": "Mention not.",
+  "right": "You're welcome.",
+  "bnWhy": "ধন্যবাদের উত্তরে “You're welcome” বা “No problem” বলুন।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-iam-from",
+  "wrong": "I am belonging to Sylhet.",
+  "right": "I'm from Sylhet.",
+  "bnWhy": "“Belong to” মানে কারও মালিকানায় থাকা। কোথা থেকে এসেছেন বোঝাতে “from”।",
+  "category": "introductions",
+  "level": "A2"
+ },
+ {
+  "id": "f-native",
+  "wrong": "My native is Barishal.",
+  "right": "My hometown is Barishal.",
+  "bnWhy": "“Native” একা নামপদ হিসেবে শহর বোঝায় না। “hometown” বলুন।",
+  "category": "introductions",
+  "level": "A2"
+ },
+ {
+  "id": "f-completed-graduation",
+  "wrong": "I completed my graduation from NSU.",
+  "right": "I graduated from NSU.",
+  "bnWhy": "“Graduation” অনুষ্ঠান বা ঘটনা; পাস করা বোঝাতে “I graduated from”।",
+  "category": "introductions",
+  "level": "A2"
+ },
+ {
+  "id": "f-doing-job",
+  "wrong": "I am doing job in a bank.",
+  "right": "I work at a bank.",
+  "bnWhy": "“Doing job” বাংলার “চাকরি করি” থেকে আসা। “I work at/for…” বলুন।",
+  "category": "introductions",
+  "level": "A2"
+ },
+ {
+  "id": "f-fresher",
+  "wrong": "I am fresher.",
+  "right": "I've just graduated.",
+  "bnWhy": "“Fresher” মূলত বিশ্ববিদ্যালয়ের প্রথম বর্ষের ছাত্র। নতুন চাকরিপ্রার্থী হলে “recent graduate”।",
+  "category": "introductions",
+  "level": "A2"
+ },
+ {
+  "id": "f-experienced-of",
+  "wrong": "I have experience of two years.",
+  "right": "I have two years of experience.",
+  "bnWhy": "সংখ্যা আগে আসে: “two years of experience”।",
+  "category": "introductions",
+  "level": "A2"
+ },
+ {
+  "id": "f-hobbies-are",
+  "wrong": "My hobbies are gardening, etc.",
+  "right": "I enjoy gardening and cooking.",
+  "bnWhy": "কথায় “etc.” বলবেন না; দুটো শখ নাম ধরে বলুন।",
+  "category": "introductions",
+  "level": "A2"
+ },
+ {
+  "id": "f-strength-is-hardworking",
+  "wrong": "My strength is hardworking.",
+  "right": "My strength is that I'm hardworking.",
+  "bnWhy": "“Hardworking” বিশেষণ; “My strength is hard work” বা “I'm hardworking”।",
+  "category": "introductions",
+  "level": "A2"
+ },
+ {
+  "id": "f-last-month-joined",
+  "wrong": "I have joined last month.",
+  "right": "I joined last month.",
+  "bnWhy": "নির্দিষ্ট অতীত সময় (last month, yesterday) থাকলে “have” বসে না।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-out-of-station",
+  "wrong": "He is out of station.",
+  "right": "He's away on a business trip.",
+  "bnWhy": "“Out of station” পুরনো উপমহাদেশীয় ইংরেজি। “away”, “travelling” বলুন।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-updation",
+  "wrong": "Please send the updation.",
+  "right": "Please send the update.",
+  "bnWhy": "“Updation” ইংরেজি শব্দ নয়।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-intimate",
+  "wrong": "Please intimate me by email.",
+  "right": "Please let me know by email.",
+  "bnWhy": "“Intimate” আধুনিক ইংরেজিতে মূলত ঘনিষ্ঠ সম্পর্ক বোঝায়। “let me know” বা “inform”।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-pass-out-meeting",
+  "wrong": "I will pass the information to all.",
+  "right": "I'll pass the information on to everyone.",
+  "bnWhy": "“to all” অস্বাভাবিক শোনায়; “to everyone” বা “to the team”।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-co-brother",
+  "wrong": "He is my co-brother.",
+  "right": "He's my brother-in-law.",
+  "bnWhy": "“Co-brother” ইংরেজিতে নেই। ভায়রা ভাইকেও সাধারণত “brother-in-law” বলা হয়।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-timepass",
+  "wrong": "I was just doing timepass.",
+  "right": "I was just killing time.",
+  "bnWhy": "“Timepass” ইংরেজি নয়। “killing time” বা “passing the time”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-good-self",
+  "wrong": "Please give me your good self's details.",
+  "right": "Please send me your details.",
+  "bnWhy": "“Your good self” অতিরিক্ত পুরনো ভদ্রতা। সরাসরি “your details”।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-please-find",
+  "wrong": "Please find the attachment.",
+  "right": "I've attached the file.",
+  "bnWhy": "পুরনো ইমেইল-ভাষা; সরাসরি বলুন কী সংযুক্ত করেছেন।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-on-leave-today",
+  "wrong": "Today I am on leave tomorrow.",
+  "right": "I'm on leave tomorrow.",
+  "bnWhy": "একই বাক্যে দুটি সময় (today, tomorrow) গুলিয়ে ফেলবেন না।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-sir-name",
+  "wrong": "Hello sir, this is Karim sir.",
+  "right": "Hello, this is Karim.",
+  "bnWhy": "নিজের নামের সাথে “sir” বলবেন না; বিদেশি ক্লায়েন্টকে নাম ধরে ডাকাই স্বাভাবিক।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-same-ask",
+  "wrong": "I will do the same.",
+  "right": "I'll do that.",
+  "bnWhy": "“The same” দিয়ে আগের কাজ বোঝানো পুরনো অফিসি ভাষা। “that” বা “it” বলুন।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-loose-motion",
+  "wrong": "I have loose motion.",
+  "right": "I have diarrhoea.",
+  "bnWhy": "“Loose motion” উপমহাদেশের বাইরে বোঝে না। “diarrhoea” বা “an upset stomach”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-ill-today",
+  "wrong": "I am not well since morning.",
+  "right": "I haven't been well since this morning.",
+  "bnWhy": "“since” থাকলে present perfect: “have been”।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-urgent-basis",
+  "wrong": "Do it on urgent basis.",
+  "right": "Please do it urgently.",
+  "bnWhy": "“On urgent basis” ভারী শোনায়। “urgently” বা “as soon as possible”।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-target-achieve",
+  "wrong": "We have achieved the target before time.",
+  "right": "We met the target ahead of schedule.",
+  "bnWhy": "“before time” এর বদলে “ahead of schedule” বা “early”।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-informations",
+  "wrong": "I need some informations.",
+  "right": "I need some information.",
+  "bnWhy": "“Information” গোনা যায় না, তাই s হয় না।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-furnitures",
+  "wrong": "We bought new furnitures.",
+  "right": "We bought new furniture.",
+  "bnWhy": "“Furniture” গোনা যায় না: “a piece of furniture”।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-equipments",
+  "wrong": "All the equipments are ready.",
+  "right": "All the equipment is ready.",
+  "bnWhy": "“Equipment” গোনা যায় না।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-advices",
+  "wrong": "He gave me many advices.",
+  "right": "He gave me a lot of advice.",
+  "bnWhy": "“Advice” গোনা যায় না: “a piece of advice”।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-staffs",
+  "wrong": "Our staffs are very friendly.",
+  "right": "Our staff are very friendly.",
+  "bnWhy": "“Staff” নিজেই দলগত নামপদ; s লাগে না।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-didnt-went",
+  "wrong": "I didn't went there.",
+  "right": "I didn't go there.",
+  "bnWhy": "“did/didn't” এর পরে ক্রিয়ার মূল রূপ: go।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-he-dont",
+  "wrong": "He don't like tea.",
+  "right": "He doesn't like tea.",
+  "bnWhy": "he/she/it এর সাথে “doesn't”।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-more-better",
+  "wrong": "This is more better.",
+  "right": "This is better.",
+  "bnWhy": "“Better” নিজেই তুলনা; “more” লাগে না।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-return-back",
+  "wrong": "I will return back on Friday.",
+  "right": "I'll be back on Friday.",
+  "bnWhy": "“Return” মানেই ফিরে আসা; “back” বাড়তি।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-repeat-again",
+  "wrong": "Can you repeat again?",
+  "right": "Could you repeat that?",
+  "bnWhy": "“Repeat” মানেই আবার বলা।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-since-two-years",
+  "wrong": "I am living here since two years.",
+  "right": "I've been living here for two years.",
+  "bnWhy": "সময়ের দৈর্ঘ্যে “for”, শুরুর সময়ে “since”; সাথে present perfect।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-married-with",
+  "wrong": "She is married with a doctor.",
+  "right": "She's married to a doctor.",
+  "bnWhy": "“married to” ঠিক, “married with” নয়।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-angry-on",
+  "wrong": "Don't be angry on me.",
+  "right": "Don't be angry with me.",
+  "bnWhy": "মানুষের ওপর রাগ: “angry with”।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-wait-for-you-reply",
+  "wrong": "I am waiting for your reply eagerly.",
+  "right": "I look forward to your reply.",
+  "bnWhy": "ইমেইলের শেষে স্বাভাবিক রূপ “I look forward to hearing from you”।",
+  "category": "office",
+  "level": "B2"
+ },
+ {
+  "id": "f-explain-me",
+  "wrong": "Can you explain me this?",
+  "right": "Can you explain this to me?",
+  "bnWhy": "“explain something to someone”; “explain me” ভুল।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-suggest-me",
+  "wrong": "Please suggest me a book.",
+  "right": "Please recommend a book.",
+  "bnWhy": "“suggest me” ভুল; “recommend a book (to me)” বা “suggest a book”।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-one-of-my-friend",
+  "wrong": "One of my friend is a pilot.",
+  "right": "One of my friends is a pilot.",
+  "bnWhy": "“One of” এর পরে বহুবচন: friends।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-each-students",
+  "wrong": "Each students got a book.",
+  "right": "Each student got a book.",
+  "bnWhy": "“Each” এর পরে একবচন।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-what-you-want",
+  "wrong": "What you want?",
+  "right": "What do you want?",
+  "bnWhy": "প্রশ্নে do/does লাগে।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-i-am-understanding",
+  "wrong": "I am understanding the problem.",
+  "right": "I understand the problem.",
+  "bnWhy": "understand, know, like, want সাধারণত -ing নেয় না।",
+  "category": "grammar",
+  "level": "B1"
+ },
+ {
+  "id": "f-close-tap",
+  "wrong": "Close the tap, water is going.",
+  "right": "Turn off the tap; the water's running.",
+  "bnWhy": "কল বন্ধ: “turn off the tap”; পানি পড়ছে: “running”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-take-bath",
+  "wrong": "I'm going to take bath.",
+  "right": "I'm going to have a shower.",
+  "bnWhy": "“take a bath” বা “have a shower”; “a” বাদ যায় না।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-eat-medicine",
+  "wrong": "Did you eat your medicine?",
+  "right": "Did you take your medicine?",
+  "bnWhy": "ওষুধ “take” করা হয়, “eat” নয়।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-drink-cigarette",
+  "wrong": "He drinks cigarettes.",
+  "right": "He smokes.",
+  "bnWhy": "বাংলার “সিগারেট খাওয়া” ইংরেজিতে “smoke”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-on-the-fan",
+  "wrong": "Please on the fan.",
+  "right": "Please turn on the fan.",
+  "bnWhy": "“on” ক্রিয়া নয়: “turn on / switch on”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-tiffin",
+  "wrong": "Let's have tiffin.",
+  "right": "Let's have a snack.",
+  "bnWhy": "“Tiffin” পুরনো ভারতীয় ইংরেজি; বিদেশে “snack” বা “lunch”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-hotel-eat",
+  "wrong": "Let's eat at a hotel.",
+  "right": "Let's eat at a restaurant.",
+  "bnWhy": "বাংলায় খাবারের দোকানকে “হোটেল” বলি; ইংরেজিতে হোটেল মানে থাকার জায়গা।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-very-much-thanks",
+  "wrong": "Very much thanks.",
+  "right": "Thanks very much.",
+  "bnWhy": "শব্দের ক্রম: “Thanks very much” বা “Thank you very much”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-mobile-number-give",
+  "wrong": "Give your mobile number.",
+  "right": "Could I have your number?",
+  "bnWhy": "আদেশের মতো শোনায়; ভদ্রভাবে চেয়ে নিন।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-shopping-mall",
+  "wrong": "I went to marketing.",
+  "right": "I went shopping.",
+  "bnWhy": "“Marketing” একটা পেশা; বাজারে যাওয়া মানে “go shopping”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-time-less",
+  "wrong": "I have less time.",
+  "right": "I don't have much time.",
+  "bnWhy": "“I have less time” তুলনা বোঝায়; সময় কম হলে “I don't have much time”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "f-on-the-way",
+  "wrong": "I am coming in the way.",
+  "right": "I'm on my way.",
+  "bnWhy": "পথে আছি: “on my way”।",
+  "category": "daily",
+  "level": "A2"
+ },
+ {
+  "id": "fa-do-mistake",
+  "level": "B2",
+  "wrong": "I did a mistake in the report.",
+  "right": "I made a mistake in the report.",
+  "bnWhy": "Mistake-এর সাথে “make” বসে, “do” নয়। এমন জোড়াকে collocation বলে।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-take-decision",
+  "level": "B2",
+  "wrong": "We will take a decision tomorrow.",
+  "right": "We'll make a decision tomorrow.",
+  "bnWhy": "ব্রিটিশে “take a decision” চলে, তবে আন্তর্জাতিকভাবে “make a decision” বেশি স্বাভাবিক।",
+  "category": "office"
+ },
+ {
+  "id": "fa-discuss-about",
+  "level": "B2",
+  "wrong": "Let's discuss about the budget.",
+  "right": "Let's discuss the budget.",
+  "bnWhy": "“Discuss” নিজেই “নিয়ে আলোচনা”; পরে “about” লাগে না।",
+  "category": "office"
+ },
+ {
+  "id": "fa-return-back",
+  "level": "B2",
+  "wrong": "I will return back the file.",
+  "right": "I'll return the file.",
+  "bnWhy": "“Return” মানেই ফেরত; “back” বাড়তি।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-cope-up",
+  "level": "B2",
+  "wrong": "I can cope up with pressure.",
+  "right": "I can cope with pressure.",
+  "bnWhy": "সঠিক রূপ “cope with”; “cope up” ভুল।",
+  "category": "office"
+ },
+ {
+  "id": "fa-revert",
+  "level": "B2",
+  "wrong": "Please revert at the earliest.",
+  "right": "Please reply as soon as you can.",
+  "bnWhy": "“Revert” মানে আগের অবস্থায় ফেরা; উত্তর দেওয়া নয়। এটা দক্ষিণ এশীয় অফিস-ইংরেজির ভুল।",
+  "category": "office"
+ },
+ {
+  "id": "fa-prepone",
+  "level": "B2",
+  "wrong": "Can we prepone the meeting?",
+  "right": "Can we bring the meeting forward?",
+  "bnWhy": "“Prepone” আন্তর্জাতিক ইংরেজিতে চলে না; “bring forward” বলুন।",
+  "category": "office"
+ },
+ {
+  "id": "fa-kindly-do",
+  "level": "B2",
+  "wrong": "Kindly do the needful.",
+  "right": "Could you please take care of this?",
+  "bnWhy": "“Do the needful” পুরোনো আর অস্পষ্ট; কী করতে হবে স্পষ্ট বলুন।",
+  "category": "office"
+ },
+ {
+  "id": "fa-good-name",
+  "level": "B2",
+  "wrong": "What is your good name?",
+  "right": "May I have your name?",
+  "bnWhy": "“Good name” বাংলা “শুভ নাম”-এর আক্ষরিক অনুবাদ।",
+  "category": "introductions"
+ },
+ {
+  "id": "fa-out-of-station",
+  "level": "B2",
+  "wrong": "He is out of station.",
+  "right": "He's away / He's travelling.",
+  "bnWhy": "“Out of station” পুরোনো উপমহাদেশীয় প্রয়োগ।",
+  "category": "office"
+ },
+ {
+  "id": "fa-passed-out",
+  "level": "B2",
+  "wrong": "I passed out from DU in 2020.",
+  "right": "I graduated from DU in 2020.",
+  "bnWhy": "“Pass out” মানে অজ্ঞান হওয়া!",
+  "category": "introductions"
+ },
+ {
+  "id": "fa-since-years",
+  "level": "B2",
+  "wrong": "I am working here since three years.",
+  "right": "I've been working here for three years.",
+  "bnWhy": "সময়ের দৈর্ঘ্যে “for”, শুরুর বিন্দুতে “since”; আর চলমান সময়ের জন্য present perfect continuous।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-informations",
+  "level": "B2",
+  "wrong": "Please send the informations.",
+  "right": "Please send the information.",
+  "bnWhy": "Information, advice, equipment, feedback অগণনযোগ্য; বহুবচনে “s” হয় না।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-staffs",
+  "level": "B2",
+  "wrong": "All the staffs are present.",
+  "right": "All the staff are present.",
+  "bnWhy": "“Staff” নিজেই দলবাচক; “staffs” বলা হয় না।",
+  "category": "office"
+ },
+ {
+  "id": "fa-suggest-to",
+  "level": "B2",
+  "wrong": "He suggested me to apply.",
+  "right": "He suggested that I apply.",
+  "bnWhy": "“Suggest” এর পরে সরাসরি ব্যক্তি + to-infinitive বসে না।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-explain-me",
+  "level": "B2",
+  "wrong": "Can you explain me the process?",
+  "right": "Can you explain the process to me?",
+  "bnWhy": "Explain something to someone।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-convince-persuade",
+  "level": "B2",
+  "wrong": "I convinced him to buy it.",
+  "right": "I persuaded him to buy it.",
+  "bnWhy": "কাজ করাতে “persuade to”; বিশ্বাস করাতে “convince that”। কথ্যে convince চললেও লিখিতে পার্থক্য রাখুন।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-very-unique",
+  "level": "C1",
+  "wrong": "This is a very unique idea.",
+  "right": "This is a unique idea.",
+  "bnWhy": "“Unique” মানেই একমাত্র; তুলনা বা “very” বসে না। বলতে পারেন “truly unique”।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-reason-because",
+  "level": "C1",
+  "wrong": "The reason is because the server crashed.",
+  "right": "The reason is that the server crashed.",
+  "bnWhy": "“Reason” আর “because” একই কথা দুবার বলে।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-less-fewer",
+  "level": "C1",
+  "wrong": "We had less complaints this month.",
+  "right": "We had fewer complaints this month.",
+  "bnWhy": "গোনা যায় এমন জিনিসে “fewer”, গোনা যায় না এমনে “less”।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-affect-effect",
+  "level": "C1",
+  "wrong": "The new policy will effect everyone.",
+  "right": "The new policy will affect everyone.",
+  "bnWhy": "Affect = ক্রিয়া (প্রভাবিত করা), effect = বিশেষ্য (প্রভাব)।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-comprise-of",
+  "level": "C1",
+  "wrong": "The team is comprised of five people.",
+  "right": "The team comprises five people.",
+  "bnWhy": "“Comprise” এর পরে “of” লাগে না; চাইলে “consists of”।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-irregardless",
+  "level": "C1",
+  "wrong": "Irregardless of the cost, we'll go ahead.",
+  "right": "Regardless of the cost, we'll go ahead.",
+  "bnWhy": "“Irregardless” মানক ইংরেজি নয়।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-literally",
+  "level": "C1",
+  "wrong": "I literally died laughing.",
+  "right": "I nearly died laughing.",
+  "bnWhy": "“Literally” মানে আক্ষরিকভাবে; আনুষ্ঠানিক লেখায় অতিরঞ্জনে ব্যবহার করবেন না।",
+  "category": "daily"
+ },
+ {
+  "id": "fa-overconfident-claim",
+  "level": "C1",
+  "wrong": "This proves that social media causes depression.",
+  "right": "This suggests a link between social media use and depression.",
+  "bnWhy": "Academic লেখায় দাবি নরম করুন: suggests, indicates, is associated with।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-myself-object",
+  "level": "C1",
+  "wrong": "Please contact myself for details.",
+  "right": "Please contact me for details.",
+  "bnWhy": "“Myself” শুধু নিজের ওপর ফেরত আসা ক্রিয়ায়; ভদ্রতা দেখাতে “me”-এর বদলে নয়।",
+  "category": "office"
+ },
+ {
+  "id": "fa-whom",
+  "level": "C1",
+  "wrong": "Who did you speak to?",
+  "right": "Whom did you speak to? / Who did you speak to?",
+  "bnWhy": "কথ্যে “who” চলে; খুব আনুষ্ঠানিক লেখায় কর্মে “whom”।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-dangling",
+  "level": "C1",
+  "wrong": "Walking into the office, the printer was broken.",
+  "right": "When I walked into the office, the printer was broken.",
+  "bnWhy": "বাক্যের শুরুর অংশের কর্তা আর মূল কর্তা মিলতে হবে; নইলে মনে হয় প্রিন্টার হাঁটছিল।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-would-of",
+  "level": "C1",
+  "wrong": "I would of called you.",
+  "right": "I would have called you.",
+  "bnWhy": "উচ্চারণে “would've” শোনায়, কিন্তু লিখতে হয় “would have”।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-hope-will",
+  "level": "C1",
+  "wrong": "I hope you will be fine.",
+  "right": "I hope you're well.",
+  "bnWhy": "ইমেইলে স্বাভাবিক শুভেচ্ছা: “I hope you're well.”",
+  "category": "office"
+ },
+ {
+  "id": "fa-respected-sir",
+  "level": "C1",
+  "wrong": "Respected Sir, I want to inform you that…",
+  "right": "Dear Mr Rahman, I'm writing to let you know that…",
+  "bnWhy": "“Respected Sir” আন্তর্জাতিক ইমেইলে সেকেলে; নাম দিয়ে “Dear” লিখুন।",
+  "category": "office"
+ },
+ {
+  "id": "fa-pfa",
+  "level": "C1",
+  "wrong": "PFA the report.",
+  "right": "Please find the report attached.",
+  "bnWhy": "সংক্ষেপ “PFA” অনানুষ্ঠানিক ও অস্পষ্ট।",
+  "category": "office"
+ },
+ {
+  "id": "fa-same",
+  "level": "C1",
+  "wrong": "I have received the file and will review the same.",
+  "right": "I've received the file and will review it.",
+  "bnWhy": "“The same” দিয়ে আগের জিনিস বোঝানো পুরোনো আইনি ঢং; “it” বলুন।",
+  "category": "office"
+ },
+ {
+  "id": "fa-itself",
+  "level": "C1",
+  "wrong": "Do it today itself.",
+  "right": "Please do it today.",
+  "bnWhy": "“Today itself” বাংলা “আজকেই”-এর আক্ষরিক অনুবাদ। জোর দিতে “by the end of today”।",
+  "category": "office"
+ },
+ {
+  "id": "fa-doubt-question",
+  "level": "C1",
+  "wrong": "I have a doubt about the invoice.",
+  "right": "I have a question about the invoice.",
+  "bnWhy": "“Doubt” মানে অবিশ্বাস; প্রশ্ন থাকলে “question”।",
+  "category": "office"
+ },
+ {
+  "id": "fa-batchmate",
+  "level": "C1",
+  "wrong": "He is my batchmate.",
+  "right": "We were in the same year at university.",
+  "bnWhy": "“Batchmate” উপমহাদেশীয় শব্দ; বিদেশিরা বুঝতে না-ও পারে।",
+  "category": "introductions"
+ },
+ {
+  "id": "fa-comma-splice",
+  "level": "C2",
+  "wrong": "The data was clear, we changed the plan.",
+  "right": "The data was clear, so we changed the plan.",
+  "bnWhy": "দুটো স্বাধীন বাক্য শুধু কমা দিয়ে জোড়া যায় না; “so”, সেমিকোলন বা পূর্ণচ্ছেদ লাগে।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-nominalisation",
+  "level": "C2",
+  "wrong": "The implementation of the reduction of costs was achieved.",
+  "right": "We cut costs.",
+  "bnWhy": "অতিরিক্ত বিশেষ্য (nominalisation) লেখাকে ভারী করে। কর্তা আর ক্রিয়া স্পষ্ট রাখুন।",
+  "category": "office"
+ },
+ {
+  "id": "fa-passive-blame",
+  "level": "C2",
+  "wrong": "Mistakes were made.",
+  "right": "I made a mistake.",
+  "bnWhy": "Passive দিয়ে দায় এড়ানো যায়, কিন্তু তাতে আস্থা কমে।",
+  "category": "office"
+ },
+ {
+  "id": "fa-redundant-pairs",
+  "level": "C2",
+  "wrong": "The end result is the final outcome.",
+  "right": "The result is…",
+  "bnWhy": "End result, final outcome, past history: একই কথা দুবার।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-begs-question",
+  "level": "C2",
+  "wrong": "This begs the question: what next?",
+  "right": "This raises the question: what next?",
+  "bnWhy": "যুক্তিবিদ্যায় “begs the question” মানে চক্রাকার যুক্তি; প্রশ্ন তোলা বোঝাতে “raises”।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-disinterested",
+  "level": "C2",
+  "wrong": "Students seem disinterested in grammar.",
+  "right": "Students seem uninterested in grammar.",
+  "bnWhy": "Disinterested = নিরপেক্ষ; uninterested = আগ্রহহীন।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-enormity",
+  "level": "C2",
+  "wrong": "The enormity of the stadium amazed me.",
+  "right": "The sheer size of the stadium amazed me.",
+  "bnWhy": "“Enormity” মানে ভয়াবহ অন্যায়ের মাত্রা, আকার নয়।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-fortuitous",
+  "level": "C2",
+  "wrong": "It was fortuitous that we won.",
+  "right": "We were fortunate to win.",
+  "bnWhy": "Fortuitous = আকস্মিক, সৌভাগ্যবশত নয়।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-subjunctive",
+  "level": "C2",
+  "wrong": "I suggest that he attends the meeting.",
+  "right": "I suggest that he attend the meeting.",
+  "bnWhy": "আনুষ্ঠানিক ইংরেজিতে suggest/insist/recommend that-এর পরে subjunctive (base form)।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-inversion",
+  "level": "C2",
+  "wrong": "Not only he finished early but also helped others.",
+  "right": "Not only did he finish early, but he also helped others.",
+  "bnWhy": "বাক্যের শুরুতে negative adverbial থাকলে inversion হয়।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-hardly-when",
+  "level": "C2",
+  "wrong": "Hardly I had arrived, the meeting started.",
+  "right": "Hardly had I arrived when the meeting started.",
+  "bnWhy": "“Hardly… when”, “No sooner… than” কাঠামোয় inversion লাগে।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-whose-who",
+  "level": "C2",
+  "wrong": "The client, who's account was hacked, called.",
+  "right": "The client, whose account was hacked, called.",
+  "bnWhy": "Who's = who is; মালিকানায় “whose”।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-preposition-end",
+  "level": "C2",
+  "wrong": "This is the project on which I worked on.",
+  "right": "This is the project I worked on. / This is the project on which I worked.",
+  "bnWhy": "Preposition একবারই বসবে, আগে বা শেষে।",
+  "category": "grammar"
+ },
+ {
+  "id": "fa-hyperbole-report",
+  "level": "C2",
+  "wrong": "Sales increased massively and incredibly.",
+  "right": "Sales rose by 40% in the second quarter.",
+  "bnWhy": "রিপোর্টে বিশেষণের বদলে সংখ্যা দিন; precision-ই বিশ্বাসযোগ্যতা।",
+  "category": "office"
+ },
+ {
+  "id": "fx-he-she",
+  "level": "A1",
+  "wrong": "My sister, he is a doctor.",
+  "right": "My sister is a doctor.",
+  "bnWhy": "বাংলায় “সে” ছেলে-মেয়ে দুইয়েই চলে; ইংরেজিতে he আর she আলাদা। আর বিষয় দুবার বলার দরকার নেই।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-age",
+  "level": "A1",
+  "wrong": "I have 25 years.",
+  "right": "I'm 25 years old.",
+  "bnWhy": "বয়স বোঝাতে be লাগে, have নয়।",
+  "category": "introductions"
+ },
+ {
+  "id": "fx-married-with",
+  "level": "A2",
+  "wrong": "She is married with a doctor.",
+  "right": "She is married to a doctor.",
+  "bnWhy": "married to; with নয়।",
+  "category": "introductions"
+ },
+ {
+  "id": "fx-cousin-brother",
+  "level": "A2",
+  "wrong": "He is my cousin brother.",
+  "right": "He is my cousin.",
+  "bnWhy": "Cousin-এ ছেলে-মেয়ে দুই-ই বোঝায়; brother/sister যোগ করতে হয় না।",
+  "category": "introductions"
+ },
+ {
+  "id": "fx-open-light",
+  "level": "A2",
+  "wrong": "Please open the light.",
+  "right": "Please turn on the light.",
+  "bnWhy": "বাতি “খোলা” বাংলার অনুবাদ; ইংরেজিতে turn on/switch on।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-close-fan",
+  "level": "A2",
+  "wrong": "Close the fan.",
+  "right": "Turn off the fan.",
+  "bnWhy": "ফ্যান বন্ধ করা = turn off।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-eat-medicine",
+  "level": "A2",
+  "wrong": "I ate medicine.",
+  "right": "I took my medicine.",
+  "bnWhy": "ওষুধ take করা হয়, eat নয়।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-drink-cigarette",
+  "level": "A2",
+  "wrong": "He drinks cigarettes.",
+  "right": "He smokes.",
+  "bnWhy": "সিগারেট “খাওয়া” = smoke।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-give-exam",
+  "level": "A2",
+  "wrong": "I will give my exam tomorrow.",
+  "right": "I'm taking my exam tomorrow.",
+  "bnWhy": "পরীক্ষা “দেওয়া” = take/sit an exam। give an exam করেন শিক্ষক।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-tell-me",
+  "level": "A2",
+  "wrong": "Tell to me.",
+  "right": "Tell me.",
+  "bnWhy": "tell-এর পরে to ছাড়া ব্যক্তি।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-discuss-yesterday",
+  "level": "A2",
+  "wrong": "Yesterday I am going to market.",
+  "right": "Yesterday I went to the market.",
+  "bnWhy": "গতকাল = অতীত কাল।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-many-many",
+  "level": "A2",
+  "wrong": "Many many thanks.",
+  "right": "Thank you so much.",
+  "bnWhy": "শব্দ দ্বিত্ব (দুবার বলা) বাংলার ঢং; ইংরেজিতে so much।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-whats-your-good-age",
+  "level": "A2",
+  "wrong": "What is your age?",
+  "right": "How old are you?",
+  "bnWhy": "সরাসরি প্রশ্নটা স্বাভাবিক রূপে: How old…? (তবে অপরিচিতকে বয়স না জিজ্ঞেস করাই ভদ্রতা)।",
+  "category": "introductions"
+ },
+ {
+  "id": "fx-same-to-you",
+  "level": "A2",
+  "wrong": "Same to same.",
+  "right": "Exactly the same.",
+  "bnWhy": "“Same to same” প্রচলিত ভুল।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-today-morning",
+  "level": "A2",
+  "wrong": "Today morning I woke up late.",
+  "right": "This morning I woke up late.",
+  "bnWhy": "আজ সকাল = this morning।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-yesterday-night",
+  "level": "A2",
+  "wrong": "Yesterday night I couldn't sleep.",
+  "right": "Last night I couldn't sleep.",
+  "bnWhy": "গত রাত = last night।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-coming-back",
+  "level": "A2",
+  "wrong": "I am coming back in five minutes.",
+  "right": "I'll be back in five minutes.",
+  "bnWhy": "ফিরে আসার প্রতিশ্রুতিতে I'll be back।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-do-one-thing",
+  "level": "B1",
+  "wrong": "Do one thing, call him.",
+  "right": "Why don't you call him?",
+  "bnWhy": "“Do one thing” বাংলার “একটা কাজ করো”-র অনুবাদ; পরামর্শে Why don't you…?",
+  "category": "office"
+ },
+ {
+  "id": "fx-what-to-do",
+  "level": "B1",
+  "wrong": "What to do, it is like that.",
+  "right": "That's just how it is.",
+  "bnWhy": "“কী আর করা” = That's just how it is / It can't be helped।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-i-am-having-fever",
+  "level": "B1",
+  "wrong": "I am having fever.",
+  "right": "I have a fever.",
+  "bnWhy": "অসুখে have a fever/cold; -ing নয়।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-he-is-in-leave",
+  "level": "B1",
+  "wrong": "He is in leave today.",
+  "right": "He's on leave today.",
+  "bnWhy": "ছুটিতে = on leave।",
+  "category": "office"
+ },
+ {
+  "id": "fx-join-duty",
+  "level": "B1",
+  "wrong": "I will join duty tomorrow.",
+  "right": "I'll start work tomorrow.",
+  "bnWhy": "“join duty” উপমহাদেশীয়; আন্তর্জাতিকভাবে start work/return to work।",
+  "category": "office"
+ },
+ {
+  "id": "fx-take-class",
+  "level": "B1",
+  "wrong": "Our teacher took our class.",
+  "right": "Our teacher taught us.",
+  "bnWhy": "“ক্লাস নেওয়া” = teach a class।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-passed-away-expired",
+  "level": "B1",
+  "wrong": "His father expired last year.",
+  "right": "His father passed away last year.",
+  "bnWhy": "মানুষের জন্য expired অসম্মানজনক; died বা passed away।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-avail-leave",
+  "level": "B1",
+  "wrong": "I want to avail leave.",
+  "right": "I'd like to take some leave.",
+  "bnWhy": "avail নিজে একা প্রায় চলে না (avail yourself of)। সহজভাবে take leave।",
+  "category": "office"
+ },
+ {
+  "id": "fx-mention-not",
+  "level": "B1",
+  "wrong": "Mention not.",
+  "right": "You're welcome.",
+  "bnWhy": "“Mention not” পুরোনো; You're welcome বা No problem।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-i-am-understanding",
+  "level": "B1",
+  "wrong": "I am understanding your point.",
+  "right": "I understand your point.",
+  "bnWhy": "understand অবস্থাবাচক, -ing নয়।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-ago-before",
+  "level": "B1",
+  "wrong": "I came here before two years.",
+  "right": "I came here two years ago.",
+  "bnWhy": "অতীতের দূরত্ব বোঝাতে ago, শব্দের পরে।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-even-though-but",
+  "level": "B1",
+  "wrong": "Even though it rained, but we went.",
+  "right": "Even though it rained, we went.",
+  "bnWhy": "even though আর but একসাথে নয়।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-both-two",
+  "level": "B1",
+  "wrong": "Both the two brothers came.",
+  "right": "Both brothers came.",
+  "bnWhy": "both নিজেই দুই।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-each-and-every",
+  "level": "B1",
+  "wrong": "Each and every students passed.",
+  "right": "Every student passed.",
+  "bnWhy": "every-র পরে একবচন।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-one-of-my-friend",
+  "level": "B1",
+  "wrong": "One of my friend is here.",
+  "right": "One of my friends is here.",
+  "bnWhy": "one of-এর পরে বহুবচন, কিন্তু ক্রিয়া একবচন।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-lot-of-peoples",
+  "level": "B1",
+  "wrong": "A lot of peoples came.",
+  "right": "A lot of people came.",
+  "bnWhy": "people নিজেই বহুবচন।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-childrens",
+  "level": "B1",
+  "wrong": "The childrens are playing.",
+  "right": "The children are playing.",
+  "bnWhy": "children নিজেই বহুবচন।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-furnitures",
+  "level": "B1",
+  "wrong": "We bought new furnitures.",
+  "right": "We bought new furniture.",
+  "bnWhy": "furniture অগণনযোগ্য।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-homeworks",
+  "level": "B1",
+  "wrong": "I finished my homeworks.",
+  "right": "I finished my homework.",
+  "bnWhy": "homework অগণনযোগ্য।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-say-me",
+  "level": "B1",
+  "wrong": "He said me to wait.",
+  "right": "He told me to wait.",
+  "bnWhy": "ব্যক্তিসহ নির্দেশে told।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-reach-at",
+  "level": "B1",
+  "wrong": "I reached at the office.",
+  "right": "I reached the office. / I arrived at the office.",
+  "bnWhy": "reach-এর পরে প্রিপোজিশন নয়।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-enter-into",
+  "level": "B1",
+  "wrong": "He entered into the room.",
+  "right": "He entered the room.",
+  "bnWhy": "ঘরে ঢোকা = enter the room।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-return-back-home",
+  "level": "B1",
+  "wrong": "When did you return back?",
+  "right": "When did you get back?",
+  "bnWhy": "return মানেই ফেরা।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-repeat-again",
+  "level": "B1",
+  "wrong": "Please repeat it again.",
+  "right": "Please repeat it.",
+  "bnWhy": "repeat মানেই আবার।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-more-better",
+  "level": "B1",
+  "wrong": "This is more better.",
+  "right": "This is better.",
+  "bnWhy": "better নিজেই তুলনামূলক।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-very-much-good",
+  "level": "B1",
+  "wrong": "The food was very much good.",
+  "right": "The food was very good.",
+  "bnWhy": "বিশেষণের আগে very, very much নয়।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-explain-about",
+  "level": "B1",
+  "wrong": "Let me explain about the plan.",
+  "right": "Let me explain the plan.",
+  "bnWhy": "explain-এর পরে about লাগে না।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-contact-with",
+  "level": "B1",
+  "wrong": "Please contact with me.",
+  "right": "Please contact me.",
+  "bnWhy": "contact সরাসরি ব্যক্তি নেয়।",
+  "category": "office"
+ },
+ {
+  "id": "fx-request-you-to",
+  "level": "B1",
+  "wrong": "I request you to kindly do it.",
+  "right": "Could you please do it?",
+  "bnWhy": "অতিরিক্ত আনুষ্ঠানিক আর পুনরাবৃত্ত; সহজ ভদ্র অনুরোধই ভালো।",
+  "category": "office"
+ },
+ {
+  "id": "fx-please-revert-back",
+  "level": "B2",
+  "wrong": "Kindly revert back.",
+  "right": "I look forward to hearing from you.",
+  "bnWhy": "revert back দুবার ভুল: revert মানে উত্তর নয়, আর back বাড়তি।",
+  "category": "office"
+ },
+ {
+  "id": "fx-i-am-attaching-herewith",
+  "level": "B2",
+  "wrong": "Please find herewith attached the file.",
+  "right": "I've attached the file.",
+  "bnWhy": "herewith সেকেলে; সরল বাক্যই আধুনিক।",
+  "category": "office"
+ },
+ {
+  "id": "fx-as-per-your-convenience",
+  "level": "B2",
+  "wrong": "Call me as per your convenience.",
+  "right": "Call me whenever it suits you.",
+  "bnWhy": "as per your convenience ভারী আর অস্বাভাবিক।",
+  "category": "office"
+ },
+ {
+  "id": "fx-discuss-on",
+  "level": "B2",
+  "wrong": "We will discuss on the issue.",
+  "right": "We'll discuss the issue.",
+  "bnWhy": "discuss-এর পরে on নয়।",
+  "category": "office"
+ },
+ {
+  "id": "fx-do-the-needful-asap",
+  "level": "B2",
+  "wrong": "Do the needful ASAP.",
+  "right": "Could you please send the signed form by 3 pm?",
+  "bnWhy": "কী, কবে, স্পষ্ট বলো; ASAP চাপ দেয়।",
+  "category": "office"
+ },
+ {
+  "id": "fx-i-have-done-graduation",
+  "level": "B2",
+  "wrong": "I have done my graduation from NSU.",
+  "right": "I graduated from NSU.",
+  "bnWhy": "“done graduation” উপমহাদেশীয়।",
+  "category": "introductions"
+ },
+ {
+  "id": "fx-fresher",
+  "level": "B2",
+  "wrong": "I am a fresher.",
+  "right": "I'm a recent graduate.",
+  "bnWhy": "fresher বিদেশে অনেকের অচেনা; recent graduate স্পষ্ট।",
+  "category": "introductions"
+ },
+ {
+  "id": "fx-hobbies-reading",
+  "level": "B2",
+  "wrong": "My hobbies are reading, writing, travelling.",
+  "right": "In my free time, I love reading, especially history.",
+  "bnWhy": "তালিকা নয়, নির্দিষ্ট আর ব্যক্তিগত উত্তর দাও।",
+  "category": "introductions"
+ },
+ {
+  "id": "fx-sir-madam",
+  "level": "B2",
+  "wrong": "Respected madam/sir,",
+  "right": "Dear Hiring Manager,",
+  "bnWhy": "নাম না জানলে Dear Hiring Manager।",
+  "category": "office"
+ },
+ {
+  "id": "fx-yours-faithfully-name",
+  "level": "B2",
+  "wrong": "Dear Mr Khan, … Yours faithfully",
+  "right": "Dear Mr Khan, … Yours sincerely",
+  "bnWhy": "নাম জানলে sincerely, না জানলে faithfully (ব্রিটিশ রীতি)।",
+  "category": "office"
+ },
+ {
+  "id": "fx-i-am-writing-this-mail",
+  "level": "B2",
+  "wrong": "I am writing this mail to inform you that…",
+  "right": "I'm writing to let you know that…",
+  "bnWhy": "this mail বাড়তি; mail-এর বদলে email।",
+  "category": "office"
+ },
+ {
+  "id": "fx-gentle-reminder",
+  "level": "B2",
+  "wrong": "This is a gentle reminder.",
+  "right": "Just a quick reminder that…",
+  "bnWhy": "gentle reminder বলে নিজেকে নরম দাবি করলে উল্টো ফল হয়।",
+  "category": "office"
+ },
+ {
+  "id": "fx-pre-pone",
+  "level": "B2",
+  "wrong": "Let's prepone the call.",
+  "right": "Let's move the call earlier.",
+  "bnWhy": "prepone আন্তর্জাতিকভাবে অচেনা।",
+  "category": "office"
+ },
+ {
+  "id": "fx-timepass",
+  "level": "B2",
+  "wrong": "Facebook is just timepass.",
+  "right": "Facebook is just a way to kill time.",
+  "bnWhy": "timepass উপমহাদেশীয় অপভাষা।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-tension",
+  "level": "B2",
+  "wrong": "Don't take tension.",
+  "right": "Don't worry.",
+  "bnWhy": "take tension বাংলার “টেনশন নিও না”-র অনুবাদ।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-prepone-early",
+  "level": "B2",
+  "wrong": "Myself Rafi from Dhaka.",
+  "right": "I'm Rafi, from Dhaka.",
+  "bnWhy": "myself কর্তা হিসেবে নয়।",
+  "category": "introductions"
+ },
+ {
+  "id": "fx-co-brother",
+  "level": "B2",
+  "wrong": "He is my co-brother.",
+  "right": "He's my wife's sister's husband.",
+  "bnWhy": "co-brother ইংরেজিতে নেই; সম্পর্কটা ব্যাখ্যা করো।",
+  "category": "introductions"
+ },
+ {
+  "id": "fx-academic-qualifications-list",
+  "level": "B2",
+  "wrong": "I passed SSC with GPA 5.",
+  "right": "I completed my secondary school certificate with top grades.",
+  "bnWhy": "বিদেশিরা SSC/HSC/GPA 5 নাও বুঝতে পারে; ব্যাখ্যা দাও।",
+  "category": "introductions"
+ },
+ {
+  "id": "fx-revert-email",
+  "level": "B2",
+  "wrong": "I am waiting for your kind reply.",
+  "right": "I look forward to your reply.",
+  "bnWhy": "kind reply অপ্রয়োজনীয় বিনয়।",
+  "category": "office"
+ },
+ {
+  "id": "fx-would-be-grateful",
+  "level": "B2",
+  "wrong": "I will be grateful if you give me the job.",
+  "right": "I would be grateful for the opportunity to discuss my application.",
+  "bnWhy": "কাঠামো আর বিনয় দুটোই ঠিক করতে হবে।",
+  "category": "office"
+ },
+ {
+  "id": "fx-actually-basically",
+  "level": "B2",
+  "wrong": "Actually, basically, I am a teacher.",
+  "right": "I'm a teacher.",
+  "bnWhy": "actually আর basically ভরাট শব্দ; বারবার বললে আত্মবিশ্বাসহীন শোনায়।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-what-is-the-time-now",
+  "level": "B2",
+  "wrong": "What is the time now?",
+  "right": "What time is it?",
+  "bnWhy": "স্বাভাবিক রূপ What time is it?",
+  "category": "daily"
+ },
+ {
+  "id": "fx-i-am-from-today",
+  "level": "B2",
+  "wrong": "From today onwards I will do exercise.",
+  "right": "From today, I'm going to exercise.",
+  "bnWhy": "onwards অপ্রয়োজনীয়; do exercise নয়, exercise।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-did-you-had",
+  "level": "B2",
+  "wrong": "Did you had lunch?",
+  "right": "Have you had lunch?",
+  "bnWhy": "did-এর পরে মূল রূপ; আর এখানে present perfect স্বাভাবিক।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-suggest-me",
+  "level": "B2",
+  "wrong": "Can you suggest me a good book?",
+  "right": "Can you recommend a good book?",
+  "bnWhy": "suggest + ব্যক্তি সরাসরি নয়; recommend বা suggest a book to me।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-emphasise-on",
+  "level": "B2",
+  "wrong": "He emphasised on safety.",
+  "right": "He emphasised safety.",
+  "bnWhy": "emphasise সরাসরি কর্ম নেয়; emphasis on বিশেষ্যে।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-stress-upon",
+  "level": "B2",
+  "wrong": "We must stress upon quality.",
+  "right": "We must stress quality.",
+  "bnWhy": "stress সরাসরি কর্ম নেয়।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-order-for",
+  "level": "B2",
+  "wrong": "I ordered for a pizza.",
+  "right": "I ordered a pizza.",
+  "bnWhy": "order সরাসরি কর্ম নেয়।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-lack-of",
+  "level": "B2",
+  "wrong": "We are lacking of time.",
+  "right": "We are short of time. / We lack time.",
+  "bnWhy": "lack ক্রিয়া হলে of নয়।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-cope-up-with",
+  "level": "B2",
+  "wrong": "I can't cope up with stress.",
+  "right": "I can't cope with stress.",
+  "bnWhy": "cope up ভুল।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-amount-of-people",
+  "level": "C1",
+  "wrong": "A large amount of people attended.",
+  "right": "A large number of people attended.",
+  "bnWhy": "গোনা গেলে number, না গেলে amount।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-between-among",
+  "level": "C1",
+  "wrong": "Divide it between the five of us.",
+  "right": "Divide it among the five of us.",
+  "bnWhy": "দুজনের মধ্যে between, বেশির মধ্যে among (তবে স্পষ্ট আলাদা জিনিসে between-ও চলে)।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-fewer-less-than",
+  "level": "C1",
+  "wrong": "Less than ten people came.",
+  "right": "Fewer than ten people came.",
+  "bnWhy": "লিখিত আনুষ্ঠানিক ইংরেজিতে গোনা গেলে fewer।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-who-whom-formal",
+  "level": "C1",
+  "wrong": "To who should I address this?",
+  "right": "To whom should I address this?",
+  "bnWhy": "প্রিপোজিশনের পরে whom।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-its-it-s",
+  "level": "C1",
+  "wrong": "The company changed it's name.",
+  "right": "The company changed its name.",
+  "bnWhy": "it's = it is; মালিকানায় its।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-loose-lose",
+  "level": "C1",
+  "wrong": "Don't loose your passport.",
+  "right": "Don't lose your passport.",
+  "bnWhy": "lose = হারানো, loose = ঢিলা।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-principal-principle",
+  "level": "C1",
+  "wrong": "It's against my principals.",
+  "right": "It's against my principles.",
+  "bnWhy": "principle = নীতি, principal = প্রধান/অধ্যক্ষ।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-compliment-complement",
+  "level": "C1",
+  "wrong": "The colours compliment each other.",
+  "right": "The colours complement each other.",
+  "bnWhy": "complement = পরিপূরক, compliment = প্রশংসা।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-advice-advise",
+  "level": "C1",
+  "wrong": "Can you advice me?",
+  "right": "Can you advise me?",
+  "bnWhy": "advise ক্রিয়া, advice বিশেষ্য।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-practice-practise",
+  "level": "C1",
+  "wrong": "I practice every day. (UK)",
+  "right": "I practise every day. (UK)",
+  "bnWhy": "ব্রিটিশে ক্রিয়া practise, বিশেষ্য practice; আমেরিকানে দুটোই practice। এক লেখায় এক রীতি রাখো।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-i-and-me",
+  "level": "C1",
+  "wrong": "Rafi and me went to the meeting.",
+  "right": "Rafi and I went to the meeting.",
+  "bnWhy": "কর্তা হলে I।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-between-you-and-i",
+  "level": "C1",
+  "wrong": "Between you and I, it's risky.",
+  "right": "Between you and me, it's risky.",
+  "bnWhy": "প্রিপোজিশনের পরে me।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-literally-dying",
+  "level": "C1",
+  "wrong": "I'm literally dying of hunger.",
+  "right": "I'm absolutely starving.",
+  "bnWhy": "literally মানে আক্ষরিক; অতিরঞ্জনে এড়িয়ে চলো।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-hopefully-will",
+  "level": "C1",
+  "wrong": "Hopefully, I will get the visa definitely.",
+  "right": "I hope I'll get the visa.",
+  "bnWhy": "hopefully আর definitely পরস্পরবিরোধী।",
+  "category": "daily"
+ },
+ {
+  "id": "fx-very-crucial",
+  "level": "C1",
+  "wrong": "This is very crucial.",
+  "right": "This is crucial.",
+  "bnWhy": "crucial, essential, vital নিজেই চরম; very লাগে না।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-absolutely-essential",
+  "level": "C1",
+  "wrong": "It is most essential.",
+  "right": "It is essential.",
+  "bnWhy": "essential-এর তুলনামূলক রূপ হয় না।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-due-to-the-fact",
+  "level": "C1",
+  "wrong": "Due to the fact that it rained, we cancelled.",
+  "right": "Because it rained, we cancelled.",
+  "bnWhy": "ভারী বাক্যাংশ এড়িয়ে সহজ because।",
+  "category": "office"
+ },
+ {
+  "id": "fx-in-order-to-increase",
+  "level": "C1",
+  "wrong": "In order to increase the increase…",
+  "right": "To increase…",
+  "bnWhy": "in order to প্রায়ই to দিয়েই চলে।",
+  "category": "office"
+ },
+ {
+  "id": "fx-at-this-point-in-time",
+  "level": "C1",
+  "wrong": "At this point in time, we are reviewing it.",
+  "right": "We're currently reviewing it.",
+  "bnWhy": "শব্দবহুলতা কমাও।",
+  "category": "office"
+ },
+ {
+  "id": "fx-revert-feedback",
+  "level": "C1",
+  "wrong": "Thanks for your valuable feedback, we will incorporate it.",
+  "right": "Thanks for the feedback; we'll make those changes this week.",
+  "bnWhy": "নির্দিষ্ট পদক্ষেপ আর সময় বলো, শুধু “valuable” নয়।",
+  "category": "office"
+ },
+ {
+  "id": "fx-passive-unclear",
+  "level": "C1",
+  "wrong": "It was decided that the meeting will be held.",
+  "right": "The board decided to hold the meeting on Monday.",
+  "bnWhy": "কে, কী, কবে স্পষ্ট করো।",
+  "category": "office"
+ },
+ {
+  "id": "fx-we-are-agree",
+  "level": "C1",
+  "wrong": "We are agree with your proposal.",
+  "right": "We agree with your proposal.",
+  "bnWhy": "agree নিজেই ক্রিয়া।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-concerned-person",
+  "level": "C1",
+  "wrong": "Please contact the concerned person.",
+  "right": "Please contact the person responsible.",
+  "bnWhy": "the concerned person উপমহাদেশীয়; the person concerned বা responsible।",
+  "category": "office"
+ },
+ {
+  "id": "fx-update-me",
+  "level": "C1",
+  "wrong": "Please update me the status.",
+  "right": "Please update me on the status.",
+  "bnWhy": "update someone on something।",
+  "category": "office"
+ },
+ {
+  "id": "fx-i-am-telling",
+  "level": "C1",
+  "wrong": "I am telling you since morning.",
+  "right": "I've been telling you since this morning.",
+  "bnWhy": "শুরু থেকে এখন পর্যন্ত চলমান: present perfect continuous।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-dangling-modifier",
+  "level": "C2",
+  "wrong": "After reviewing the data, the conclusion was obvious.",
+  "right": "After reviewing the data, we found the conclusion obvious.",
+  "bnWhy": "শুরুর অংশের কর্তা আর মূল কর্তা মিলতে হবে।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-parallelism",
+  "level": "C2",
+  "wrong": "She likes reading, to swim and cooking.",
+  "right": "She likes reading, swimming and cooking.",
+  "bnWhy": "তালিকার সব অংশ একই ব্যাকরণগত রূপে।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-split-subject-verb",
+  "level": "C2",
+  "wrong": "The list of items are on the desk.",
+  "right": "The list of items is on the desk.",
+  "bnWhy": "আসল কর্তা list, একবচন।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-data-is-are",
+  "level": "C2",
+  "wrong": "The data shows a clear trend. (in strict academic style)",
+  "right": "The data show a clear trend.",
+  "bnWhy": "কঠোর একাডেমিক রীতিতে data বহুবচন; সাধারণ লেখায় দুটোই চলে।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-hedge-overclaim",
+  "level": "C2",
+  "wrong": "This study proves that coffee prevents cancer.",
+  "right": "This study suggests an association between coffee and lower cancer risk.",
+  "bnWhy": "একটা গবেষণা প্রমাণ নয়; দাবি মাপো।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-cliche-in-todays-world",
+  "level": "C2",
+  "wrong": "In today's modern world of today…",
+  "right": "Today…",
+  "bnWhy": "ক্লিশে আর পুনরাবৃত্তি; সরাসরি শুরু করো।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-flowery",
+  "level": "C2",
+  "wrong": "It is my earnest and humble request to your esteemed self…",
+  "right": "I'd be grateful if you could…",
+  "bnWhy": "অলংকারপূর্ণ বিনয় আধুনিক ইংরেজিতে অস্বস্তিকর।",
+  "category": "office"
+ },
+ {
+  "id": "fx-nominal-stack",
+  "level": "C2",
+  "wrong": "The project performance improvement strategy implementation plan",
+  "right": "The plan to improve project performance",
+  "bnWhy": "বিশেষ্যের স্তূপ ভেঙে দাও।",
+  "category": "office"
+ },
+ {
+  "id": "fx-mixed-metaphor",
+  "level": "C2",
+  "wrong": "We need to nip this in the bud before it snowballs out of the water.",
+  "right": "We need to deal with this early, before it grows.",
+  "bnWhy": "রূপক মিশিয়ে ফেলো না; একটা রাখো বা সরল বলো।",
+  "category": "grammar"
+ },
+ {
+  "id": "fx-redundant-plan-ahead",
+  "level": "C2",
+  "wrong": "We need to plan ahead in advance for future plans.",
+  "right": "We need to plan ahead.",
+  "bnWhy": "plan ahead, in advance, future: একই কথা তিনবার।",
+  "category": "grammar"
+ }
+]

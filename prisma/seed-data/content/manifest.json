@@ -1,0 +1,18 @@
+{
+  "exportedAt": "2026-12-03T10:21:33.095Z",
+  "counts": {
+    "words.json": 4285,
+    "stories.json": 405,
+    "story-series.json": 39,
+    "missions.json": 24,
+    "phrases.json": 339,
+    "rehearsals.json": 72,
+    "fixes.json": 233,
+    "sound-pairs.json": 94,
+    "shadowing.json": 122,
+    "prompts.json": 70,
+    "grammar-topics.json": 56,
+    "grammar-lessons.json": 56,
+    "placement.json": 1
+  }
+}
