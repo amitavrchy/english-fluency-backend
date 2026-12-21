@@ -48,6 +48,22 @@ export interface WordAccess {
 
 type Doc = Record<string, unknown>;
 
+const STORY_WORD_MARK = /\[\[([^|\]]+)\|([^\]]+)\]\]/g;
+
+function extractStoryWordIds(doc: Doc): string[] {
+  const paragraphs = Array.isArray(doc.paragraphs) ? doc.paragraphs : [];
+  const ids: string[] = [];
+  for (const p of paragraphs) {
+    if (typeof p !== 'string') continue;
+    for (const match of p.matchAll(STORY_WORD_MARK)) {
+      const id = match[2]?.trim();
+      if (id && !ids.includes(id)) ids.push(id);
+    }
+  }
+  return ids;
+}
+
+
 /** Read side of the life content (missions, phrases, stories…) in the shape the web app renders. */
 @Injectable()
 export class ContentService {
@@ -101,6 +117,18 @@ export class ContentService {
         select: { slug: true },
       });
       assertUnlocked(false, slugs.findIndex((item) => item.slug === slug), slugs.length);
+    }
+    if (type === 'STORY') {
+      const wordIds = extractStoryWordIds(doc);
+      if (wordIds.length > 0) {
+        const words = await this.prisma.word.findMany({
+          where: { id: { in: wordIds }, status: 'PUBLISHED' },
+          include: WORD_INCLUDE,
+        });
+        const byId = new Map(words.map((w) => [w.id, { ...dbWordToApp(w), locked: false }]));
+        const storyWords = wordIds.map((id) => byId.get(id)).filter((w) => w !== undefined);
+        return { ...doc, storyWords };
+      }
     }
     return doc;
   }
