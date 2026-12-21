@@ -1,1397 +1,2547 @@
 [
- {
-  "id": "pr1",
-  "prompt": "Tell me about your biggest strength, with one example.",
-  "bnPrompt": "আপনার সবচেয়ে বড় গুণ কী? একটা উদাহরণ দিন।",
-  "topic": "Interview",
-  "level": "B1",
-  "prepSeconds": 15,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "One thing I'm good at is…"
-   },
-   {
-    "en": "For example, last year…"
-   },
-   {
-    "en": "Because of that…",
-    "bn": "এর ফলে…"
-   }
-  ]
- },
- {
-  "id": "pr2",
-  "prompt": "Describe a place in your city you like to visit.",
-  "bnPrompt": "আপনার শহরের একটি প্রিয় জায়গার কথা বলুন।",
-  "topic": "IELTS Part 2",
-  "level": "B1",
-  "prepSeconds": 60,
-  "speakSeconds": 120,
-  "usefulPhrases": [
-   {
-    "en": "The place I'd like to talk about is…"
-   },
-   {
-    "en": "What I love about it is…"
-   },
-   {
-    "en": "The last time I went…"
-   }
-  ]
- },
- {
-  "id": "pr3",
-  "prompt": "Explain to a client why the project needs two more days.",
-  "bnPrompt": "ক্লায়েন্টকে বুঝিয়ে বলুন কেন আরও দুই দিন লাগবে।",
-  "topic": "Client call",
-  "level": "B2",
-  "prepSeconds": 20,
-  "speakSeconds": 45,
-  "usefulPhrases": [
-   {
-    "en": "I wanted to give you a quick update…"
-   },
-   {
-    "en": "To get it right, I need…"
-   },
-   {
-    "en": "You'll have it by…"
-   }
-  ]
- },
- {
-  "id": "pr4",
-  "prompt": "Introduce yourself to a new team at work.",
-  "bnPrompt": "নতুন টিমের কাছে নিজের পরিচয় দিন।",
-  "topic": "Office",
-  "level": "A2",
-  "prepSeconds": 15,
-  "speakSeconds": 40,
-  "usefulPhrases": [
-   {
-    "en": "Hi everyone, I'm…"
-   },
-   {
-    "en": "I'll be working on…"
-   },
-   {
-    "en": "Feel free to…"
-   }
-  ]
- },
- {
-  "id": "prm1",
-  "prompt": "Tell me about yourself in one minute.",
-  "bnPrompt": "এক মিনিটে নিজের সম্পর্কে বলুন।",
-  "topic": "Interview",
-  "level": "A2",
-  "prepSeconds": 15,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "I'm… and I'm from…"
-   },
-   {
-    "en": "Right now I…"
-   },
-   {
-    "en": "In the future, I'd like to…"
-   }
-  ]
- },
- {
-  "id": "prm2",
-  "prompt": "Describe a challenge you faced at work or university.",
-  "bnPrompt": "কাজে বা পড়াশোনায় একটা চ্যালেঞ্জের কথা বলুন।",
-  "topic": "Interview",
-  "level": "B1",
-  "prepSeconds": 20,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "One challenge I faced was…"
-   },
-   {
-    "en": "What I did was…"
-   },
-   {
-    "en": "In the end…"
-   }
-  ]
- },
- {
-  "id": "prm3",
-  "prompt": "Why should we hire you?",
-  "bnPrompt": "আপনাকে কেন নেব?",
-  "topic": "Interview",
-  "level": "B1",
-  "prepSeconds": 15,
-  "speakSeconds": 45,
-  "usefulPhrases": [
-   {
-    "en": "I'd be a good fit because…"
-   },
-   {
-    "en": "For example…"
-   },
-   {
-    "en": "I'm also…"
-   }
-  ]
- },
- {
-  "id": "prm4",
-  "prompt": "What's one weakness, and what are you doing about it?",
-  "bnPrompt": "একটা দুর্বলতা কী, আর সেটা নিয়ে কী করছেন?",
-  "topic": "Interview",
-  "level": "B1",
-  "prepSeconds": 15,
-  "speakSeconds": 45,
-  "usefulPhrases": [
-   {
-    "en": "One thing I'm working on is…"
-   },
-   {
-    "en": "So I've started…"
-   }
-  ]
- },
- {
-  "id": "prm5",
-  "prompt": "Explain your project to a client who isn't technical.",
-  "bnPrompt": "অপ্রযুক্তিগত একজন ক্লায়েন্টকে প্রজেক্ট বুঝিয়ে বলুন।",
-  "topic": "Client call",
-  "level": "B2",
-  "prepSeconds": 20,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "In simple terms…"
-   },
-   {
-    "en": "It helps you…"
-   },
-   {
-    "en": "For example…"
-   }
-  ]
- },
- {
-  "id": "prm6",
-  "prompt": "A client says your price is too high. Respond.",
-  "bnPrompt": "ক্লায়েন্ট বলছে দাম বেশি। উত্তর দিন।",
-  "topic": "Client call",
-  "level": "B2",
-  "prepSeconds": 15,
-  "speakSeconds": 40,
-  "usefulPhrases": [
-   {
-    "en": "I understand…"
-   },
-   {
-    "en": "The price includes…"
-   },
-   {
-    "en": "What I could do is…"
-   }
-  ]
- },
- {
-  "id": "prm7",
-  "prompt": "Tell the visa officer why you chose this course.",
-  "bnPrompt": "ভিসা অফিসারকে বলুন কেন এই কোর্স বেছে নিলেন।",
-  "topic": "Visa",
-  "level": "B1",
-  "prepSeconds": 15,
-  "speakSeconds": 45,
-  "usefulPhrases": [
-   {
-    "en": "I chose this course because…"
-   },
-   {
-    "en": "It will help me…"
-   },
-   {
-    "en": "After I finish…"
-   }
-  ]
- },
- {
-  "id": "prm8",
-  "prompt": "Explain your plans after you graduate.",
-  "bnPrompt": "পাস করার পর পরিকল্পনা বলুন।",
-  "topic": "Visa",
-  "level": "B1",
-  "prepSeconds": 15,
-  "speakSeconds": 40,
-  "usefulPhrases": [
-   {
-    "en": "After graduating, I plan to…"
-   },
-   {
-    "en": "I'd like to…"
-   }
-  ]
- },
- {
-  "id": "prm9",
-  "prompt": "Calm down an angry customer whose order is late.",
-  "bnPrompt": "দেরি হওয়া অর্ডার নিয়ে রাগী গ্রাহককে শান্ত করুন।",
-  "topic": "Call centre",
-  "level": "B1",
-  "prepSeconds": 15,
-  "speakSeconds": 45,
-  "usefulPhrases": [
-   {
-    "en": "I'm so sorry…"
-   },
-   {
-    "en": "Let me check…"
-   },
-   {
-    "en": "What I can do is…"
-   }
-  ]
- },
- {
-  "id": "prm10",
-  "prompt": "Explain a phone plan to a customer in simple words.",
-  "bnPrompt": "সহজ ভাষায় গ্রাহককে একটা ফোন প্যাকেজ বুঝিয়ে বলুন।",
-  "topic": "Call centre",
-  "level": "B1",
-  "prepSeconds": 20,
-  "speakSeconds": 45,
-  "usefulPhrases": [
-   {
-    "en": "With this plan, you get…"
-   },
-   {
-    "en": "It costs…"
-   },
-   {
-    "en": "It's best for…"
-   }
-  ]
- },
- {
-  "id": "prm11",
-  "prompt": "Open a presentation about your company's year.",
-  "bnPrompt": "কোম্পানির বছর নিয়ে একটা প্রেজেন্টেশন শুরু করুন।",
-  "topic": "Presentation",
-  "level": "B1",
-  "prepSeconds": 30,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "Good morning, everyone."
-   },
-   {
-    "en": "Today I'll cover…"
-   },
-   {
-    "en": "First…"
-   }
-  ]
- },
- {
-  "id": "prm12",
-  "prompt": "Present one chart: what it shows and why it matters.",
-  "bnPrompt": "একটা চার্ট: কী দেখাচ্ছে আর কেন জরুরি।",
-  "topic": "Presentation",
-  "level": "B2",
-  "prepSeconds": 30,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "This chart shows…"
-   },
-   {
-    "en": "As you can see…"
-   },
-   {
-    "en": "This matters because…"
-   }
-  ]
- },
- {
-  "id": "prm13",
-  "prompt": "Describe a person who has influenced you.",
-  "bnPrompt": "এমন একজন মানুষের কথা বলুন যিনি আপনাকে প্রভাবিত করেছেন।",
-  "topic": "IELTS Part 2",
-  "level": "B1",
-  "prepSeconds": 60,
-  "speakSeconds": 120,
-  "usefulPhrases": [
-   {
-    "en": "The person I'd like to talk about is…"
-   },
-   {
-    "en": "I first met…"
-   },
-   {
-    "en": "What I admire is…"
-   }
-  ]
- },
- {
-  "id": "prm14",
-  "prompt": "Describe a festival you enjoy.",
-  "bnPrompt": "আপনার প্রিয় একটা উৎসবের কথা বলুন।",
-  "topic": "IELTS Part 2",
-  "level": "B1",
-  "prepSeconds": 60,
-  "speakSeconds": 120,
-  "usefulPhrases": [
-   {
-    "en": "The festival I'd like to describe is…"
-   },
-   {
-    "en": "People usually…"
-   },
-   {
-    "en": "What I love is…"
-   }
-  ]
- },
- {
-  "id": "prm15",
-  "prompt": "Describe a time you helped someone.",
-  "bnPrompt": "কাউকে সাহায্য করার একটা ঘটনা বলুন।",
-  "topic": "IELTS Part 2",
-  "level": "B1",
-  "prepSeconds": 60,
-  "speakSeconds": 120,
-  "usefulPhrases": [
-   {
-    "en": "It happened when…"
-   },
-   {
-    "en": "I decided to…"
-   },
-   {
-    "en": "I felt…"
-   }
-  ]
- },
- {
-  "id": "prm16",
-  "prompt": "Describe a book or film that changed how you think.",
-  "bnPrompt": "এমন একটা বই বা সিনেমার কথা বলুন যা আপনার ভাবনা বদলেছে।",
-  "topic": "IELTS Part 2",
-  "level": "B2",
-  "prepSeconds": 60,
-  "speakSeconds": 120,
-  "usefulPhrases": [
-   {
-    "en": "I'd like to talk about…"
-   },
-   {
-    "en": "It's about…"
-   },
-   {
-    "en": "It made me realise…"
-   }
-  ]
- },
- {
-  "id": "prm17",
-  "prompt": "Is it better to live in a city or a village? Why?",
-  "bnPrompt": "শহরে থাকা ভালো না গ্রামে? কেন?",
-  "topic": "IELTS Part 3",
-  "level": "B2",
-  "prepSeconds": 15,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "I'd say…"
-   },
-   {
-    "en": "On the one hand…"
-   },
-   {
-    "en": "On the other hand…"
-   }
-  ]
- },
- {
-  "id": "prm18",
-  "prompt": "Should university education be free?",
-  "bnPrompt": "বিশ্ববিদ্যালয়ের পড়াশোনা কি বিনামূল্যে হওয়া উচিত?",
-  "topic": "IELTS Part 3",
-  "level": "B2",
-  "prepSeconds": 15,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "In my opinion…"
-   },
-   {
-    "en": "The main reason is…"
-   },
-   {
-    "en": "However…"
-   }
-  ]
- },
- {
-  "id": "prm19",
-  "prompt": "Explain your symptoms to a doctor.",
-  "bnPrompt": "ডাক্তারকে উপসর্গগুলো বলুন।",
-  "topic": "Health",
-  "level": "A2",
-  "prepSeconds": 15,
-  "speakSeconds": 40,
-  "usefulPhrases": [
-   {
-    "en": "I've had… for…"
-   },
-   {
-    "en": "It gets worse when…"
-   },
-   {
-    "en": "I've taken…"
-   }
-  ]
- },
- {
-  "id": "prm20",
-  "prompt": "Introduce yourself to a new neighbour.",
-  "bnPrompt": "নতুন প্রতিবেশীর কাছে নিজের পরিচয় দিন।",
-  "topic": "Neighbours",
-  "level": "A2",
-  "prepSeconds": 10,
-  "speakSeconds": 30,
-  "usefulPhrases": [
-   {
-    "en": "Hi, I'm…"
-   },
-   {
-    "en": "I've just moved into…"
-   },
-   {
-    "en": "If you need anything…"
-   }
-  ]
- },
- {
-  "id": "prm21",
-  "prompt": "Tell a friend about Pohela Boishakh.",
-  "bnPrompt": "এক বন্ধুকে পহেলা বৈশাখের কথা বলুন।",
-  "topic": "Culture",
-  "level": "B1",
-  "prepSeconds": 20,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "It's our new year…"
-   },
-   {
-    "en": "People wear…"
-   },
-   {
-    "en": "My favourite part is…"
-   }
-  ]
- },
- {
-  "id": "prm22",
-  "prompt": "Describe your daily commute.",
-  "bnPrompt": "প্রতিদিনের যাতায়াতের বর্ণনা দিন।",
-  "topic": "Everyday",
-  "level": "A2",
-  "prepSeconds": 15,
-  "speakSeconds": 45,
-  "usefulPhrases": [
-   {
-    "en": "Every morning, I…"
-   },
-   {
-    "en": "It takes…"
-   },
-   {
-    "en": "The worst part is…"
-   }
-  ]
- },
- {
-  "id": "prm23",
-  "prompt": "Complain politely about a wrong order at a restaurant.",
-  "bnPrompt": "রেস্টুরেন্টে ভুল অর্ডার নিয়ে ভদ্রভাবে অভিযোগ করুন।",
-  "topic": "Everyday",
-  "level": "B1",
-  "prepSeconds": 10,
-  "speakSeconds": 30,
-  "usefulPhrases": [
-   {
-    "en": "Excuse me…"
-   },
-   {
-    "en": "I ordered…, but…"
-   },
-   {
-    "en": "Could you…?"
-   }
-  ]
- },
- {
-  "id": "prm24",
-  "prompt": "Leave a voicemail asking to reschedule an appointment.",
-  "bnPrompt": "সময় বদলানোর জন্য একটা ভয়েসমেইল রেখে দিন।",
-  "topic": "Office",
-  "level": "B1",
-  "prepSeconds": 15,
-  "speakSeconds": 30,
-  "usefulPhrases": [
-   {
-    "en": "Hi, this is…"
-   },
-   {
-    "en": "I'm calling about…"
-   },
-   {
-    "en": "Could we move it to…?"
-   }
-  ]
- },
- {
-  "id": "prm25",
-  "prompt": "Give a short update in a team meeting.",
-  "bnPrompt": "টিম মিটিংয়ে একটা ছোট আপডেট দিন।",
-  "topic": "Office",
-  "level": "A2",
-  "prepSeconds": 15,
-  "speakSeconds": 40,
-  "usefulPhrases": [
-   {
-    "en": "Yesterday I…"
-   },
-   {
-    "en": "Today I'm…"
-   },
-   {
-    "en": "I need help with…"
-   }
-  ]
- },
- {
-  "id": "prm26",
-  "prompt": "Ask your manager for a day off.",
-  "bnPrompt": "ম্যানেজারের কাছে একদিনের ছুটি চান।",
-  "topic": "Office",
-  "level": "B1",
-  "prepSeconds": 10,
-  "speakSeconds": 30,
-  "usefulPhrases": [
-   {
-    "en": "Would it be possible…"
-   },
-   {
-    "en": "I need to…"
-   },
-   {
-    "en": "I'll make sure…"
-   }
-  ]
- },
- {
-  "id": "prx1",
-  "prompt": "Describe your daily routine.",
-  "bnPrompt": "আপনার দৈনন্দিন রুটিন বলুন।",
-  "topic": "Everyday",
-  "level": "A1",
-  "prepSeconds": 15,
-  "speakSeconds": 40,
-  "usefulPhrases": [
-   {
-    "en": "I get up at…"
-   },
-   {
-    "en": "Then I…"
-   },
-   {
-    "en": "In the evening, I…"
-   }
-  ]
- },
- {
-  "id": "prx2",
-  "prompt": "Talk about your family.",
-  "bnPrompt": "আপনার পরিবারের কথা বলুন।",
-  "topic": "Everyday",
-  "level": "A1",
-  "prepSeconds": 15,
-  "speakSeconds": 40,
-  "usefulPhrases": [
-   {
-    "en": "There are…people in my family."
-   },
-   {
-    "en": "My father is…"
-   },
-   {
-    "en": "My sister likes…"
-   }
-  ]
- },
- {
-  "id": "prx3",
-  "prompt": "Describe your favourite food and why you like it.",
-  "bnPrompt": "প্রিয় খাবার আর কেন পছন্দ, বলুন।",
-  "topic": "Everyday",
-  "level": "A2",
-  "prepSeconds": 15,
-  "speakSeconds": 45,
-  "usefulPhrases": [
-   {
-    "en": "My favourite food is…"
-   },
-   {
-    "en": "It tastes…"
-   },
-   {
-    "en": "I usually eat it…"
-   }
-  ]
- },
- {
-  "id": "prx4",
-  "prompt": "Talk about your last holiday.",
-  "bnPrompt": "শেষ ছুটির কথা বলুন।",
-  "topic": "Everyday",
-  "level": "A2",
-  "prepSeconds": 20,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "Last year I went to…"
-   },
-   {
-    "en": "We stayed…"
-   },
-   {
-    "en": "The best part was…"
-   }
-  ]
- },
- {
-  "id": "prx5",
-  "prompt": "Describe your home.",
-  "bnPrompt": "আপনার বাসার বর্ণনা দিন।",
-  "topic": "Everyday",
-  "level": "A2",
-  "prepSeconds": 15,
-  "speakSeconds": 45,
-  "usefulPhrases": [
-   {
-    "en": "I live in a…"
-   },
-   {
-    "en": "There are…rooms."
-   },
-   {
-    "en": "My favourite place is…"
-   }
-  ]
- },
- {
-  "id": "prx6",
-  "prompt": "Order a meal in a restaurant and ask about one dish.",
-  "bnPrompt": "রেস্টুরেন্টে খাবার অর্ডার দিন আর একটা পদ নিয়ে প্রশ্ন করুন।",
-  "topic": "Travel",
-  "level": "A2",
-  "prepSeconds": 10,
-  "speakSeconds": 30,
-  "usefulPhrases": [
-   {
-    "en": "Could I have…?"
-   },
-   {
-    "en": "What's in the…?"
-   },
-   {
-    "en": "Is it spicy?"
-   }
-  ]
- },
- {
-  "id": "prx7",
-  "prompt": "Explain to a doctor how you feel today.",
-  "bnPrompt": "ডাক্তারকে বলুন আজ কেমন লাগছে।",
-  "topic": "Health",
-  "level": "B1",
-  "prepSeconds": 15,
-  "speakSeconds": 40,
-  "usefulPhrases": [
-   {
-    "en": "I've had…since…"
-   },
-   {
-    "en": "It gets worse when…"
-   },
-   {
-    "en": "I've tried…"
-   }
-  ]
- },
- {
-  "id": "prx8",
-  "prompt": "Tell a colleague about a problem with your computer.",
-  "bnPrompt": "সহকর্মীকে কম্পিউটারের সমস্যার কথা বলুন।",
-  "topic": "Office",
-  "level": "B1",
-  "prepSeconds": 10,
-  "speakSeconds": 30,
-  "usefulPhrases": [
-   {
-    "en": "My computer keeps…"
-   },
-   {
-    "en": "I've tried…"
-   },
-   {
-    "en": "Could you…?"
-   }
-  ]
- },
- {
-  "id": "prx9",
-  "prompt": "Describe a person who has influenced you.",
-  "bnPrompt": "এমন একজনের কথা বলুন যিনি আপনাকে প্রভাবিত করেছেন।",
-  "topic": "IELTS Part 2",
-  "level": "B1",
-  "prepSeconds": 60,
-  "speakSeconds": 120,
-  "usefulPhrases": [
-   {
-    "en": "The person I'd like to talk about is…"
-   },
-   {
-    "en": "What I admire most is…"
-   },
-   {
-    "en": "Thanks to them, I…"
-   }
-  ]
- },
- {
-  "id": "prx10",
-  "prompt": "Describe a skill you would like to learn.",
-  "bnPrompt": "যে দক্ষতা শিখতে চান তার কথা বলুন।",
-  "topic": "IELTS Part 2",
-  "level": "B1",
-  "prepSeconds": 60,
-  "speakSeconds": 120,
-  "usefulPhrases": [
-   {
-    "en": "I've always wanted to learn…"
-   },
-   {
-    "en": "The reason is…"
-   },
-   {
-    "en": "I'd probably start by…"
-   }
-  ]
- },
- {
-  "id": "prx11",
-  "prompt": "Leave a voicemail rescheduling a meeting.",
-  "bnPrompt": "মিটিং পেছানোর জন্য একটা ভয়েসমেইল রাখুন।",
-  "topic": "Office",
-  "level": "B1",
-  "prepSeconds": 15,
-  "speakSeconds": 30,
-  "usefulPhrases": [
-   {
-    "en": "Hi, this is…"
-   },
-   {
-    "en": "I'm calling about…"
-   },
-   {
-    "en": "Could we move it to…?"
-   }
-  ]
- },
- {
-  "id": "prx12",
-  "prompt": "Complain politely to a hotel about noise.",
-  "bnPrompt": "হোটেলে আওয়াজ নিয়ে ভদ্রভাবে অভিযোগ করুন।",
-  "topic": "Travel",
-  "level": "B1",
-  "prepSeconds": 15,
-  "speakSeconds": 40,
-  "usefulPhrases": [
-   {
-    "en": "I'm in room…"
-   },
-   {
-    "en": "There's been a lot of noise…"
-   },
-   {
-    "en": "Would it be possible to…?"
-   }
-  ]
- },
- {
-  "id": "prx13",
-  "prompt": "Explain why you want to study abroad.",
-  "bnPrompt": "বিদেশে কেন পড়তে চান, বুঝিয়ে বলুন।",
-  "topic": "Visa",
-  "level": "B2",
-  "prepSeconds": 20,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "I've chosen…because…"
-   },
-   {
-    "en": "The programme offers…"
-   },
-   {
-    "en": "After graduating, I plan to…"
-   }
-  ]
- },
- {
-  "id": "prx14",
-  "prompt": "Describe a time you disagreed with someone at work.",
-  "bnPrompt": "কাজে কারও সাথে মতবিরোধের ঘটনা বলুন।",
-  "topic": "Interview",
-  "level": "B2",
-  "prepSeconds": 20,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "There was a time when…"
-   },
-   {
-    "en": "I explained…"
-   },
-   {
-    "en": "We eventually agreed…"
-   }
-  ]
- },
- {
-  "id": "prx15",
-  "prompt": "Pitch a small business idea in one minute.",
-  "bnPrompt": "এক মিনিটে একটা ছোট ব্যবসার আইডিয়া উপস্থাপন করুন।",
-  "topic": "Business",
-  "level": "B2",
-  "prepSeconds": 30,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "The problem is…"
-   },
-   {
-    "en": "My solution is…"
-   },
-   {
-    "en": "We'd make money by…"
-   }
-  ]
- },
- {
-  "id": "prx16",
-  "prompt": "Give your team an update on a delayed project.",
-  "bnPrompt": "দেরি হওয়া প্রজেক্ট নিয়ে টিমকে আপডেট দিন।",
-  "topic": "Office",
-  "level": "B2",
-  "prepSeconds": 20,
-  "speakSeconds": 45,
-  "usefulPhrases": [
-   {
-    "en": "Here's where we are…"
-   },
-   {
-    "en": "The main delay is…"
-   },
-   {
-    "en": "Our new date is…"
-   }
-  ]
- },
- {
-  "id": "prx17",
-  "prompt": "Describe a place that has changed a lot.",
-  "bnPrompt": "অনেক বদলে যাওয়া একটা জায়গার কথা বলুন।",
-  "topic": "IELTS Part 2",
-  "level": "B2",
-  "prepSeconds": 60,
-  "speakSeconds": 120,
-  "usefulPhrases": [
-   {
-    "en": "The place I'd like to describe is…"
-   },
-   {
-    "en": "It used to be…"
-   },
-   {
-    "en": "Nowadays…"
-   }
-  ]
- },
- {
-  "id": "prx18",
-  "prompt": "Should children learn to code at school?",
-  "bnPrompt": "শিশুদের কি স্কুলে কোডিং শেখা উচিত?",
-  "topic": "IELTS Part 3",
-  "level": "B2",
-  "prepSeconds": 20,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "I'd argue that…"
-   },
-   {
-    "en": "On the other hand…"
-   },
-   {
-    "en": "On balance…"
-   }
-  ]
- },
- {
-  "id": "prx19",
-  "prompt": "Is it better to rent or buy a home?",
-  "bnPrompt": "বাসা ভাড়া নেওয়া ভালো, না কেনা?",
-  "topic": "IELTS Part 3",
-  "level": "B2",
-  "prepSeconds": 20,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "It depends on…"
-   },
-   {
-    "en": "Renting gives…"
-   },
-   {
-    "en": "Buying, however…"
-   }
-  ]
- },
- {
-  "id": "prx20",
-  "prompt": "Negotiate a later deadline with a client.",
-  "bnPrompt": "ক্লায়েন্টের সাথে ডেডলাইন পেছানোর আলোচনা করুন।",
-  "topic": "Client call",
-  "level": "B2",
-  "prepSeconds": 20,
-  "speakSeconds": 45,
-  "usefulPhrases": [
-   {
-    "en": "I wanted to be upfront…"
-   },
-   {
-    "en": "To keep quality, we'd need…"
-   },
-   {
-    "en": "Could we agree on…?"
-   }
-  ]
- },
- {
-  "id": "prx21",
-  "prompt": "Describe the biggest decision you've made.",
-  "bnPrompt": "জীবনের সবচেয়ে বড় সিদ্ধান্তের কথা বলুন।",
-  "topic": "IELTS Part 2",
-  "level": "B2",
-  "prepSeconds": 60,
-  "speakSeconds": 120,
-  "usefulPhrases": [
-   {
-    "en": "The biggest decision I've made was…"
-   },
-   {
-    "en": "I weighed…"
-   },
-   {
-    "en": "Looking back…"
-   }
-  ]
- },
- {
-  "id": "prx22",
-  "prompt": "Explain a complex process from your job to a beginner.",
-  "bnPrompt": "আপনার কাজের একটা জটিল প্রক্রিয়া নবীনকে বুঝিয়ে বলুন।",
-  "topic": "Office",
-  "level": "C1",
-  "prepSeconds": 30,
-  "speakSeconds": 90,
-  "usefulPhrases": [
-   {
-    "en": "Essentially, it works like this…"
-   },
-   {
-    "en": "The key step is…"
-   },
-   {
-    "en": "Think of it as…"
-   }
-  ]
- },
- {
-  "id": "prx23",
-  "prompt": "Should governments tax sugary drinks?",
-  "bnPrompt": "সরকারের কি চিনিযুক্ত পানীয়ে কর বসানো উচিত?",
-  "topic": "IELTS Part 3",
-  "level": "C1",
-  "prepSeconds": 20,
-  "speakSeconds": 75,
-  "usefulPhrases": [
-   {
-    "en": "There's a strong case for…"
-   },
-   {
-    "en": "Critics argue…"
-   },
-   {
-    "en": "A middle ground might be…"
-   }
-  ]
- },
- {
-  "id": "prx24",
-  "prompt": "Persuade your manager to let the team work from home on Fridays.",
-  "bnPrompt": "শুক্রবার বাসা থেকে কাজের জন্য ম্যানেজারকে রাজি করান।",
-  "topic": "Office",
-  "level": "C1",
-  "prepSeconds": 30,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "I'd like to propose…"
-   },
-   {
-    "en": "The data suggests…"
-   },
-   {
-    "en": "We could pilot it for…"
-   }
-  ]
- },
- {
-  "id": "prx25",
-  "prompt": "Respond to a hostile question about your project's cost.",
-  "bnPrompt": "প্রজেক্টের খরচ নিয়ে কড়া প্রশ্নের উত্তর দিন।",
-  "topic": "Presentation",
-  "level": "C1",
-  "prepSeconds": 20,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "That's a fair challenge."
-   },
-   {
-    "en": "The figure reflects…"
-   },
-   {
-    "en": "What it buys us is…"
-   }
-  ]
- },
- {
-  "id": "prx26",
-  "prompt": "Is social media doing more harm than good?",
-  "bnPrompt": "সোশ্যাল মিডিয়া কি উপকারের চেয়ে ক্ষতি বেশি করছে?",
-  "topic": "IELTS Part 3",
-  "level": "C1",
-  "prepSeconds": 20,
-  "speakSeconds": 75,
-  "usefulPhrases": [
-   {
-    "en": "It's a double-edged sword…"
-   },
-   {
-    "en": "Arguably…"
-   },
-   {
-    "en": "Ultimately…"
-   }
-  ]
- },
- {
-  "id": "prx27",
-  "prompt": "Describe a book or film that changed your view of something.",
-  "bnPrompt": "এমন বই বা সিনেমার কথা বলুন যা কোনো বিষয়ে আপনার দৃষ্টিভঙ্গি বদলেছে।",
-  "topic": "IELTS Part 2",
-  "level": "C1",
-  "prepSeconds": 60,
-  "speakSeconds": 120,
-  "usefulPhrases": [
-   {
-    "en": "What struck me most was…"
-   },
-   {
-    "en": "Before, I'd assumed…"
-   },
-   {
-    "en": "Since then…"
-   }
-  ]
- },
- {
-  "id": "prx28",
-  "prompt": "Give feedback to a team member who missed a deadline.",
-  "bnPrompt": "ডেডলাইন মিস করা সহকর্মীকে মতামত দিন।",
-  "topic": "Office",
-  "level": "C1",
-  "prepSeconds": 20,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "I wanted to talk about…"
-   },
-   {
-    "en": "The impact was…"
-   },
-   {
-    "en": "What support do you need…?"
-   }
-  ]
- },
- {
-  "id": "prx29",
-  "prompt": "Explain why you deserve a promotion.",
-  "bnPrompt": "কেন পদোন্নতির যোগ্য, বুঝিয়ে বলুন।",
-  "topic": "Interview",
-  "level": "C1",
-  "prepSeconds": 30,
-  "speakSeconds": 75,
-  "usefulPhrases": [
-   {
-    "en": "Over the past year, I've…"
-   },
-   {
-    "en": "This delivered…"
-   },
-   {
-    "en": "I'm ready to…"
-   }
-  ]
- },
- {
-  "id": "prx30",
-  "prompt": "Discuss whether economic growth and the environment can coexist.",
-  "bnPrompt": "অর্থনৈতিক প্রবৃদ্ধি আর পরিবেশ কি সহাবস্থান করতে পারে, আলোচনা করুন।",
-  "topic": "IELTS Part 3",
-  "level": "C1",
-  "prepSeconds": 30,
-  "speakSeconds": 90,
-  "usefulPhrases": [
-   {
-    "en": "It's a false dichotomy…"
-   },
-   {
-    "en": "Take, for example…"
-   },
-   {
-    "en": "The challenge lies in…"
-   }
-  ]
- },
- {
-  "id": "prx31",
-  "prompt": "Announce a difficult change to your team.",
-  "bnPrompt": "টিমকে একটা কঠিন পরিবর্তনের ঘোষণা দিন।",
-  "topic": "Office",
-  "level": "C1",
-  "prepSeconds": 30,
-  "speakSeconds": 75,
-  "usefulPhrases": [
-   {
-    "en": "I want to be transparent…"
-   },
-   {
-    "en": "This means…"
-   },
-   {
-    "en": "What won't change is…"
-   }
-  ]
- },
- {
-  "id": "prx32",
-  "prompt": "Defend an unpopular opinion you hold.",
-  "bnPrompt": "আপনার একটা অজনপ্রিয় মতের পক্ষে যুক্তি দিন।",
-  "topic": "Debate",
-  "level": "C2",
-  "prepSeconds": 30,
-  "speakSeconds": 90,
-  "usefulPhrases": [
-   {
-    "en": "I realise this may be unpopular, but…"
-   },
-   {
-    "en": "The evidence suggests…"
-   },
-   {
-    "en": "I'd invite you to consider…"
-   }
-  ]
- },
- {
-  "id": "prx33",
-  "prompt": "Is it ever right to break the law?",
-  "bnPrompt": "আইন ভাঙা কি কখনো ন্যায্য?",
-  "topic": "Debate",
-  "level": "C2",
-  "prepSeconds": 30,
-  "speakSeconds": 90,
-  "usefulPhrases": [
-   {
-    "en": "It depends on what we mean by…"
-   },
-   {
-    "en": "History offers…"
-   },
-   {
-    "en": "That said…"
-   }
-  ]
- },
- {
-  "id": "prx34",
-  "prompt": "Deliver a short toast at a colleague's farewell.",
-  "bnPrompt": "সহকর্মীর বিদায়ে ছোট একটা অভিনন্দন বক্তৃতা দিন।",
-  "topic": "Office",
-  "level": "C2",
-  "prepSeconds": 30,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "It's a bittersweet moment…"
-   },
-   {
-    "en": "What I'll remember most…"
-   },
-   {
-    "en": "Please raise your glasses…"
-   }
-  ]
- },
- {
-  "id": "prx35",
-  "prompt": "Explain a mistake you made and what it taught you.",
-  "bnPrompt": "আপনার একটা ভুল আর তা থেকে শিক্ষার কথা বলুন।",
-  "topic": "Interview",
-  "level": "C2",
-  "prepSeconds": 30,
-  "speakSeconds": 75,
-  "usefulPhrases": [
-   {
-    "en": "With hindsight…"
-   },
-   {
-    "en": "The lesson I took was…"
-   },
-   {
-    "en": "Since then, I…"
-   }
-  ]
- },
- {
-  "id": "prx36",
-  "prompt": "Should artificial intelligence be allowed to make medical decisions?",
-  "bnPrompt": "কৃত্রিম বুদ্ধিমত্তাকে কি চিকিৎসার সিদ্ধান্ত নিতে দেওয়া উচিত?",
-  "topic": "IELTS Part 3",
-  "level": "C2",
-  "prepSeconds": 30,
-  "speakSeconds": 90,
-  "usefulPhrases": [
-   {
-    "en": "The question is not whether…but…"
-   },
-   {
-    "en": "Accountability…"
-   },
-   {
-    "en": "Ultimately…"
-   }
-  ]
- },
- {
-  "id": "prx37",
-  "prompt": "Persuade investors to back your social enterprise.",
-  "bnPrompt": "আপনার সামাজিক উদ্যোগে বিনিয়োগে বিনিয়োগকারীদের রাজি করান।",
-  "topic": "Business",
-  "level": "C2",
-  "prepSeconds": 30,
-  "speakSeconds": 90,
-  "usefulPhrases": [
-   {
-    "en": "The problem we solve is…"
-   },
-   {
-    "en": "Our traction…"
-   },
-   {
-    "en": "Your investment would…"
-   }
-  ]
- },
- {
-  "id": "prx38",
-  "prompt": "Summarise both sides of a debate fairly, then give your view.",
-  "bnPrompt": "একটা বিতর্কের দুই দিক নিরপেক্ষভাবে বলে নিজের মত দিন।",
-  "topic": "Debate",
-  "level": "C2",
-  "prepSeconds": 30,
-  "speakSeconds": 90,
-  "usefulPhrases": [
-   {
-    "en": "Proponents argue…"
-   },
-   {
-    "en": "Opponents counter…"
-   },
-   {
-    "en": "Having weighed both, I…"
-   }
-  ]
- },
- {
-  "id": "prx39",
-  "prompt": "Respond to criticism of your work in a public forum.",
-  "bnPrompt": "জনসমক্ষে আপনার কাজের সমালোচনার জবাব দিন।",
-  "topic": "Presentation",
-  "level": "C2",
-  "prepSeconds": 20,
-  "speakSeconds": 60,
-  "usefulPhrases": [
-   {
-    "en": "I appreciate the challenge…"
-   },
-   {
-    "en": "Where I'd push back is…"
-   },
-   {
-    "en": "What I'll take away is…"
-   }
-  ]
- },
- {
-  "id": "prx40",
-  "prompt": "Is globalisation eroding national cultures?",
-  "bnPrompt": "বিশ্বায়ন কি জাতীয় সংস্কৃতিকে ক্ষয় করছে?",
-  "topic": "IELTS Part 3",
-  "level": "C2",
-  "prepSeconds": 30,
-  "speakSeconds": 90,
-  "usefulPhrases": [
-   {
-    "en": "To some extent…"
-   },
-   {
-    "en": "Yet cultures have always…"
-   },
-   {
-    "en": "Perhaps the real risk is…"
-   }
-  ]
- }
+  {
+    "id": "pr1",
+    "prompt": "Tell me about your biggest strength, with one example.",
+    "bnPrompt": "আপনার সবচেয়ে বড় গুণ কী? একটা উদাহরণ দিন।",
+    "topic": "Interview",
+    "level": "B1",
+    "prepSeconds": 15,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "One thing I'm good at is…"
+      },
+      {
+        "en": "For example, last year…"
+      },
+      {
+        "en": "Because of that…",
+        "bn": "এর ফলে…"
+      }
+    ]
+  },
+  {
+    "id": "pr2",
+    "prompt": "Describe a place in your city you like to visit.",
+    "bnPrompt": "আপনার শহরের একটি প্রিয় জায়গার কথা বলুন।",
+    "topic": "IELTS Part 2",
+    "level": "B1",
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "The place I'd like to talk about is…"
+      },
+      {
+        "en": "What I love about it is…"
+      },
+      {
+        "en": "The last time I went…"
+      }
+    ]
+  },
+  {
+    "id": "pr3",
+    "prompt": "Explain to a client why the project needs two more days.",
+    "bnPrompt": "ক্লায়েন্টকে বুঝিয়ে বলুন কেন আরও দুই দিন লাগবে।",
+    "topic": "Client call",
+    "level": "B2",
+    "prepSeconds": 20,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "en": "I wanted to give you a quick update…"
+      },
+      {
+        "en": "To get it right, I need…"
+      },
+      {
+        "en": "You'll have it by…"
+      }
+    ]
+  },
+  {
+    "id": "pr4",
+    "prompt": "Introduce yourself to a new team at work.",
+    "bnPrompt": "নতুন টিমের কাছে নিজের পরিচয় দিন।",
+    "topic": "Office",
+    "level": "A2",
+    "prepSeconds": 15,
+    "speakSeconds": 40,
+    "usefulPhrases": [
+      {
+        "en": "Hi everyone, I'm…"
+      },
+      {
+        "en": "I'll be working on…"
+      },
+      {
+        "en": "Feel free to…"
+      }
+    ]
+  },
+  {
+    "id": "prm1",
+    "prompt": "Tell me about yourself in one minute.",
+    "bnPrompt": "এক মিনিটে নিজের সম্পর্কে বলুন।",
+    "topic": "Interview",
+    "level": "A2",
+    "prepSeconds": 15,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "I'm… and I'm from…"
+      },
+      {
+        "en": "Right now I…"
+      },
+      {
+        "en": "In the future, I'd like to…"
+      }
+    ]
+  },
+  {
+    "id": "prm2",
+    "prompt": "Describe a challenge you faced at work or university.",
+    "bnPrompt": "কাজে বা পড়াশোনায় একটা চ্যালেঞ্জের কথা বলুন।",
+    "topic": "Interview",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "One challenge I faced was…"
+      },
+      {
+        "en": "What I did was…"
+      },
+      {
+        "en": "In the end…"
+      }
+    ]
+  },
+  {
+    "id": "prm3",
+    "prompt": "Why should we hire you?",
+    "bnPrompt": "আপনাকে কেন নেব?",
+    "topic": "Interview",
+    "level": "B1",
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "en": "I'd be a good fit because…"
+      },
+      {
+        "en": "For example…"
+      },
+      {
+        "en": "I'm also…"
+      }
+    ]
+  },
+  {
+    "id": "prm4",
+    "prompt": "What's one weakness, and what are you doing about it?",
+    "bnPrompt": "একটা দুর্বলতা কী, আর সেটা নিয়ে কী করছেন?",
+    "topic": "Interview",
+    "level": "B1",
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "en": "One thing I'm working on is…"
+      },
+      {
+        "en": "So I've started…"
+      }
+    ]
+  },
+  {
+    "id": "prm5",
+    "prompt": "Explain your project to a client who isn't technical.",
+    "bnPrompt": "অপ্রযুক্তিগত একজন ক্লায়েন্টকে প্রজেক্ট বুঝিয়ে বলুন।",
+    "topic": "Client call",
+    "level": "B2",
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "In simple terms…"
+      },
+      {
+        "en": "It helps you…"
+      },
+      {
+        "en": "For example…"
+      }
+    ]
+  },
+  {
+    "id": "prm6",
+    "prompt": "A client says your price is too high. Respond.",
+    "bnPrompt": "ক্লায়েন্ট বলছে দাম বেশি। উত্তর দিন।",
+    "topic": "Client call",
+    "level": "B2",
+    "prepSeconds": 15,
+    "speakSeconds": 40,
+    "usefulPhrases": [
+      {
+        "en": "I understand…"
+      },
+      {
+        "en": "The price includes…"
+      },
+      {
+        "en": "What I could do is…"
+      }
+    ]
+  },
+  {
+    "id": "prm7",
+    "prompt": "Tell the visa officer why you chose this course.",
+    "bnPrompt": "ভিসা অফিসারকে বলুন কেন এই কোর্স বেছে নিলেন।",
+    "topic": "Visa",
+    "level": "B1",
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "en": "I chose this course because…"
+      },
+      {
+        "en": "It will help me…"
+      },
+      {
+        "en": "After I finish…"
+      }
+    ]
+  },
+  {
+    "id": "prm8",
+    "prompt": "Explain your plans after you graduate.",
+    "bnPrompt": "পাস করার পর পরিকল্পনা বলুন।",
+    "topic": "Visa",
+    "level": "B1",
+    "prepSeconds": 15,
+    "speakSeconds": 40,
+    "usefulPhrases": [
+      {
+        "en": "After graduating, I plan to…"
+      },
+      {
+        "en": "I'd like to…"
+      }
+    ]
+  },
+  {
+    "id": "prm9",
+    "prompt": "Calm down an angry customer whose order is late.",
+    "bnPrompt": "দেরি হওয়া অর্ডার নিয়ে রাগী গ্রাহককে শান্ত করুন।",
+    "topic": "Call centre",
+    "level": "B1",
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "en": "I'm so sorry…"
+      },
+      {
+        "en": "Let me check…"
+      },
+      {
+        "en": "What I can do is…"
+      }
+    ]
+  },
+  {
+    "id": "prm10",
+    "prompt": "Explain a phone plan to a customer in simple words.",
+    "bnPrompt": "সহজ ভাষায় গ্রাহককে একটা ফোন প্যাকেজ বুঝিয়ে বলুন।",
+    "topic": "Call centre",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "en": "With this plan, you get…"
+      },
+      {
+        "en": "It costs…"
+      },
+      {
+        "en": "It's best for…"
+      }
+    ]
+  },
+  {
+    "id": "prm11",
+    "prompt": "Open a presentation about your company's year.",
+    "bnPrompt": "কোম্পানির বছর নিয়ে একটা প্রেজেন্টেশন শুরু করুন।",
+    "topic": "Presentation",
+    "level": "B1",
+    "prepSeconds": 30,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "Good morning, everyone."
+      },
+      {
+        "en": "Today I'll cover…"
+      },
+      {
+        "en": "First…"
+      }
+    ]
+  },
+  {
+    "id": "prm12",
+    "prompt": "Present one chart: what it shows and why it matters.",
+    "bnPrompt": "একটা চার্ট: কী দেখাচ্ছে আর কেন জরুরি।",
+    "topic": "Presentation",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "This chart shows…"
+      },
+      {
+        "en": "As you can see…"
+      },
+      {
+        "en": "This matters because…"
+      }
+    ]
+  },
+  {
+    "id": "prm13",
+    "prompt": "Describe a person who has influenced you.",
+    "bnPrompt": "এমন একজন মানুষের কথা বলুন যিনি আপনাকে প্রভাবিত করেছেন।",
+    "topic": "IELTS Part 2",
+    "level": "B1",
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "The person I'd like to talk about is…"
+      },
+      {
+        "en": "I first met…"
+      },
+      {
+        "en": "What I admire is…"
+      }
+    ]
+  },
+  {
+    "id": "prm14",
+    "prompt": "Describe a festival you enjoy.",
+    "bnPrompt": "আপনার প্রিয় একটা উৎসবের কথা বলুন।",
+    "topic": "IELTS Part 2",
+    "level": "B1",
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "The festival I'd like to describe is…"
+      },
+      {
+        "en": "People usually…"
+      },
+      {
+        "en": "What I love is…"
+      }
+    ]
+  },
+  {
+    "id": "prm15",
+    "prompt": "Describe a time you helped someone.",
+    "bnPrompt": "কাউকে সাহায্য করার একটা ঘটনা বলুন।",
+    "topic": "IELTS Part 2",
+    "level": "B1",
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "It happened when…"
+      },
+      {
+        "en": "I decided to…"
+      },
+      {
+        "en": "I felt…"
+      }
+    ]
+  },
+  {
+    "id": "prm16",
+    "prompt": "Describe a book or film that changed how you think.",
+    "bnPrompt": "এমন একটা বই বা সিনেমার কথা বলুন যা আপনার ভাবনা বদলেছে।",
+    "topic": "IELTS Part 2",
+    "level": "B2",
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "I'd like to talk about…"
+      },
+      {
+        "en": "It's about…"
+      },
+      {
+        "en": "It made me realise…"
+      }
+    ]
+  },
+  {
+    "id": "prm17",
+    "prompt": "Is it better to live in a city or a village? Why?",
+    "bnPrompt": "শহরে থাকা ভালো না গ্রামে? কেন?",
+    "topic": "IELTS Part 3",
+    "level": "B2",
+    "prepSeconds": 15,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "I'd say…"
+      },
+      {
+        "en": "On the one hand…"
+      },
+      {
+        "en": "On the other hand…"
+      }
+    ]
+  },
+  {
+    "id": "prm18",
+    "prompt": "Should university education be free?",
+    "bnPrompt": "বিশ্ববিদ্যালয়ের পড়াশোনা কি বিনামূল্যে হওয়া উচিত?",
+    "topic": "IELTS Part 3",
+    "level": "B2",
+    "prepSeconds": 15,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "In my opinion…"
+      },
+      {
+        "en": "The main reason is…"
+      },
+      {
+        "en": "However…"
+      }
+    ]
+  },
+  {
+    "id": "prm19",
+    "prompt": "Explain your symptoms to a doctor.",
+    "bnPrompt": "ডাক্তারকে উপসর্গগুলো বলুন।",
+    "topic": "Health",
+    "level": "A2",
+    "prepSeconds": 15,
+    "speakSeconds": 40,
+    "usefulPhrases": [
+      {
+        "en": "I've had… for…"
+      },
+      {
+        "en": "It gets worse when…"
+      },
+      {
+        "en": "I've taken…"
+      }
+    ]
+  },
+  {
+    "id": "prm20",
+    "prompt": "Introduce yourself to a new neighbour.",
+    "bnPrompt": "নতুন প্রতিবেশীর কাছে নিজের পরিচয় দিন।",
+    "topic": "Neighbours",
+    "level": "A2",
+    "prepSeconds": 10,
+    "speakSeconds": 30,
+    "usefulPhrases": [
+      {
+        "en": "Hi, I'm…"
+      },
+      {
+        "en": "I've just moved into…"
+      },
+      {
+        "en": "If you need anything…"
+      }
+    ]
+  },
+  {
+    "id": "prm21",
+    "prompt": "Tell a friend about Pohela Boishakh.",
+    "bnPrompt": "এক বন্ধুকে পহেলা বৈশাখের কথা বলুন।",
+    "topic": "Culture",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "It's our new year…"
+      },
+      {
+        "en": "People wear…"
+      },
+      {
+        "en": "My favourite part is…"
+      }
+    ]
+  },
+  {
+    "id": "prm22",
+    "prompt": "Describe your daily commute.",
+    "bnPrompt": "প্রতিদিনের যাতায়াতের বর্ণনা দিন।",
+    "topic": "Everyday",
+    "level": "A2",
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "en": "Every morning, I…"
+      },
+      {
+        "en": "It takes…"
+      },
+      {
+        "en": "The worst part is…"
+      }
+    ]
+  },
+  {
+    "id": "prm23",
+    "prompt": "Complain politely about a wrong order at a restaurant.",
+    "bnPrompt": "রেস্টুরেন্টে ভুল অর্ডার নিয়ে ভদ্রভাবে অভিযোগ করুন।",
+    "topic": "Everyday",
+    "level": "B1",
+    "prepSeconds": 10,
+    "speakSeconds": 30,
+    "usefulPhrases": [
+      {
+        "en": "Excuse me…"
+      },
+      {
+        "en": "I ordered…, but…"
+      },
+      {
+        "en": "Could you…?"
+      }
+    ]
+  },
+  {
+    "id": "prm24",
+    "prompt": "Leave a voicemail asking to reschedule an appointment.",
+    "bnPrompt": "সময় বদলানোর জন্য একটা ভয়েসমেইল রেখে দিন।",
+    "topic": "Office",
+    "level": "B1",
+    "prepSeconds": 15,
+    "speakSeconds": 30,
+    "usefulPhrases": [
+      {
+        "en": "Hi, this is…"
+      },
+      {
+        "en": "I'm calling about…"
+      },
+      {
+        "en": "Could we move it to…?"
+      }
+    ]
+  },
+  {
+    "id": "prm25",
+    "prompt": "Give a short update in a team meeting.",
+    "bnPrompt": "টিম মিটিংয়ে একটা ছোট আপডেট দিন।",
+    "topic": "Office",
+    "level": "A2",
+    "prepSeconds": 15,
+    "speakSeconds": 40,
+    "usefulPhrases": [
+      {
+        "en": "Yesterday I…"
+      },
+      {
+        "en": "Today I'm…"
+      },
+      {
+        "en": "I need help with…"
+      }
+    ]
+  },
+  {
+    "id": "prm26",
+    "prompt": "Ask your manager for a day off.",
+    "bnPrompt": "ম্যানেজারের কাছে একদিনের ছুটি চান।",
+    "topic": "Office",
+    "level": "B1",
+    "prepSeconds": 10,
+    "speakSeconds": 30,
+    "usefulPhrases": [
+      {
+        "en": "Would it be possible…"
+      },
+      {
+        "en": "I need to…"
+      },
+      {
+        "en": "I'll make sure…"
+      }
+    ]
+  },
+  {
+    "id": "prx1",
+    "prompt": "Describe your daily routine.",
+    "bnPrompt": "আপনার দৈনন্দিন রুটিন বলুন।",
+    "topic": "Everyday",
+    "level": "A1",
+    "prepSeconds": 15,
+    "speakSeconds": 40,
+    "usefulPhrases": [
+      {
+        "en": "I get up at…"
+      },
+      {
+        "en": "Then I…"
+      },
+      {
+        "en": "In the evening, I…"
+      }
+    ]
+  },
+  {
+    "id": "prx2",
+    "prompt": "Talk about your family.",
+    "bnPrompt": "আপনার পরিবারের কথা বলুন।",
+    "topic": "Everyday",
+    "level": "A1",
+    "prepSeconds": 15,
+    "speakSeconds": 40,
+    "usefulPhrases": [
+      {
+        "en": "There are…people in my family."
+      },
+      {
+        "en": "My father is…"
+      },
+      {
+        "en": "My sister likes…"
+      }
+    ]
+  },
+  {
+    "id": "prx3",
+    "prompt": "Describe your favourite food and why you like it.",
+    "bnPrompt": "প্রিয় খাবার আর কেন পছন্দ, বলুন।",
+    "topic": "Everyday",
+    "level": "A2",
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "en": "My favourite food is…"
+      },
+      {
+        "en": "It tastes…"
+      },
+      {
+        "en": "I usually eat it…"
+      }
+    ]
+  },
+  {
+    "id": "prx4",
+    "prompt": "Talk about your last holiday.",
+    "bnPrompt": "শেষ ছুটির কথা বলুন।",
+    "topic": "Everyday",
+    "level": "A2",
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "Last year I went to…"
+      },
+      {
+        "en": "We stayed…"
+      },
+      {
+        "en": "The best part was…"
+      }
+    ]
+  },
+  {
+    "id": "prx5",
+    "prompt": "Describe your home.",
+    "bnPrompt": "আপনার বাসার বর্ণনা দিন।",
+    "topic": "Everyday",
+    "level": "A2",
+    "prepSeconds": 15,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "en": "I live in a…"
+      },
+      {
+        "en": "There are…rooms."
+      },
+      {
+        "en": "My favourite place is…"
+      }
+    ]
+  },
+  {
+    "id": "prx6",
+    "prompt": "Order a meal in a restaurant and ask about one dish.",
+    "bnPrompt": "রেস্টুরেন্টে খাবার অর্ডার দিন আর একটা পদ নিয়ে প্রশ্ন করুন।",
+    "topic": "Travel",
+    "level": "A2",
+    "prepSeconds": 10,
+    "speakSeconds": 30,
+    "usefulPhrases": [
+      {
+        "en": "Could I have…?"
+      },
+      {
+        "en": "What's in the…?"
+      },
+      {
+        "en": "Is it spicy?"
+      }
+    ]
+  },
+  {
+    "id": "prx7",
+    "prompt": "Explain to a doctor how you feel today.",
+    "bnPrompt": "ডাক্তারকে বলুন আজ কেমন লাগছে।",
+    "topic": "Health",
+    "level": "B1",
+    "prepSeconds": 15,
+    "speakSeconds": 40,
+    "usefulPhrases": [
+      {
+        "en": "I've had…since…"
+      },
+      {
+        "en": "It gets worse when…"
+      },
+      {
+        "en": "I've tried…"
+      }
+    ]
+  },
+  {
+    "id": "prx8",
+    "prompt": "Tell a colleague about a problem with your computer.",
+    "bnPrompt": "সহকর্মীকে কম্পিউটারের সমস্যার কথা বলুন।",
+    "topic": "Office",
+    "level": "B1",
+    "prepSeconds": 10,
+    "speakSeconds": 30,
+    "usefulPhrases": [
+      {
+        "en": "My computer keeps…"
+      },
+      {
+        "en": "I've tried…"
+      },
+      {
+        "en": "Could you…?"
+      }
+    ]
+  },
+  {
+    "id": "prx9",
+    "prompt": "Describe a person who has influenced you.",
+    "bnPrompt": "এমন একজনের কথা বলুন যিনি আপনাকে প্রভাবিত করেছেন।",
+    "topic": "IELTS Part 2",
+    "level": "B1",
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "The person I'd like to talk about is…"
+      },
+      {
+        "en": "What I admire most is…"
+      },
+      {
+        "en": "Thanks to them, I…"
+      }
+    ]
+  },
+  {
+    "id": "prx10",
+    "prompt": "Describe a skill you would like to learn.",
+    "bnPrompt": "যে দক্ষতা শিখতে চান তার কথা বলুন।",
+    "topic": "IELTS Part 2",
+    "level": "B1",
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "I've always wanted to learn…"
+      },
+      {
+        "en": "The reason is…"
+      },
+      {
+        "en": "I'd probably start by…"
+      }
+    ]
+  },
+  {
+    "id": "prx11",
+    "prompt": "Leave a voicemail rescheduling a meeting.",
+    "bnPrompt": "মিটিং পেছানোর জন্য একটা ভয়েসমেইল রাখুন।",
+    "topic": "Office",
+    "level": "B1",
+    "prepSeconds": 15,
+    "speakSeconds": 30,
+    "usefulPhrases": [
+      {
+        "en": "Hi, this is…"
+      },
+      {
+        "en": "I'm calling about…"
+      },
+      {
+        "en": "Could we move it to…?"
+      }
+    ]
+  },
+  {
+    "id": "prx12",
+    "prompt": "Complain politely to a hotel about noise.",
+    "bnPrompt": "হোটেলে আওয়াজ নিয়ে ভদ্রভাবে অভিযোগ করুন।",
+    "topic": "Travel",
+    "level": "B1",
+    "prepSeconds": 15,
+    "speakSeconds": 40,
+    "usefulPhrases": [
+      {
+        "en": "I'm in room…"
+      },
+      {
+        "en": "There's been a lot of noise…"
+      },
+      {
+        "en": "Would it be possible to…?"
+      }
+    ]
+  },
+  {
+    "id": "prx13",
+    "prompt": "Explain why you want to study abroad.",
+    "bnPrompt": "বিদেশে কেন পড়তে চান, বুঝিয়ে বলুন।",
+    "topic": "Visa",
+    "level": "B2",
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "I've chosen…because…"
+      },
+      {
+        "en": "The programme offers…"
+      },
+      {
+        "en": "After graduating, I plan to…"
+      }
+    ]
+  },
+  {
+    "id": "prx14",
+    "prompt": "Describe a time you disagreed with someone at work.",
+    "bnPrompt": "কাজে কারও সাথে মতবিরোধের ঘটনা বলুন।",
+    "topic": "Interview",
+    "level": "B2",
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "There was a time when…"
+      },
+      {
+        "en": "I explained…"
+      },
+      {
+        "en": "We eventually agreed…"
+      }
+    ]
+  },
+  {
+    "id": "prx15",
+    "prompt": "Pitch a small business idea in one minute.",
+    "bnPrompt": "এক মিনিটে একটা ছোট ব্যবসার আইডিয়া উপস্থাপন করুন।",
+    "topic": "Business",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "The problem is…"
+      },
+      {
+        "en": "My solution is…"
+      },
+      {
+        "en": "We'd make money by…"
+      }
+    ]
+  },
+  {
+    "id": "prx16",
+    "prompt": "Give your team an update on a delayed project.",
+    "bnPrompt": "দেরি হওয়া প্রজেক্ট নিয়ে টিমকে আপডেট দিন।",
+    "topic": "Office",
+    "level": "B2",
+    "prepSeconds": 20,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "en": "Here's where we are…"
+      },
+      {
+        "en": "The main delay is…"
+      },
+      {
+        "en": "Our new date is…"
+      }
+    ]
+  },
+  {
+    "id": "prx17",
+    "prompt": "Describe a place that has changed a lot.",
+    "bnPrompt": "অনেক বদলে যাওয়া একটা জায়গার কথা বলুন।",
+    "topic": "IELTS Part 2",
+    "level": "B2",
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "The place I'd like to describe is…"
+      },
+      {
+        "en": "It used to be…"
+      },
+      {
+        "en": "Nowadays…"
+      }
+    ]
+  },
+  {
+    "id": "prx18",
+    "prompt": "Should children learn to code at school?",
+    "bnPrompt": "শিশুদের কি স্কুলে কোডিং শেখা উচিত?",
+    "topic": "IELTS Part 3",
+    "level": "B2",
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "I'd argue that…"
+      },
+      {
+        "en": "On the other hand…"
+      },
+      {
+        "en": "On balance…"
+      }
+    ]
+  },
+  {
+    "id": "prx19",
+    "prompt": "Is it better to rent or buy a home?",
+    "bnPrompt": "বাসা ভাড়া নেওয়া ভালো, না কেনা?",
+    "topic": "IELTS Part 3",
+    "level": "B2",
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "It depends on…"
+      },
+      {
+        "en": "Renting gives…"
+      },
+      {
+        "en": "Buying, however…"
+      }
+    ]
+  },
+  {
+    "id": "prx20",
+    "prompt": "Negotiate a later deadline with a client.",
+    "bnPrompt": "ক্লায়েন্টের সাথে ডেডলাইন পেছানোর আলোচনা করুন।",
+    "topic": "Client call",
+    "level": "B2",
+    "prepSeconds": 20,
+    "speakSeconds": 45,
+    "usefulPhrases": [
+      {
+        "en": "I wanted to be upfront…"
+      },
+      {
+        "en": "To keep quality, we'd need…"
+      },
+      {
+        "en": "Could we agree on…?"
+      }
+    ]
+  },
+  {
+    "id": "prx21",
+    "prompt": "Describe the biggest decision you've made.",
+    "bnPrompt": "জীবনের সবচেয়ে বড় সিদ্ধান্তের কথা বলুন।",
+    "topic": "IELTS Part 2",
+    "level": "B2",
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "The biggest decision I've made was…"
+      },
+      {
+        "en": "I weighed…"
+      },
+      {
+        "en": "Looking back…"
+      }
+    ]
+  },
+  {
+    "id": "prx22",
+    "prompt": "Explain a complex process from your job to a beginner.",
+    "bnPrompt": "আপনার কাজের একটা জটিল প্রক্রিয়া নবীনকে বুঝিয়ে বলুন।",
+    "topic": "Office",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "Essentially, it works like this…"
+      },
+      {
+        "en": "The key step is…"
+      },
+      {
+        "en": "Think of it as…"
+      }
+    ]
+  },
+  {
+    "id": "prx23",
+    "prompt": "Should governments tax sugary drinks?",
+    "bnPrompt": "সরকারের কি চিনিযুক্ত পানীয়ে কর বসানো উচিত?",
+    "topic": "IELTS Part 3",
+    "level": "C1",
+    "prepSeconds": 20,
+    "speakSeconds": 75,
+    "usefulPhrases": [
+      {
+        "en": "There's a strong case for…"
+      },
+      {
+        "en": "Critics argue…"
+      },
+      {
+        "en": "A middle ground might be…"
+      }
+    ]
+  },
+  {
+    "id": "prx24",
+    "prompt": "Persuade your manager to let the team work from home on Fridays.",
+    "bnPrompt": "শুক্রবার বাসা থেকে কাজের জন্য ম্যানেজারকে রাজি করান।",
+    "topic": "Office",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "I'd like to propose…"
+      },
+      {
+        "en": "The data suggests…"
+      },
+      {
+        "en": "We could pilot it for…"
+      }
+    ]
+  },
+  {
+    "id": "prx25",
+    "prompt": "Respond to a hostile question about your project's cost.",
+    "bnPrompt": "প্রজেক্টের খরচ নিয়ে কড়া প্রশ্নের উত্তর দিন।",
+    "topic": "Presentation",
+    "level": "C1",
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "That's a fair challenge."
+      },
+      {
+        "en": "The figure reflects…"
+      },
+      {
+        "en": "What it buys us is…"
+      }
+    ]
+  },
+  {
+    "id": "prx26",
+    "prompt": "Is social media doing more harm than good?",
+    "bnPrompt": "সোশ্যাল মিডিয়া কি উপকারের চেয়ে ক্ষতি বেশি করছে?",
+    "topic": "IELTS Part 3",
+    "level": "C1",
+    "prepSeconds": 20,
+    "speakSeconds": 75,
+    "usefulPhrases": [
+      {
+        "en": "It's a double-edged sword…"
+      },
+      {
+        "en": "Arguably…"
+      },
+      {
+        "en": "Ultimately…"
+      }
+    ]
+  },
+  {
+    "id": "prx27",
+    "prompt": "Describe a book or film that changed your view of something.",
+    "bnPrompt": "এমন বই বা সিনেমার কথা বলুন যা কোনো বিষয়ে আপনার দৃষ্টিভঙ্গি বদলেছে।",
+    "topic": "IELTS Part 2",
+    "level": "C1",
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "What struck me most was…"
+      },
+      {
+        "en": "Before, I'd assumed…"
+      },
+      {
+        "en": "Since then…"
+      }
+    ]
+  },
+  {
+    "id": "prx28",
+    "prompt": "Give feedback to a team member who missed a deadline.",
+    "bnPrompt": "ডেডলাইন মিস করা সহকর্মীকে মতামত দিন।",
+    "topic": "Office",
+    "level": "C1",
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "I wanted to talk about…"
+      },
+      {
+        "en": "The impact was…"
+      },
+      {
+        "en": "What support do you need…?"
+      }
+    ]
+  },
+  {
+    "id": "prx29",
+    "prompt": "Explain why you deserve a promotion.",
+    "bnPrompt": "কেন পদোন্নতির যোগ্য, বুঝিয়ে বলুন।",
+    "topic": "Interview",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 75,
+    "usefulPhrases": [
+      {
+        "en": "Over the past year, I've…"
+      },
+      {
+        "en": "This delivered…"
+      },
+      {
+        "en": "I'm ready to…"
+      }
+    ]
+  },
+  {
+    "id": "prx30",
+    "prompt": "Discuss whether economic growth and the environment can coexist.",
+    "bnPrompt": "অর্থনৈতিক প্রবৃদ্ধি আর পরিবেশ কি সহাবস্থান করতে পারে, আলোচনা করুন।",
+    "topic": "IELTS Part 3",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "It's a false dichotomy…"
+      },
+      {
+        "en": "Take, for example…"
+      },
+      {
+        "en": "The challenge lies in…"
+      }
+    ]
+  },
+  {
+    "id": "prx31",
+    "prompt": "Announce a difficult change to your team.",
+    "bnPrompt": "টিমকে একটা কঠিন পরিবর্তনের ঘোষণা দিন।",
+    "topic": "Office",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 75,
+    "usefulPhrases": [
+      {
+        "en": "I want to be transparent…"
+      },
+      {
+        "en": "This means…"
+      },
+      {
+        "en": "What won't change is…"
+      }
+    ]
+  },
+  {
+    "id": "prx32",
+    "prompt": "Defend an unpopular opinion you hold.",
+    "bnPrompt": "আপনার একটা অজনপ্রিয় মতের পক্ষে যুক্তি দিন।",
+    "topic": "Debate",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "I realise this may be unpopular, but…"
+      },
+      {
+        "en": "The evidence suggests…"
+      },
+      {
+        "en": "I'd invite you to consider…"
+      }
+    ]
+  },
+  {
+    "id": "prx33",
+    "prompt": "Is it ever right to break the law?",
+    "bnPrompt": "আইন ভাঙা কি কখনো ন্যায্য?",
+    "topic": "Debate",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "It depends on what we mean by…"
+      },
+      {
+        "en": "History offers…"
+      },
+      {
+        "en": "That said…"
+      }
+    ]
+  },
+  {
+    "id": "prx34",
+    "prompt": "Deliver a short toast at a colleague's farewell.",
+    "bnPrompt": "সহকর্মীর বিদায়ে ছোট একটা অভিনন্দন বক্তৃতা দিন।",
+    "topic": "Office",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "It's a bittersweet moment…"
+      },
+      {
+        "en": "What I'll remember most…"
+      },
+      {
+        "en": "Please raise your glasses…"
+      }
+    ]
+  },
+  {
+    "id": "prx35",
+    "prompt": "Explain a mistake you made and what it taught you.",
+    "bnPrompt": "আপনার একটা ভুল আর তা থেকে শিক্ষার কথা বলুন।",
+    "topic": "Interview",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 75,
+    "usefulPhrases": [
+      {
+        "en": "With hindsight…"
+      },
+      {
+        "en": "The lesson I took was…"
+      },
+      {
+        "en": "Since then, I…"
+      }
+    ]
+  },
+  {
+    "id": "prx36",
+    "prompt": "Should artificial intelligence be allowed to make medical decisions?",
+    "bnPrompt": "কৃত্রিম বুদ্ধিমত্তাকে কি চিকিৎসার সিদ্ধান্ত নিতে দেওয়া উচিত?",
+    "topic": "IELTS Part 3",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "The question is not whether…but…"
+      },
+      {
+        "en": "Accountability…"
+      },
+      {
+        "en": "Ultimately…"
+      }
+    ]
+  },
+  {
+    "id": "prx37",
+    "prompt": "Persuade investors to back your social enterprise.",
+    "bnPrompt": "আপনার সামাজিক উদ্যোগে বিনিয়োগে বিনিয়োগকারীদের রাজি করান।",
+    "topic": "Business",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "The problem we solve is…"
+      },
+      {
+        "en": "Our traction…"
+      },
+      {
+        "en": "Your investment would…"
+      }
+    ]
+  },
+  {
+    "id": "prx38",
+    "prompt": "Summarise both sides of a debate fairly, then give your view.",
+    "bnPrompt": "একটা বিতর্কের দুই দিক নিরপেক্ষভাবে বলে নিজের মত দিন।",
+    "topic": "Debate",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "Proponents argue…"
+      },
+      {
+        "en": "Opponents counter…"
+      },
+      {
+        "en": "Having weighed both, I…"
+      }
+    ]
+  },
+  {
+    "id": "prx39",
+    "prompt": "Respond to criticism of your work in a public forum.",
+    "bnPrompt": "জনসমক্ষে আপনার কাজের সমালোচনার জবাব দিন।",
+    "topic": "Presentation",
+    "level": "C2",
+    "prepSeconds": 20,
+    "speakSeconds": 60,
+    "usefulPhrases": [
+      {
+        "en": "I appreciate the challenge…"
+      },
+      {
+        "en": "Where I'd push back is…"
+      },
+      {
+        "en": "What I'll take away is…"
+      }
+    ]
+  },
+  {
+    "id": "prx40",
+    "prompt": "Is globalisation eroding national cultures?",
+    "bnPrompt": "বিশ্বায়ন কি জাতীয় সংস্কৃতিকে ক্ষয় করছে?",
+    "topic": "IELTS Part 3",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "To some extent…"
+      },
+      {
+        "en": "Yet cultures have always…"
+      },
+      {
+        "en": "Perhaps the real risk is…"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-001",
+    "prompt": "Tell an interviewer about a skill you learned outside the classroom. How has it prepared you for work?",
+    "bnPrompt": "সাক্ষাৎকারগ্রহণকারীকে শ্রেণিকক্ষের বাইরে শেখা একটি দক্ষতার কথা বলুন। এটি আপনাকে কাজের জন্য কীভাবে প্রস্তুত করেছে?",
+    "topic": "Career interviews",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "I learned this skill by...",
+        "bn": "আমি এই দক্ষতাটি শিখেছি..."
+      },
+      {
+        "en": "It helped me to...",
+        "bn": "এটি আমাকে সাহায্য করেছে..."
+      },
+      {
+        "en": "I can use it at work by...",
+        "bn": "কাজের ক্ষেত্রে আমি এটি ব্যবহার করতে পারি..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-002",
+    "prompt": "Describe a time you solved a problem with limited resources. Explain what you did and what happened.",
+    "bnPrompt": "সীমিত উপকরণ বা সুযোগ নিয়ে কোনো সমস্যা সমাধান করার একটি অভিজ্ঞতা বর্ণনা করুন। আপনি কী করেছিলেন এবং কী ফল হয়েছিল তা বলুন।",
+    "topic": "Professional storytelling",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "The problem was...",
+        "bn": "সমস্যাটি ছিল..."
+      },
+      {
+        "en": "I decided to...",
+        "bn": "আমি সিদ্ধান্ত নিয়েছিলাম..."
+      },
+      {
+        "en": "In the end...",
+        "bn": "শেষ পর্যন্ত..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-003",
+    "prompt": "Imagine an interviewer asks why you want to join a company. Give an answer that connects the role to your goals.",
+    "bnPrompt": "ভাবুন, একজন সাক্ষাৎকারগ্রহণকারী জানতে চাইলেন কেন আপনি একটি প্রতিষ্ঠানে যোগ দিতে চান। পদের সঙ্গে আপনার লক্ষ্য মিলিয়ে উত্তর দিন।",
+    "topic": "Career interviews",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "I am interested in this role because...",
+        "bn": "এই পদে আমি আগ্রহী কারণ..."
+      },
+      {
+        "en": "I hope to develop...",
+        "bn": "আমি উন্নত করতে চাই..."
+      },
+      {
+        "en": "I can contribute by...",
+        "bn": "আমি অবদান রাখতে পারি..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-004",
+    "prompt": "Describe a group task in which you helped others finish on time. What was your role?",
+    "bnPrompt": "এমন একটি দলীয় কাজের বর্ণনা দিন যেখানে আপনি অন্যদের সময়মতো কাজ শেষ করতে সাহায্য করেছিলেন। আপনার ভূমিকা কী ছিল?",
+    "topic": "Teamwork",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "Our team needed to...",
+        "bn": "আমাদের দলের প্রয়োজন ছিল..."
+      },
+      {
+        "en": "My responsibility was...",
+        "bn": "আমার দায়িত্ব ছিল..."
+      },
+      {
+        "en": "We finished by...",
+        "bn": "আমরা কাজ শেষ করেছিলাম..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-005",
+    "prompt": "A teammate is quiet during meetings. How would you encourage them to share their ideas?",
+    "bnPrompt": "একজন সহকর্মী সভায় চুপচাপ থাকেন। আপনি কীভাবে তাঁকে নিজের মতামত জানাতে উৎসাহিত করবেন?",
+    "topic": "Teamwork",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "I would ask them...",
+        "bn": "আমি তাঁকে জিজ্ঞেস করতাম..."
+      },
+      {
+        "en": "They might feel more comfortable if...",
+        "bn": "তিনি হয়তো আরও স্বচ্ছন্দ বোধ করবেন যদি..."
+      },
+      {
+        "en": "Everyone's ideas are valuable because...",
+        "bn": "সবার মতামত মূল্যবান কারণ..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-006",
+    "prompt": "Explain how you would introduce yourself to a new freelance client. Mention your skills and the kind of work you enjoy.",
+    "bnPrompt": "একজন নতুন ফ্রিল্যান্স ক্লায়েন্টের কাছে আপনি কীভাবে নিজের পরিচয় দেবেন তা বলুন। আপনার দক্ষতা এবং কোন ধরনের কাজ করতে ভালো লাগে তা উল্লেখ করুন।",
+    "topic": "Freelancing",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "I work as a...",
+        "bn": "আমি কাজ করি একজন... হিসেবে"
+      },
+      {
+        "en": "I have experience with...",
+        "bn": "আমার অভিজ্ঞতা আছে..."
+      },
+      {
+        "en": "I enjoy working on...",
+        "bn": "আমি কাজ করতে পছন্দ করি..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-007",
+    "prompt": "Describe a leader you admire in your community or workplace. What do they do that makes people trust them?",
+    "bnPrompt": "আপনার সমাজ বা কর্মক্ষেত্রে এমন একজন নেতার কথা বলুন যাঁকে আপনি শ্রদ্ধা করেন। তাঁর কোন কাজগুলো মানুষের বিশ্বাস অর্জন করে?",
+    "topic": "Leadership",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "I admire this person because...",
+        "bn": "আমি এই ব্যক্তিকে শ্রদ্ধা করি কারণ..."
+      },
+      {
+        "en": "They always try to...",
+        "bn": "তিনি সবসময় চেষ্টা করেন..."
+      },
+      {
+        "en": "People trust them because...",
+        "bn": "মানুষ তাঁকে বিশ্বাস করে কারণ..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-008",
+    "prompt": "Tell a story about receiving useful feedback. How did you respond, and what did you change?",
+    "bnPrompt": "উপকারী মতামত পাওয়ার একটি অভিজ্ঞতা বলুন। আপনি কীভাবে প্রতিক্রিয়া জানিয়েছিলেন এবং কী পরিবর্তন করেছিলেন?",
+    "topic": "Professional storytelling",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "At first, I felt...",
+        "bn": "প্রথমে আমার মনে হয়েছিল..."
+      },
+      {
+        "en": "The feedback showed me that...",
+        "bn": "মতামতটি আমাকে বুঝিয়েছিল যে..."
+      },
+      {
+        "en": "As a result, I changed...",
+        "bn": "এর ফলে আমি পরিবর্তন করেছিলাম..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-009",
+    "prompt": "An interviewer asks about a weakness you are working on. Give an honest answer and explain the steps you are taking.",
+    "bnPrompt": "একজন সাক্ষাৎকারগ্রহণকারী আপনার এমন একটি দুর্বলতার কথা জানতে চান যা কাটিয়ে উঠতে আপনি কাজ করছেন। সৎভাবে উত্তর দিন এবং আপনার নেওয়া পদক্ষেপগুলো ব্যাখ্যা করুন।",
+    "topic": "Career interviews",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "One area I am improving is...",
+        "bn": "যে ক্ষেত্রটিতে আমি উন্নতি করছি তা হলো..."
+      },
+      {
+        "en": "I noticed this when...",
+        "bn": "আমি বিষয়টি বুঝতে পেরেছিলাম যখন..."
+      },
+      {
+        "en": "To make progress, I have started...",
+        "bn": "উন্নতির জন্য আমি শুরু করেছি..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-010",
+    "prompt": "Two team members disagree about how to complete a project. As the team leader, explain how you would help them reach a decision.",
+    "bnPrompt": "একটি প্রকল্প কীভাবে শেষ করা হবে তা নিয়ে দলের দুই সদস্যের মতভেদ হয়েছে। দলনেতা হিসেবে আপনি কীভাবে তাঁদের সিদ্ধান্তে পৌঁছাতে সাহায্য করবেন তা ব্যাখ্যা করুন।",
+    "topic": "Leadership",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "I would listen to both perspectives...",
+        "bn": "আমি উভয় পক্ষের দৃষ্টিভঙ্গি শুনতাম..."
+      },
+      {
+        "en": "We could compare the options based on...",
+        "bn": "আমরা বিকল্পগুলো তুলনা করতে পারি... এর ভিত্তিতে"
+      },
+      {
+        "en": "Once we agree, I would...",
+        "bn": "আমরা একমত হলে আমি..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-011",
+    "prompt": "A freelance client asks for extra work that was not in your original agreement. Explain how you would respond professionally.",
+    "bnPrompt": "একজন ফ্রিল্যান্স ক্লায়েন্ট মূল চুক্তিতে না থাকা অতিরিক্ত কাজ চাইছেন। আপনি কীভাবে পেশাদারভাবে উত্তর দেবেন তা ব্যাখ্যা করুন।",
+    "topic": "Freelancing",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "I would clarify the additional requirements...",
+        "bn": "আমি অতিরিক্ত চাহিদাগুলো স্পষ্ট করে নিতাম..."
+      },
+      {
+        "en": "This falls outside our original agreement...",
+        "bn": "এটি আমাদের মূল চুক্তির বাইরে..."
+      },
+      {
+        "en": "I can provide a revised quote...",
+        "bn": "আমি সংশোধিত মূল্যপ্রস্তাব দিতে পারি..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-012",
+    "prompt": "Describe a digital tool that has changed how people work in Bangladesh. What are its benefits and limitations?",
+    "bnPrompt": "এমন একটি ডিজিটাল টুলের কথা বলুন যা বাংলাদেশে মানুষের কাজের ধরন বদলে দিয়েছে। এর সুবিধা ও সীমাবদ্ধতা কী?",
+    "topic": "Tech trends",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "One major benefit is...",
+        "bn": "একটি বড় সুবিধা হলো..."
+      },
+      {
+        "en": "However, a limitation is...",
+        "bn": "তবে একটি সীমাবদ্ধতা হলো..."
+      },
+      {
+        "en": "It is especially useful for...",
+        "bn": "এটি বিশেষভাবে উপকারী... এর জন্য"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-013",
+    "prompt": "Your team has missed a deadline. Explain how you would update a manager and help the team recover.",
+    "bnPrompt": "আপনার দল নির্ধারিত সময়ে কাজ শেষ করতে পারেনি। আপনি কীভাবে ব্যবস্থাপককে পরিস্থিতি জানাবেন এবং দলকে ঘুরে দাঁড়াতে সাহায্য করবেন তা বলুন।",
+    "topic": "Teamwork",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "I would take responsibility for...",
+        "bn": "আমি দায়িত্ব নিতাম... এর জন্য"
+      },
+      {
+        "en": "The main cause of the delay was...",
+        "bn": "বিলম্বের প্রধান কারণ ছিল..."
+      },
+      {
+        "en": "Our revised plan would be...",
+        "bn": "আমাদের সংশোধিত পরিকল্পনা হবে..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-014",
+    "prompt": "Tell a story about a time you adapted to an unexpected change in a project. What did the experience teach you?",
+    "bnPrompt": "কোনো প্রকল্পে অপ্রত্যাশিত পরিবর্তনের সঙ্গে মানিয়ে নেওয়ার একটি অভিজ্ঞতা বলুন। অভিজ্ঞতাটি আপনাকে কী শিখিয়েছে?",
+    "topic": "Professional storytelling",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "The situation changed when...",
+        "bn": "পরিস্থিতি বদলে গিয়েছিল যখন..."
+      },
+      {
+        "en": "I adjusted my approach by...",
+        "bn": "আমি আমার পদ্ধতি বদলেছিলাম..."
+      },
+      {
+        "en": "Looking back, I learned...",
+        "bn": "পেছন ফিরে দেখলে আমি শিখেছি..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-015",
+    "prompt": "A client in another time zone wants daily updates. Propose a communication routine that works for both of you.",
+    "bnPrompt": "ভিন্ন সময় অঞ্চলে থাকা একজন ক্লায়েন্ট প্রতিদিন কাজের অগ্রগতি জানতে চান। দুজনের জন্য সুবিধাজনক একটি যোগাযোগের পদ্ধতি প্রস্তাব করুন।",
+    "topic": "Freelancing",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "Given the time difference...",
+        "bn": "সময়ের পার্থক্য বিবেচনায়..."
+      },
+      {
+        "en": "I suggest sending a brief update...",
+        "bn": "আমি সংক্ষিপ্ত অগ্রগতি প্রতিবেদন পাঠানোর পরামর্শ দিচ্ছি..."
+      },
+      {
+        "en": "For urgent issues, we could...",
+        "bn": "জরুরি বিষয়ের জন্য আমরা..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-016",
+    "prompt": "Discuss how artificial intelligence could change entry-level jobs in your field. Which skills should new professionals develop?",
+    "bnPrompt": "কৃত্রিম বুদ্ধিমত্তা আপনার ক্ষেত্রের শুরুর দিকের চাকরিগুলো কীভাবে বদলে দিতে পারে তা আলোচনা করুন। নতুন পেশাজীবীদের কোন দক্ষতাগুলো গড়ে তোলা উচিত?",
+    "topic": "Tech trends",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "Routine tasks may increasingly...",
+        "bn": "নিয়মিত কাজগুলো ক্রমেই... হতে পারে"
+      },
+      {
+        "en": "This could create opportunities for...",
+        "bn": "এটি সুযোগ তৈরি করতে পারে... এর জন্য"
+      },
+      {
+        "en": "Professionals should strengthen...",
+        "bn": "পেশাজীবীদের আরও উন্নত করা উচিত..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-017",
+    "prompt": "Describe a decision you made without having all the information you wanted. Explain your reasoning and what you would do differently now.",
+    "bnPrompt": "প্রয়োজনীয় সব তথ্য না থাকা সত্ত্বেও নেওয়া একটি সিদ্ধান্তের কথা বলুন। আপনার যুক্তি ব্যাখ্যা করুন এবং এখন হলে কী ভিন্নভাবে করতেন তা জানান।",
+    "topic": "Professional storytelling",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "Based on the information available...",
+        "bn": "উপলব্ধ তথ্যের ভিত্তিতে..."
+      },
+      {
+        "en": "I weighed the risk of... against...",
+        "bn": "আমি... এর ঝুঁকি... এর সঙ্গে তুলনা করেছিলাম"
+      },
+      {
+        "en": "With hindsight, I would...",
+        "bn": "এখন পেছন ফিরে দেখলে আমি..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-018",
+    "prompt": "Your team includes experienced staff and new graduates with different working styles. Explain how you would build trust and make decisions together.",
+    "bnPrompt": "আপনার দলে অভিজ্ঞ কর্মী ও সদ্য স্নাতকেরা আছেন, যাঁদের কাজের ধরন ভিন্ন। আপনি কীভাবে বিশ্বাস গড়ে তুলবেন এবং একসঙ্গে সিদ্ধান্ত নেবেন তা ব্যাখ্যা করুন।",
+    "topic": "Leadership",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "I would establish shared expectations...",
+        "bn": "আমি সবার জন্য অভিন্ন প্রত্যাশা নির্ধারণ করতাম..."
+      },
+      {
+        "en": "Different perspectives can strengthen...",
+        "bn": "ভিন্ন দৃষ্টিভঙ্গি আরও শক্তিশালী করতে পারে..."
+      },
+      {
+        "en": "To ensure everyone is heard...",
+        "bn": "সবার মতামত শোনা নিশ্চিত করতে..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-019",
+    "prompt": "A potential client offers a large project but expects you to be available at all hours. Explain how you would negotiate sustainable terms.",
+    "bnPrompt": "একজন সম্ভাব্য ক্লায়েন্ট বড় একটি প্রকল্প দিচ্ছেন, কিন্তু সব সময় আপনাকে পাওয়ার আশা করছেন। আপনি কীভাবে দীর্ঘমেয়াদে বজায় রাখা সম্ভব এমন শর্ত নিয়ে আলোচনা করবেন তা ব্যাখ্যা করুন।",
+    "topic": "Freelancing",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "I appreciate the opportunity; however...",
+        "bn": "সুযোগটির জন্য আমি কৃতজ্ঞ; তবে..."
+      },
+      {
+        "en": "To maintain the quality of my work...",
+        "bn": "আমার কাজের মান বজায় রাখতে..."
+      },
+      {
+        "en": "Could we agree on response times?",
+        "bn": "আমরা কি উত্তর দেওয়ার সময়সীমা নিয়ে একমত হতে পারি?"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-020",
+    "prompt": "An interviewer asks you to explain a gap in your employment or education. Give a confident response that focuses on what you learned.",
+    "bnPrompt": "একজন সাক্ষাৎকারগ্রহণকারী আপনার চাকরি বা পড়াশোনার বিরতির কারণ জানতে চান। আপনি যা শিখেছেন তার ওপর গুরুত্ব দিয়ে আত্মবিশ্বাসের সঙ্গে উত্তর দিন।",
+    "topic": "Career interviews",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "During that period, I focused on...",
+        "bn": "সেই সময় আমি মনোযোগ দিয়েছিলাম..."
+      },
+      {
+        "en": "The experience strengthened my ability to...",
+        "bn": "অভিজ্ঞতাটি আমার... করার সক্ষমতা বাড়িয়েছে"
+      },
+      {
+        "en": "I am now ready to...",
+        "bn": "আমি এখন প্রস্তুত..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-021",
+    "prompt": "Should companies require employees to use AI tools? Discuss productivity, training, and privacy before giving your view.",
+    "bnPrompt": "প্রতিষ্ঠানগুলোর কি কর্মীদের কৃত্রিম বুদ্ধিমত্তার টুল ব্যবহার বাধ্যতামূলক করা উচিত? নিজের মতামত দেওয়ার আগে উৎপাদনশীলতা, প্রশিক্ষণ ও গোপনীয়তা নিয়ে আলোচনা করুন।",
+    "topic": "Tech trends",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "The potential gains must be balanced against...",
+        "bn": "সম্ভাব্য লাভের সঙ্গে বিবেচনা করতে হবে..."
+      },
+      {
+        "en": "A key concern is...",
+        "bn": "একটি প্রধান উদ্বেগ হলো..."
+      },
+      {
+        "en": "My view is that companies should...",
+        "bn": "আমার মতে প্রতিষ্ঠানগুলোর উচিত..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-022",
+    "prompt": "Tell the story of a project that did not achieve its original goal but produced an unexpected benefit. How would you present this experience in an interview?",
+    "bnPrompt": "এমন একটি প্রকল্পের গল্প বলুন যা মূল লক্ষ্য অর্জন করতে পারেনি, কিন্তু অপ্রত্যাশিত একটি সুফল দিয়েছে। সাক্ষাৎকারে আপনি এই অভিজ্ঞতা কীভাবে তুলে ধরবেন?",
+    "topic": "Professional storytelling",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "Although we fell short of...",
+        "bn": "যদিও আমরা... অর্জন করতে পারিনি"
+      },
+      {
+        "en": "An unexpected outcome was...",
+        "bn": "একটি অপ্রত্যাশিত ফল ছিল..."
+      },
+      {
+        "en": "The experience taught me to...",
+        "bn": "অভিজ্ঞতাটি আমাকে শিখিয়েছে..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-023",
+    "prompt": "A high-performing team member takes credit for other people's work. Explain how you would address the issue while preserving trust across the team.",
+    "bnPrompt": "ভালো কাজ করেন এমন একজন দলীয় সদস্য অন্যদের কাজের কৃতিত্ব নিচ্ছেন। দলের সবার মধ্যে বিশ্বাস বজায় রেখে আপনি কীভাবে বিষয়টি মোকাবিলা করবেন তা ব্যাখ্যা করুন।",
+    "topic": "Leadership",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "I would first establish the facts...",
+        "bn": "আমি প্রথমে প্রকৃত ঘটনা জানার চেষ্টা করতাম..."
+      },
+      {
+        "en": "I would address the behaviour privately...",
+        "bn": "আমি ব্যক্তিগতভাবে আচরণটি নিয়ে কথা বলতাম..."
+      },
+      {
+        "en": "Accountability and trust both require...",
+        "bn": "জবাবদিহি ও বিশ্বাস দুটোর জন্যই প্রয়োজন..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-024",
+    "prompt": "Evaluate the trade-offs between specialising in one freelance service and offering several services. Which approach would you choose at your current career stage, and why?",
+    "bnPrompt": "ফ্রিল্যান্সিংয়ে একটি নির্দিষ্ট সেবায় বিশেষজ্ঞ হওয়া এবং একাধিক সেবা দেওয়ার সুবিধা-অসুবিধা মূল্যায়ন করুন। ক্যারিয়ারের বর্তমান পর্যায়ে আপনি কোন পথ বেছে নেবেন এবং কেন?",
+    "topic": "Freelancing",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "Specialisation can command...",
+        "bn": "বিশেষজ্ঞ হওয়ার ফলে পাওয়া যেতে পারে..."
+      },
+      {
+        "en": "Diversifying may reduce the risk of...",
+        "bn": "সেবার বৈচিত্র্য কমাতে পারে... এর ঝুঁকি"
+      },
+      {
+        "en": "Given my current circumstances...",
+        "bn": "আমার বর্তমান পরিস্থিতি বিবেচনায়..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-0-025",
+    "prompt": "A company wants to use automated systems to screen job applicants. Discuss how it could balance efficiency with fairness and meaningful human oversight.",
+    "bnPrompt": "একটি প্রতিষ্ঠান চাকরিপ্রার্থীদের প্রাথমিক বাছাইয়ে স্বয়ংক্রিয় ব্যবস্থা ব্যবহার করতে চায়। দক্ষতা, ন্যায্যতা ও মানুষের কার্যকর তদারকির মধ্যে প্রতিষ্ঠানটি কীভাবে ভারসাম্য রাখতে পারে তা আলোচনা করুন।",
+    "topic": "Tech trends",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "Efficiency alone is not sufficient...",
+        "bn": "শুধু দক্ষতাই যথেষ্ট নয়..."
+      },
+      {
+        "en": "The system should be evaluated for...",
+        "bn": "ব্যবস্থাটি মূল্যায়ন করা উচিত... এর জন্য"
+      },
+      {
+        "en": "Meaningful human oversight would involve...",
+        "bn": "মানুষের কার্যকর তদারকির মধ্যে থাকবে..."
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-001",
+    "prompt": "Describe a person who has made a positive difference in your community. Explain what they did and why their work matters.",
+    "bnPrompt": "তোমার এলাকার এমন একজন ব্যক্তির কথা বলো, যিনি ইতিবাচক পরিবর্তন এনেছেন। তিনি কী করেছেন এবং তাঁর কাজ কেন গুরুত্বপূর্ণ, তা ব্যাখ্যা করো।",
+    "topic": "society",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "made a difference",
+        "bn": "পরিবর্তন এনেছেন"
+      },
+      {
+        "en": "helped the community",
+        "bn": "এলাকার মানুষকে সাহায্য করেছেন"
+      },
+      {
+        "en": "I admire this person because",
+        "bn": "আমি এই ব্যক্তিকে শ্রদ্ধা করি কারণ"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-002",
+    "prompt": "Describe a time when you helped a neighbour. How did the experience affect your relationship?",
+    "bnPrompt": "এমন একটি সময়ের কথা বলো যখন তুমি একজন প্রতিবেশীকে সাহায্য করেছিলে। এই অভিজ্ঞতা তোমাদের সম্পর্ককে কীভাবে প্রভাবিত করেছিল?",
+    "topic": "society",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "needed a hand",
+        "bn": "সাহায্যের প্রয়োজন ছিল"
+      },
+      {
+        "en": "I was glad to help",
+        "bn": "সাহায্য করতে পেরে আমি খুশি হয়েছিলাম"
+      },
+      {
+        "en": "brought us closer",
+        "bn": "আমাদের আরও কাছাকাছি এনেছিল"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-003",
+    "prompt": "Describe a public place where people from different backgrounds meet. Explain how such places can strengthen a community.",
+    "bnPrompt": "এমন একটি সর্বসাধারণের স্থানের বর্ণনা দাও যেখানে বিভিন্ন পটভূমির মানুষ মিলিত হয়। এ ধরনের স্থান কীভাবে একটি সম্প্রদায়কে শক্তিশালী করতে পারে, তা ব্যাখ্যা করো।",
+    "topic": "society",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "people from all walks of life",
+        "bn": "সব শ্রেণি-পেশার মানুষ"
+      },
+      {
+        "en": "a sense of belonging",
+        "bn": "একাত্মতার অনুভূতি"
+      },
+      {
+        "en": "build social connections",
+        "bn": "সামাজিক সম্পর্ক গড়ে তোলা"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-004",
+    "prompt": "Why do some people volunteer in their communities while others do not? Discuss what could encourage more people to take part.",
+    "bnPrompt": "কেন কিছু মানুষ সমাজে স্বেচ্ছাসেবামূলক কাজ করে, আর অন্যরা করে না? আরও বেশি মানুষকে অংশ নিতে কী উৎসাহিত করতে পারে, তা আলোচনা করো।",
+    "topic": "society",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "a sense of responsibility",
+        "bn": "দায়িত্ববোধ"
+      },
+      {
+        "en": "barriers to participation",
+        "bn": "অংশগ্রহণের বাধা"
+      },
+      {
+        "en": "create opportunities for",
+        "bn": "সুযোগ তৈরি করা"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-005",
+    "prompt": "Describe a lesson you enjoyed at school or college. Explain what made it memorable.",
+    "bnPrompt": "স্কুল বা কলেজে তোমার ভালো লেগেছিল এমন একটি ক্লাসের কথা বলো। কী কারণে সেটি স্মরণীয় হয়েছিল, তা ব্যাখ্যা করো।",
+    "topic": "education",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "I found it interesting",
+        "bn": "আমার কাছে এটি আকর্ষণীয় লেগেছিল"
+      },
+      {
+        "en": "the teacher explained",
+        "bn": "শিক্ষক ব্যাখ্যা করেছিলেন"
+      },
+      {
+        "en": "I still remember",
+        "bn": "আমি এখনও মনে রেখেছি"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-006",
+    "prompt": "Describe a practical skill you learned outside a classroom. Explain how you learned it and how you use it.",
+    "bnPrompt": "ক্লাসরুমের বাইরে শেখা একটি ব্যবহারিক দক্ষতার কথা বলো। তুমি কীভাবে এটি শিখেছ এবং কীভাবে কাজে লাগাও, তা ব্যাখ্যা করো।",
+    "topic": "education",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "learned by practising",
+        "bn": "অনুশীলন করে শিখেছি"
+      },
+      {
+        "en": "at first",
+        "bn": "প্রথমে"
+      },
+      {
+        "en": "comes in handy",
+        "bn": "কাজে লাগে"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-007",
+    "prompt": "Describe a teacher who encouraged you to think differently. What did you learn from that person?",
+    "bnPrompt": "এমন একজন শিক্ষকের কথা বলো যিনি তোমাকে ভিন্নভাবে চিন্তা করতে উৎসাহ দিয়েছেন। তুমি তাঁর কাছ থেকে কী শিখেছ?",
+    "topic": "education",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "challenged my assumptions",
+        "bn": "আমার ধারণাগুলো নিয়ে প্রশ্ন তুলেছিলেন"
+      },
+      {
+        "en": "look at things differently",
+        "bn": "বিষয়গুলো ভিন্নভাবে দেখা"
+      },
+      {
+        "en": "had a lasting influence",
+        "bn": "দীর্ঘস্থায়ী প্রভাব ফেলেছিলেন"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-008",
+    "prompt": "How should schools balance examination results with the development of creative and practical skills? Give reasons and examples.",
+    "bnPrompt": "পরীক্ষার ফলাফলের সঙ্গে সৃজনশীল ও ব্যবহারিক দক্ষতার বিকাশের ভারসাম্য স্কুলগুলো কীভাবে বজায় রাখতে পারে? কারণ ও উদাহরণ দাও।",
+    "topic": "education",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "strike a balance",
+        "bn": "ভারসাম্য বজায় রাখা"
+      },
+      {
+        "en": "academic achievement",
+        "bn": "শিক্ষাগত অর্জন"
+      },
+      {
+        "en": "prepare students for life",
+        "bn": "শিক্ষার্থীদের জীবনের জন্য প্রস্তুত করা"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-009",
+    "prompt": "Describe a natural place in Bangladesh that you would like to protect. Explain why it is important to you.",
+    "bnPrompt": "বাংলাদেশের এমন একটি প্রাকৃতিক স্থানের কথা বলো যা তুমি রক্ষা করতে চাও। এটি তোমার কাছে কেন গুরুত্বপূর্ণ, তা ব্যাখ্যা করো।",
+    "topic": "environment",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "surrounded by nature",
+        "bn": "প্রকৃতি দিয়ে ঘেরা"
+      },
+      {
+        "en": "home to wildlife",
+        "bn": "বন্যপ্রাণীর আবাসস্থল"
+      },
+      {
+        "en": "protect it for the future",
+        "bn": "ভবিষ্যতের জন্য এটি রক্ষা করা"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-010",
+    "prompt": "Describe a change you have made to reduce waste. Explain what motivated you and whether the change has been easy to maintain.",
+    "bnPrompt": "বর্জ্য কমাতে তুমি যে একটি পরিবর্তন এনেছ, তা বর্ণনা করো। কী তোমাকে উৎসাহিত করেছে এবং পরিবর্তনটি ধরে রাখা সহজ হয়েছে কি না, তা ব্যাখ্যা করো।",
+    "topic": "environment",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "cut down on waste",
+        "bn": "বর্জ্য কমানো"
+      },
+      {
+        "en": "a small daily habit",
+        "bn": "দৈনন্দিন জীবনের একটি ছোট অভ্যাস"
+      },
+      {
+        "en": "make a lasting change",
+        "bn": "স্থায়ী পরিবর্তন আনা"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-011",
+    "prompt": "How can cities reduce traffic pollution while meeting people's transport needs? Discuss two possible approaches.",
+    "bnPrompt": "মানুষের যাতায়াতের চাহিদা পূরণ করার পাশাপাশি শহরগুলো কীভাবে যানবাহনের দূষণ কমাতে পারে? সম্ভাব্য দুটি পদ্ধতি আলোচনা করো।",
+    "topic": "environment",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "reliable public transport",
+        "bn": "নির্ভরযোগ্য গণপরিবহন"
+      },
+      {
+        "en": "reduce emissions",
+        "bn": "নির্গমন কমানো"
+      },
+      {
+        "en": "weigh the costs and benefits",
+        "bn": "খরচ ও সুবিধা বিবেচনা করা"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-012",
+    "prompt": "To what extent should individuals, businesses and governments share responsibility for environmental protection? Explain how their responsibilities might differ.",
+    "bnPrompt": "পরিবেশ রক্ষার দায়িত্ব ব্যক্তি, ব্যবসাপ্রতিষ্ঠান ও সরকারের মধ্যে কতটা ভাগ হওয়া উচিত? তাদের দায়িত্ব কীভাবে ভিন্ন হতে পারে, তা ব্যাখ্যা করো।",
+    "topic": "environment",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "shared but unequal responsibility",
+        "bn": "ভাগ করা হলেও অসম দায়িত্ব"
+      },
+      {
+        "en": "hold businesses accountable",
+        "bn": "ব্যবসাপ্রতিষ্ঠানকে জবাবদিহির আওতায় আনা"
+      },
+      {
+        "en": "systemic change",
+        "bn": "ব্যবস্থাগত পরিবর্তন"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-013",
+    "prompt": "Describe a journey you enjoyed with friends or family. Say where you went and what made the journey special.",
+    "bnPrompt": "বন্ধু বা পরিবারের সঙ্গে উপভোগ করা একটি ভ্রমণের কথা বলো। কোথায় গিয়েছিলে এবং কী কারণে যাত্রাটি বিশেষ ছিল, তা বলো।",
+    "topic": "travel",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "we set off early",
+        "bn": "আমরা ভোরে রওনা দিয়েছিলাম"
+      },
+      {
+        "en": "along the way",
+        "bn": "পথে যেতে যেতে"
+      },
+      {
+        "en": "my favourite part was",
+        "bn": "আমার সবচেয়ে প্রিয় অংশ ছিল"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-014",
+    "prompt": "Describe a place in Bangladesh that you would recommend to a visitor. Explain what the visitor could learn there.",
+    "bnPrompt": "বাংলাদেশের এমন একটি স্থানের কথা বলো যেখানে তুমি একজন পর্যটককে যেতে পরামর্শ দেবে। সেখানে গিয়ে তিনি কী জানতে পারবেন, তা ব্যাখ্যা করো।",
+    "topic": "travel",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "I would recommend",
+        "bn": "আমি পরামর্শ দেব"
+      },
+      {
+        "en": "famous for",
+        "bn": "এর জন্য বিখ্যাত"
+      },
+      {
+        "en": "get to know",
+        "bn": "সম্পর্কে জানতে পারা"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-015",
+    "prompt": "Describe a travel plan that did not go as expected. How did you respond, and what did you learn?",
+    "bnPrompt": "এমন একটি ভ্রমণ পরিকল্পনার কথা বলো যা প্রত্যাশা অনুযায়ী হয়নি। তুমি কীভাবে পরিস্থিতি সামলেছিলে এবং কী শিখেছিলে?",
+    "topic": "travel",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "things did not go to plan",
+        "bn": "পরিকল্পনা অনুযায়ী কিছুই হয়নি"
+      },
+      {
+        "en": "we had to adapt",
+        "bn": "আমাদের মানিয়ে নিতে হয়েছিল"
+      },
+      {
+        "en": "in hindsight",
+        "bn": "পরে ভেবে দেখলে"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-016",
+    "prompt": "What benefits and challenges can tourism bring to local communities? Discuss how destinations might manage these effects.",
+    "bnPrompt": "পর্যটন স্থানীয় মানুষের জন্য কী কী সুবিধা ও সমস্যা আনতে পারে? পর্যটনকেন্দ্রগুলো কীভাবে এসব প্রভাব সামলাতে পারে, তা আলোচনা করো।",
+    "topic": "travel",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "support local livelihoods",
+        "bn": "স্থানীয় মানুষের জীবিকায় সহায়তা করা"
+      },
+      {
+        "en": "put pressure on resources",
+        "bn": "সম্পদের ওপর চাপ সৃষ্টি করা"
+      },
+      {
+        "en": "manage tourism sustainably",
+        "bn": "টেকসইভাবে পর্যটন পরিচালনা করা"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-017",
+    "prompt": "Describe a festival you enjoy celebrating. Explain what people do and why you like it.",
+    "bnPrompt": "তুমি উপভোগ করো এমন একটি উৎসবের কথা বলো। মানুষ কী করে এবং উৎসবটি তোমার কেন ভালো লাগে, তা ব্যাখ্যা করো।",
+    "topic": "culture",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "celebrate together",
+        "bn": "একসঙ্গে উদযাপন করা"
+      },
+      {
+        "en": "a special occasion",
+        "bn": "একটি বিশেষ উপলক্ষ"
+      },
+      {
+        "en": "it reminds me of",
+        "bn": "এটি আমাকে মনে করিয়ে দেয়"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-018",
+    "prompt": "Describe a traditional food that is meaningful to your family. Explain when you eat it and what memories it brings back.",
+    "bnPrompt": "তোমার পরিবারের কাছে অর্থবহ এমন একটি ঐতিহ্যবাহী খাবারের কথা বলো। কখন তোমরা এটি খাও এবং এটি কোন স্মৃতি মনে করিয়ে দেয়, তা ব্যাখ্যা করো।",
+    "topic": "culture",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "a family favourite",
+        "bn": "পরিবারের সবার প্রিয়"
+      },
+      {
+        "en": "prepared on special occasions",
+        "bn": "বিশেষ উপলক্ষে তৈরি করা হয়"
+      },
+      {
+        "en": "brings back memories",
+        "bn": "পুরোনো স্মৃতি মনে করিয়ে দেয়"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-019",
+    "prompt": "Describe a piece of art, music or literature that helped you understand another culture. Explain what you discovered.",
+    "bnPrompt": "এমন একটি শিল্পকর্ম, গান বা সাহিত্যকর্মের কথা বলো যা তোমাকে অন্য একটি সংস্কৃতি বুঝতে সাহায্য করেছে। তুমি কী জানতে পেরেছ, তা ব্যাখ্যা করো।",
+    "topic": "culture",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "gave me an insight into",
+        "bn": "সম্পর্কে গভীর ধারণা দিয়েছিল"
+      },
+      {
+        "en": "a different perspective",
+        "bn": "একটি ভিন্ন দৃষ্টিভঙ্গি"
+      },
+      {
+        "en": "what struck me most",
+        "bn": "যা আমাকে সবচেয়ে বেশি ভাবিয়েছিল"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-020",
+    "prompt": "How can communities preserve cultural traditions while allowing them to change over time? Give examples to support your view.",
+    "bnPrompt": "সময়ের সঙ্গে সাংস্কৃতিক ঐতিহ্যকে পরিবর্তিত হতে দেওয়ার পাশাপাশি সমাজ কীভাবে তা সংরক্ষণ করতে পারে? তোমার মতের পক্ষে উদাহরণ দাও।",
+    "topic": "culture",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "pass traditions on",
+        "bn": "ঐতিহ্য পরবর্তী প্রজন্মের কাছে পৌঁছে দেওয়া"
+      },
+      {
+        "en": "adapt to changing times",
+        "bn": "পরিবর্তিত সময়ের সঙ্গে মানিয়ে নেওয়া"
+      },
+      {
+        "en": "keep the tradition alive",
+        "bn": "ঐতিহ্যকে জীবিত রাখা"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-021",
+    "prompt": "Describe a goal you achieved after working hard. Explain what you did and how you felt.",
+    "bnPrompt": "কঠোর পরিশ্রমের পর অর্জন করেছ এমন একটি লক্ষ্যের কথা বলো। তুমি কী করেছিলে এবং কেমন অনুভব করেছিলে, তা ব্যাখ্যা করো।",
+    "topic": "personal growth",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "set myself a goal",
+        "bn": "নিজের জন্য একটি লক্ষ্য ঠিক করেছিলাম"
+      },
+      {
+        "en": "kept practising",
+        "bn": "অনুশীলন চালিয়ে গিয়েছিলাম"
+      },
+      {
+        "en": "felt proud of myself",
+        "bn": "নিজের জন্য গর্ব অনুভব করেছিলাম"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-022",
+    "prompt": "Describe a time when you tried something new even though you were nervous. What happened, and how did you feel afterwards?",
+    "bnPrompt": "নার্ভাস হওয়া সত্ত্বেও নতুন কিছু চেষ্টা করেছিলে এমন একটি সময়ের কথা বলো। কী ঘটেছিল এবং পরে তোমার কেমন লেগেছিল?",
+    "topic": "personal growth",
+    "level": "B1",
+    "prepSeconds": 20,
+    "speakSeconds": 90,
+    "usefulPhrases": [
+      {
+        "en": "felt nervous at first",
+        "bn": "প্রথমে নার্ভাস লেগেছিল"
+      },
+      {
+        "en": "decided to give it a try",
+        "bn": "চেষ্টা করার সিদ্ধান্ত নিয়েছিলাম"
+      },
+      {
+        "en": "more confident afterwards",
+        "bn": "পরে আরও আত্মবিশ্বাসী হয়েছিলাম"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-023",
+    "prompt": "Describe a piece of feedback that helped you improve. Explain how you reacted to it and what you did next.",
+    "bnPrompt": "এমন একটি পরামর্শ বা মতামতের কথা বলো যা তোমাকে উন্নতি করতে সাহায্য করেছে। তুমি কীভাবে প্রতিক্রিয়া জানিয়েছিলে এবং এরপর কী করেছিলে, তা ব্যাখ্যা করো।",
+    "topic": "personal growth",
+    "level": "B2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "constructive feedback",
+        "bn": "গঠনমূলক মতামত"
+      },
+      {
+        "en": "took it on board",
+        "bn": "পরামর্শটি গুরুত্ব দিয়ে গ্রহণ করেছিলাম"
+      },
+      {
+        "en": "worked on my weaknesses",
+        "bn": "নিজের দুর্বলতাগুলো নিয়ে কাজ করেছিলাম"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-024",
+    "prompt": "Do people learn more from success or failure? Discuss both possibilities and explain your own view.",
+    "bnPrompt": "মানুষ সাফল্য থেকে বেশি শেখে, নাকি ব্যর্থতা থেকে? দুটি সম্ভাবনাই আলোচনা করো এবং নিজের মত ব্যাখ্যা করো।",
+    "topic": "personal growth",
+    "level": "C1",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "learn from setbacks",
+        "bn": "ব্যর্থতা থেকে শিক্ষা নেওয়া"
+      },
+      {
+        "en": "build on success",
+        "bn": "সাফল্যকে ভিত্তি করে এগিয়ে যাওয়া"
+      },
+      {
+        "en": "reflect on the experience",
+        "bn": "অভিজ্ঞতা নিয়ে গভীরভাবে ভাবা"
+      }
+    ]
+  },
+  {
+    "id": "pr-exp-1-025",
+    "prompt": "How can ambition contribute to personal growth, and when might it become harmful? Consider the role of social expectations in your answer.",
+    "bnPrompt": "উচ্চাকাঙ্ক্ষা কীভাবে ব্যক্তিগত উন্নতিতে সাহায্য করতে পারে এবং কখন তা ক্ষতিকর হয়ে উঠতে পারে? তোমার উত্তরে সামাজিক প্রত্যাশার ভূমিকা বিবেচনা করো।",
+    "topic": "personal growth",
+    "level": "C2",
+    "prepSeconds": 30,
+    "speakSeconds": 120,
+    "usefulPhrases": [
+      {
+        "en": "a sense of purpose",
+        "bn": "উদ্দেশ্যবোধ"
+      },
+      {
+        "en": "unrealistic expectations",
+        "bn": "অবাস্তব প্রত্যাশা"
+      },
+      {
+        "en": "define success on one's own terms",
+        "bn": "নিজের মানদণ্ডে সাফল্য নির্ধারণ করা"
+      }
+    ]
+  }
 ]
