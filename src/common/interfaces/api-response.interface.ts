@@ -3,6 +3,12 @@ export interface PaginationMeta {
   pageSize: number;
   total: number;
   totalPages: number;
+  /** Content gating: how many items of the whole collection are free. */
+  freeLimit?: number;
+  /** Content gating: true when this reader has locked items (not Pro). */
+  requiresUpgrade?: boolean;
+  /** Extra per-endpoint numbers, e.g. payment counts by status. */
+  counts?: Record<string, number>;
 }
 
 /** Success envelope. Matches the frontend's ApiResponse<T> type. */

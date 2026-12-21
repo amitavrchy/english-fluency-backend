@@ -7,6 +7,8 @@ import { PrismaModule } from './database/prisma/prisma.module.js';
 import { HealthModule } from './health/health.module.js';
 import { LoggingModule } from './infrastructure/logging/logging.module.js';
 import { AdminModule } from './modules/admin/admin.module.js';
+import { AuthModule } from './modules/auth/auth.module.js';
+import { BillingModule } from './modules/billing/billing.module.js';
 import { ContentModule } from './modules/content/content.module.js';
 import { GrammarModule } from './modules/grammar/grammar.module.js';
 import { ReviewModule } from './modules/review/review.module.js';
@@ -40,6 +42,8 @@ import { VocabularyModule } from './modules/vocabulary/vocabulary.module.js';
     LoggingModule,
     PrismaModule,
     HealthModule,
+    AuthModule,
+    BillingModule,
     VocabularyModule,
     SpeakingModule,
     GrammarModule,
