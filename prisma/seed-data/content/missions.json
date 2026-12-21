@@ -1,1702 +1,4299 @@
 [
- {
-  "id": "job-interview",
-  "wordIds": [
-   "w-strength",
-   "w-weakness",
-   "w-experience",
-   "w-achieve",
-   "w-reliable",
-   "w-colleague",
-   "w-opportunity",
-   "w-confident",
-   "w-salary",
-   "w-responsible",
-   "w-qualification",
-   "w-background",
-   "w-motivated",
-   "w-organised",
-   "w-handle",
-   "w-pressure",
-   "w-initiative",
-   "w-improve",
-   "w-candidate",
-   "w-teamwork",
-   "w-flexible",
-   "w-punctual"
-  ],
-  "title": "Job interview",
-  "bnTitle": "চাকরির ইন্টারভিউ",
-  "forWhom": "Viva boards, HR rounds and walk-in interviews",
-  "dateQuestion": "When is your interview?",
-  "steps": [
-   {
-    "id": "ji-1",
-    "kind": "phrases",
-    "title": "Introduce yourself without “Myself…”",
-    "bnTitle": "নিজের পরিচয়",
-    "minutes": 4,
-    "href": "/say?mission=job-interview"
-   },
-   {
-    "id": "ji-2",
-    "kind": "fixes",
-    "title": "Red pen: interview mistakes",
-    "bnTitle": "সাধারণ ভুল",
-    "minutes": 3,
-    "href": "/fixes?category=introductions"
-   },
-   {
-    "id": "ji-3",
-    "kind": "rehearse",
-    "title": "Rehearse the HR round",
-    "bnTitle": "HR রাউন্ড রিহার্সাল",
-    "minutes": 6,
-    "href": "/rehearse/hr-interview"
-   },
-   {
-    "id": "ji-4",
-    "kind": "shadow",
-    "title": "Shadow confident answers",
-    "bnTitle": "শ্যাডোয়িং",
-    "minutes": 5,
-    "href": "/speaking"
-   },
-   {
-    "id": "ji-5",
-    "kind": "prompt",
-    "title": "60 seconds: your biggest strength",
-    "bnTitle": "৬০ সেকেন্ডে বলুন",
-    "minutes": 3,
-    "href": "/speaking#prompts"
-   },
-   {
-    "id": "ji-6",
-    "kind": "rehearse",
-    "title": "Rehearse the full interview again",
-    "bnTitle": "আবার পুরো রিহার্সাল",
-    "minutes": 6,
-    "href": "/rehearse/hr-interview"
-   }
-  ]
- },
- {
-  "id": "visa-interview",
-  "wordIds": [
-   "w-purpose",
-   "w-sponsor",
-   "w-intend",
-   "w-scholarship",
-   "w-tuition",
-   "w-accommodation",
-   "w-document",
-   "w-confident",
-   "w-enrol",
-   "w-semester",
-   "w-degree",
-   "w-admission",
-   "w-transcript",
-   "w-financial",
-   "w-career",
-   "w-institution",
-   "w-temporary",
-   "w-embassy",
-   "w-genuine",
-   "w-statement"
-  ],
-  "title": "Visa interview",
-  "bnTitle": "ভিসা ইন্টারভিউ",
-  "forWhom": "Student and visitor visa appointments at an embassy",
-  "dateQuestion": "When is your appointment?",
-  "steps": [
-   {
-    "id": "vi-1",
-    "kind": "phrases",
-    "title": "Answer purpose-of-travel questions",
-    "bnTitle": "ভ্রমণের উদ্দেশ্য",
-    "minutes": 4,
-    "href": "/say?mission=visa-interview"
-   },
-   {
-    "id": "vi-2",
-    "kind": "rehearse",
-    "title": "Rehearse with the visa officer",
-    "bnTitle": "ভিসা অফিসারের সাথে রিহার্সাল",
-    "minutes": 6,
-    "href": "/rehearse/visa-officer"
-   },
-   {
-    "id": "vi-3",
-    "kind": "fixes",
-    "title": "Red pen: everyday slips",
-    "bnTitle": "ছোট ভুলগুলো",
-    "minutes": 3,
-    "href": "/fixes?category=daily"
-   },
-   {
-    "id": "vi-4",
-    "kind": "shadow",
-    "title": "Shadow short, clear answers",
-    "bnTitle": "শ্যাডোয়িং",
-    "minutes": 5,
-    "href": "/speaking"
-   },
-   {
-    "id": "vi-5",
-    "kind": "rehearse",
-    "title": "Rehearse again, faster",
-    "bnTitle": "আবার, আরও দ্রুত",
-    "minutes": 6,
-    "href": "/rehearse/visa-officer"
-   }
-  ]
- },
- {
-  "id": "client-call",
-  "wordIds": [
-   "w-deadline",
-   "w-invoice",
-   "w-budget",
-   "w-estimate",
-   "w-requirement",
-   "w-confirm",
-   "w-revise",
-   "w-feedback",
-   "w-available",
-   "w-deliver",
-   "w-proposal",
-   "w-milestone",
-   "w-scope",
-   "w-approve",
-   "w-contract",
-   "w-rate",
-   "w-clarify",
-   "w-priority",
-   "w-urgent",
-   "w-portfolio",
-   "w-negotiate",
-   "w-extend",
-   "w-attach",
-   "w-review"
-  ],
-  "title": "Client call",
-  "bnTitle": "ক্লায়েন্ট কল",
-  "forWhom": "Freelancers on Upwork or Fiverr talking to a client",
-  "dateQuestion": "When is the call?",
-  "steps": [
-   {
-    "id": "cc-1",
-    "kind": "phrases",
-    "title": "Ask for details and confirm scope",
-    "bnTitle": "বিস্তারিত জানতে চাওয়া",
-    "minutes": 4,
-    "href": "/say?mission=client-call"
-   },
-   {
-    "id": "cc-2",
-    "kind": "fixes",
-    "title": "Red pen: office English",
-    "bnTitle": "অফিসের ভুল",
-    "minutes": 3,
-    "href": "/fixes?category=office"
-   },
-   {
-    "id": "cc-3",
-    "kind": "rehearse",
-    "title": "Rehearse a first client call",
-    "bnTitle": "প্রথম কল রিহার্সাল",
-    "minutes": 6,
-    "href": "/rehearse/client-call"
-   },
-   {
-    "id": "cc-4",
-    "kind": "words",
-    "title": "Words for deadlines and money",
-    "bnTitle": "ডেডলাইন ও পেমেন্টের শব্দ",
-    "minutes": 4,
-    "href": "/vocabulary"
-   },
-   {
-    "id": "cc-5",
-    "kind": "rehearse",
-    "title": "Rehearse the call again",
-    "bnTitle": "আবার রিহার্সাল",
-    "minutes": 6,
-    "href": "/rehearse/client-call"
-   }
-  ]
- },
- {
-  "id": "ielts-speaking",
-  "wordIds": [
-   "w-experience",
-   "w-opportunity",
-   "w-achieve",
-   "w-confident",
-   "w-fluent",
-   "w-responsible",
-   "w-remember",
-   "w-purpose",
-   "w-opinion",
-   "w-however",
-   "w-although",
-   "w-advantage",
-   "w-disadvantage",
-   "w-compare",
-   "w-recommend",
-   "w-culture",
-   "w-festival",
-   "w-commute",
-   "w-crowded",
-   "w-hobby"
-  ],
-  "title": "IELTS speaking",
-  "bnTitle": "IELTS স্পিকিং",
-  "forWhom": "Parts 1, 2 and 3 of the speaking test",
-  "dateQuestion": "When is your speaking test?",
-  "steps": [
-   {
-    "id": "ie-1",
-    "kind": "prompt",
-    "title": "Part 2: speak for 2 minutes",
-    "bnTitle": "পার্ট ২: ২ মিনিট",
-    "minutes": 4,
-    "href": "/speaking#prompts"
-   },
-   {
-    "id": "ie-2",
-    "kind": "shadow",
-    "title": "Shadow natural linking",
-    "bnTitle": "শ্যাডোয়িং",
-    "minutes": 5,
-    "href": "/speaking"
-   },
-   {
-    "id": "ie-3",
-    "kind": "fixes",
-    "title": "Red pen: grammar slips",
-    "bnTitle": "গ্রামারের ভুল",
-    "minutes": 3,
-    "href": "/fixes?category=grammar"
-   },
-   {
-    "id": "ie-4",
-    "kind": "words",
-    "title": "Review your saved words",
-    "bnTitle": "শব্দ রিভিউ",
-    "minutes": 4,
-    "href": "/review"
-   },
-   {
-    "id": "ie-5",
-    "kind": "prompt",
-    "title": "Part 2 again, fewer pauses",
-    "bnTitle": "আবার, কম থেমে",
-    "minutes": 4,
-    "href": "/speaking#prompts"
-   }
-  ]
- },
- {
-  "id": "office",
-  "wordIds": [
-   "w-colleague",
-   "w-schedule",
-   "w-postpone",
-   "w-remind",
-   "w-remember",
-   "w-apologise",
-   "w-available",
-   "w-deadline",
-   "w-feedback",
-   "w-responsible",
-   "w-agenda",
-   "w-submit",
-   "w-attend",
-   "w-task",
-   "w-assign",
-   "w-overtime",
-   "w-appraisal",
-   "w-policy",
-   "w-request",
-   "w-handover",
-   "w-efficient",
-   "w-suggestion",
-   "w-advice",
-   "w-advise"
-  ],
-  "title": "New office job",
-  "bnTitle": "নতুন অফিস",
-  "forWhom": "Meetings, emails and small talk at work",
-  "dateQuestion": "When do you start?",
-  "steps": [
-   {
-    "id": "of-1",
-    "kind": "fixes",
-    "title": "Red pen: “revert back”, “do the needful”",
-    "bnTitle": "অফিসের ভুল",
-    "minutes": 3,
-    "href": "/fixes?category=office"
-   },
-   {
-    "id": "of-2",
-    "kind": "phrases",
-    "title": "Ask for time, say you're late",
-    "bnTitle": "সময় চাওয়া, দেরির কথা",
-    "minutes": 4,
-    "href": "/say?mission=office"
-   },
-   {
-    "id": "of-3",
-    "kind": "rehearse",
-    "title": "Rehearse the morning stand-up",
-    "bnTitle": "মর্নিং মিটিং",
-    "minutes": 5,
-    "href": "/rehearse/standup"
-   },
-   {
-    "id": "of-4",
-    "kind": "words",
-    "title": "Office words",
-    "bnTitle": "অফিসের শব্দ",
-    "minutes": 4,
-    "href": "/vocabulary"
-   }
-  ]
- },
- {
-  "id": "going-abroad",
-  "wordIds": [
-   "w-queue",
-   "w-luggage",
-   "w-delay",
-   "w-receipt",
-   "w-refund",
-   "w-borrow",
-   "w-lend",
-   "w-accommodation",
-   "w-departure",
-   "w-arrival",
-   "w-customs",
-   "w-declare",
-   "w-aisle",
-   "w-fare",
-   "w-platform",
-   "w-directions",
-   "w-exchange",
-   "w-rent",
-   "w-deposit",
-   "w-lose",
-   "w-loose"
-  ],
-  "title": "Going abroad",
-  "bnTitle": "বিদেশে যাওয়া",
-  "forWhom": "Airport, shops and daily life in a new country",
-  "dateQuestion": "When is your flight?",
-  "steps": [
-   {
-    "id": "ga-1",
-    "kind": "phrases",
-    "title": "Ask for help politely",
-    "bnTitle": "ভদ্রভাবে সাহায্য চাওয়া",
-    "minutes": 4,
-    "href": "/say?mission=going-abroad"
-   },
-   {
-    "id": "ga-2",
-    "kind": "rehearse",
-    "title": "Rehearse ordering at a café",
-    "bnTitle": "ক্যাফেতে অর্ডার",
-    "minutes": 4,
-    "href": "/rehearse/cafe"
-   },
-   {
-    "id": "ga-3",
-    "kind": "fixes",
-    "title": "Red pen: daily-life slips",
-    "bnTitle": "প্রতিদিনের ভুল",
-    "minutes": 3,
-    "href": "/fixes?category=daily"
-   },
-   {
-    "id": "ga-4",
-    "kind": "shadow",
-    "title": "Shadow airport lines",
-    "bnTitle": "শ্যাডোয়িং",
-    "minutes": 5,
-    "href": "/speaking"
-   }
-  ]
- },
- {
-  "id": "call-centre",
-  "title": "Call-centre job",
-  "bnTitle": "কল সেন্টারের চাকরি",
-  "forWhom": "Interviews and calls for customer-service jobs",
-  "dateQuestion": "When is your interview or first shift?",
-  "wordIds": [
-   "w-customer",
-   "w-complaint",
-   "w-inconvenience",
-   "w-resolve",
-   "w-verify",
-   "w-account",
-   "w-hold",
-   "w-transfer",
-   "w-assist",
-   "w-issue",
-   "w-patience",
-   "w-escalate",
-   "w-satisfaction",
-   "w-query",
-   "w-apologise"
-  ],
-  "steps": [
-   {
-    "id": "cs-1",
-    "kind": "phrases",
-    "title": "Open and close a call politely",
-    "bnTitle": "কল শুরু ও শেষ করা",
-    "minutes": 4,
-    "href": "/say?mission=call-centre"
-   },
-   {
-    "id": "cs-2",
-    "kind": "words",
-    "title": "Customer-service words",
-    "bnTitle": "গ্রাহকসেবার শব্দ",
-    "minutes": 5,
-    "href": "/vocabulary"
-   },
-   {
-    "id": "cs-3",
-    "kind": "rehearse",
-    "title": "Rehearse an angry-customer call",
-    "bnTitle": "রাগী গ্রাহকের কল",
-    "minutes": 6,
-    "href": "/rehearse/angry-customer"
-   },
-   {
-    "id": "cs-4",
-    "kind": "shadow",
-    "title": "Shadow calm, clear lines",
-    "bnTitle": "শ্যাডোয়িং",
-    "minutes": 5,
-    "href": "/speaking"
-   },
-   {
-    "id": "cs-5",
-    "kind": "rehearse",
-    "title": "Rehearse the call-centre interview",
-    "bnTitle": "কল সেন্টার ইন্টারভিউ",
-    "minutes": 6,
-    "href": "/rehearse/call-centre-interview"
-   },
-   {
-    "id": "cs-6",
-    "kind": "fixes",
-    "title": "Red pen: phone English",
-    "bnTitle": "ফোনের ইংরেজির ভুল",
-    "minutes": 3,
-    "href": "/fixes?category=office"
-   }
-  ]
- },
- {
-  "id": "presentation",
-  "title": "Presentation",
-  "bnTitle": "প্রেজেন্টেশন",
-  "forWhom": "Office presentations, thesis defences and class talks",
-  "dateQuestion": "When are you presenting?",
-  "wordIds": [
-   "w-agenda",
-   "w-briefly",
-   "w-highlight",
-   "w-summarise",
-   "w-conclusion",
-   "w-audience",
-   "w-however",
-   "w-compare",
-   "w-mention",
-   "w-advantage",
-   "w-disadvantage",
-   "w-recommend"
-  ],
-  "steps": [
-   {
-    "id": "pr-1",
-    "kind": "phrases",
-    "title": "Signposts: first, next, to sum up",
-    "bnTitle": "কথার পথনির্দেশ",
-    "minutes": 4,
-    "href": "/say?mission=presentation"
-   },
-   {
-    "id": "pr-2",
-    "kind": "words",
-    "title": "Presentation words",
-    "bnTitle": "প্রেজেন্টেশনের শব্দ",
-    "minutes": 5,
-    "href": "/vocabulary"
-   },
-   {
-    "id": "pr-3",
-    "kind": "prompt",
-    "title": "Two minutes: present your project",
-    "bnTitle": "২ মিনিটে প্রজেক্ট",
-    "minutes": 4,
-    "href": "/speaking#prompts"
-   },
-   {
-    "id": "pr-4",
-    "kind": "rehearse",
-    "title": "Rehearse the Q&A after your talk",
-    "bnTitle": "প্রশ্নোত্তর পর্ব",
-    "minutes": 6,
-    "href": "/rehearse/presentation-qa"
-   },
-   {
-    "id": "pr-5",
-    "kind": "shadow",
-    "title": "Shadow strong openings",
-    "bnTitle": "শ্যাডোয়িং",
-    "minutes": 5,
-    "href": "/speaking"
-   }
-  ]
- },
- {
-  "id": "doctor-visit",
-  "title": "Doctor's visit abroad",
-  "bnTitle": "বিদেশে ডাক্তার দেখানো",
-  "forWhom": "Explaining symptoms to a GP, pharmacist or hospital",
-  "dateQuestion": "When is your appointment?",
-  "wordIds": [
-   "w-symptom",
-   "w-prescription",
-   "w-pharmacy",
-   "w-allergic",
-   "w-fever",
-   "w-emergency",
-   "w-insurance",
-   "w-dizzy",
-   "w-swollen",
-   "w-cough",
-   "w-headache",
-   "w-register",
-   "w-appointment"
-  ],
-  "steps": [
-   {
-    "id": "dv-1",
-    "kind": "phrases",
-    "title": "Describe where it hurts",
-    "bnTitle": "কোথায় ব্যথা বলা",
-    "minutes": 4,
-    "href": "/say?mission=doctor-visit"
-   },
-   {
-    "id": "dv-2",
-    "kind": "words",
-    "title": "Health words",
-    "bnTitle": "স্বাস্থ্যের শব্দ",
-    "minutes": 5,
-    "href": "/vocabulary"
-   },
-   {
-    "id": "dv-3",
-    "kind": "rehearse",
-    "title": "Rehearse a GP appointment",
-    "bnTitle": "ডাক্তারের সাথে রিহার্সাল",
-    "minutes": 5,
-    "href": "/rehearse/gp-appointment"
-   },
-   {
-    "id": "dv-4",
-    "kind": "rehearse",
-    "title": "Rehearse at the pharmacy",
-    "bnTitle": "ফার্মেসিতে",
-    "minutes": 3,
-    "href": "/rehearse/pharmacy"
-   }
-  ]
- },
- {
-  "id": "new-neighbours",
-  "title": "Making friends abroad",
-  "bnTitle": "বিদেশে বন্ধু বানানো",
-  "forWhom": "Small talk with neighbours, classmates and colleagues",
-  "dateQuestion": "When do you move?",
-  "wordIds": [
-   "w-neighbour",
-   "w-invite",
-   "w-hobby",
-   "w-culture",
-   "w-festival",
-   "w-celebrate",
-   "w-familiar",
-   "w-comfortable",
-   "w-awkward",
-   "w-homesick",
-   "w-chat",
-   "w-polite",
-   "w-generous",
-   "w-rent",
-   "w-landlord"
-  ],
-  "steps": [
-   {
-    "id": "nn-1",
-    "kind": "phrases",
-    "title": "Start and keep a small talk going",
-    "bnTitle": "আলাপ শুরু করা",
-    "minutes": 4,
-    "href": "/say?mission=new-neighbours"
-   },
-   {
-    "id": "nn-2",
-    "kind": "rehearse",
-    "title": "Rehearse meeting your neighbour",
-    "bnTitle": "প্রতিবেশীর সাথে আলাপ",
-    "minutes": 4,
-    "href": "/rehearse/neighbour"
-   },
-   {
-    "id": "nn-3",
-    "kind": "words",
-    "title": "Social words",
-    "bnTitle": "আড্ডার শব্দ",
-    "minutes": 5,
-    "href": "/vocabulary"
-   },
-   {
-    "id": "nn-4",
-    "kind": "rehearse",
-    "title": "Rehearse a call with your landlord",
-    "bnTitle": "বাড়িওয়ালার সাথে কথা",
-    "minutes": 4,
-    "href": "/rehearse/landlord"
-   },
-   {
-    "id": "nn-5",
-    "kind": "fixes",
-    "title": "Red pen: daily-life slips",
-    "bnTitle": "প্রতিদিনের ভুল",
-    "minutes": 3,
-    "href": "/fixes?category=daily"
-   }
-  ]
- },
- {
-  "id": "salary-talk",
-  "title": "Salary and promotion talk",
-  "bnTitle": "বেতন ও পদোন্নতির আলোচনা",
-  "forWhom": "Negotiating an offer, asking for a raise or a promotion",
-  "dateQuestion": "When is the conversation?",
-  "wordIds": [
-   "b-leverage",
-   "b-counteroffer",
-   "b-valuation",
-   "b-retain",
-   "b-increment",
-   "b-competency",
-   "b-objective",
-   "b-recognition",
-   "b-assertive",
-   "b-candid",
-   "b-track-record",
-   "b-decisive"
-  ],
-  "steps": [
-   {
-    "id": "st-1",
-    "kind": "phrases",
-    "title": "Phrases for asking for more",
-    "bnTitle": "বেশি চাওয়ার ভাষা",
-    "minutes": 4,
-    "href": "/say?mission=job-interview"
-   },
-   {
-    "id": "st-2",
-    "kind": "grammar",
-    "title": "Polite requests that still sound firm",
-    "bnTitle": "ভদ্র কিন্তু দৃঢ় অনুরোধ",
-    "minutes": 5,
-    "href": "/grammar/polite-requests"
-   },
-   {
-    "id": "st-3",
-    "kind": "rehearse",
-    "title": "Rehearse the salary negotiation",
-    "bnTitle": "বেতন নিয়ে রিহার্সাল",
-    "minutes": 4,
-    "href": "/rehearse/salary-talk"
-   },
-   {
-    "id": "st-4",
-    "kind": "rehearse",
-    "title": "Rehearse the job offer call",
-    "bnTitle": "চাকরির প্রস্তাবের ফোন",
-    "minutes": 5,
-    "href": "/rehearse/job-offer-call"
-   },
-   {
-    "id": "st-5",
-    "kind": "prompt",
-    "title": "Explain why you deserve a promotion",
-    "bnTitle": "পদোন্নতির যুক্তি",
-    "minutes": 3,
-    "href": "/speaking#prompts"
-   },
-   {
-    "id": "st-6",
-    "kind": "rehearse",
-    "title": "Rehearse asking for a promotion",
-    "bnTitle": "প্রমোশন চাওয়ার রিহার্সাল",
-    "minutes": 6,
-    "href": "/rehearse/performance-review"
-   }
-  ]
- },
- {
-  "id": "study-abroad",
-  "title": "Study abroad",
-  "bnTitle": "বিদেশে উচ্চশিক্ষা",
-  "forWhom": "Admissions interviews, visa follow-ups and your first weeks at university",
-  "dateQuestion": "When does your programme start?",
-  "wordIds": [
-   "b-supervisor",
-   "b-research-question",
-   "b-methodology",
-   "b-literature-review",
-   "b-statement-of-purpose",
-   "b-plagiarism",
-   "b-cite",
-   "b-hypothesis",
-   "b-empirical",
-   "b-peer-review",
-   "b-interdisciplinary",
-   "b-rigorous",
-   "b-limitation"
-  ],
-  "steps": [
-   {
-    "id": "sa-1",
-    "kind": "story",
-    "title": "Read: the research years",
-    "bnTitle": "গল্প: গবেষণার দিনগুলো",
-    "minutes": 6,
-    "href": "/stories/campus-1"
-   },
-   {
-    "id": "sa-2",
-    "kind": "rehearse",
-    "title": "Rehearse the tough visa follow-ups",
-    "bnTitle": "ভিসার কঠিন প্রশ্ন",
-    "minutes": 5,
-    "href": "/rehearse/embassy-followup"
-   },
-   {
-    "id": "sa-3",
-    "kind": "grammar",
-    "title": "Hedging like an academic",
-    "bnTitle": "একাডেমিক সতর্ক ভাষা",
-    "minutes": 5,
-    "href": "/grammar/hedging-language"
-   },
-   {
-    "id": "sa-4",
-    "kind": "rehearse",
-    "title": "Meet your supervisor",
-    "bnTitle": "সুপারভাইজারের সাথে মিটিং",
-    "minutes": 6,
-    "href": "/rehearse/academic-supervisor"
-   },
-   {
-    "id": "sa-5",
-    "kind": "words",
-    "title": "Academic words",
-    "bnTitle": "একাডেমিক শব্দ",
-    "minutes": 5,
-    "href": "/vocabulary"
-   },
-   {
-    "id": "sa-6",
-    "kind": "rehearse",
-    "title": "Handle a hostile conference question",
-    "bnTitle": "সম্মেলনে কঠিন প্রশ্ন",
-    "minutes": 5,
-    "href": "/rehearse/conference-qa"
-   }
-  ]
- },
- {
-  "id": "ielts-writing",
-  "title": "IELTS Writing Task 2",
-  "bnTitle": "আইইএলটিএস রাইটিং",
-  "forWhom": "Essays that score Band 7 and above",
-  "dateQuestion": "When is your test?",
-  "wordIds": [
-   "b-curriculum",
-   "b-sedentary",
-   "b-food-security",
-   "b-remittance",
-   "b-brain-drain",
-   "b-ageing-population",
-   "b-inequality",
-   "b-sustainable",
-   "b-detrimental",
-   "b-feasible",
-   "b-on-balance",
-   "b-proficiency"
-  ],
-  "steps": [
-   {
-    "id": "iw-1",
-    "kind": "story",
-    "title": "Read: Band 8 diary, writing",
-    "bnTitle": "গল্প: রাইটিংয়ের ডায়েরি",
-    "minutes": 6,
-    "href": "/stories/ielts2-1"
-   },
-   {
-    "id": "iw-2",
-    "kind": "grammar",
-    "title": "Discourse markers",
-    "bnTitle": "যুক্তির সংযোজক",
-    "minutes": 5,
-    "href": "/grammar/discourse-markers"
-   },
-   {
-    "id": "iw-3",
-    "kind": "grammar",
-    "title": "Nominalisation for formal style",
-    "bnTitle": "বিশেষ্যকরণ",
-    "minutes": 5,
-    "href": "/grammar/nominalisation"
-   },
-   {
-    "id": "iw-4",
-    "kind": "fixes",
-    "title": "Red pen: academic mistakes",
-    "bnTitle": "একাডেমিক ভুল",
-    "minutes": 4,
-    "href": "/fixes?category=grammar"
-   },
-   {
-    "id": "iw-5",
-    "kind": "prompt",
-    "title": "Argue both sides, then give your view",
-    "bnTitle": "দুই দিক, তারপর মত",
-    "minutes": 4,
-    "href": "/speaking#prompts"
-   },
-   {
-    "id": "iw-6",
-    "kind": "grammar",
-    "title": "Formal and informal register",
-    "bnTitle": "আনুষ্ঠানিকতার মাত্রা",
-    "minutes": 5,
-    "href": "/grammar/register-formality"
-   }
-  ]
- },
- {
-  "id": "lead-meetings",
-  "title": "Lead meetings and negotiate",
-  "bnTitle": "মিটিং পরিচালনা ও দর-কষাকষি",
-  "forWhom": "Team leads and managers who run meetings in English",
-  "dateQuestion": "When is the big meeting?",
-  "wordIds": [
-   "b-consensus",
-   "b-stakeholder",
-   "b-deliverable",
-   "b-key-performance-indicator",
-   "b-batna",
-   "b-anchor",
-   "b-win-win",
-   "b-concession",
-   "b-memorandum-of-understanding",
-   "b-delegate",
-   "b-accountability",
-   "b-candour",
-   "b-pivot"
-  ],
-  "steps": [
-   {
-    "id": "lm-1",
-    "kind": "phrases",
-    "title": "Run the meeting: park, recap, assign",
-    "bnTitle": "মিটিং চালানোর ভাষা",
-    "minutes": 4,
-    "href": "/say?mission=office"
-   },
-   {
-    "id": "lm-2",
-    "kind": "story",
-    "title": "Read: notes from the boardroom",
-    "bnTitle": "গল্প: বোর্ডরুমের নোট",
-    "minutes": 6,
-    "href": "/stories/boardroom-1"
-   },
-   {
-    "id": "lm-3",
-    "kind": "rehearse",
-    "title": "Defend your budget",
-    "bnTitle": "বাজেট রক্ষা",
-    "minutes": 6,
-    "href": "/rehearse/budget-defence"
-   },
-   {
-    "id": "lm-4",
-    "kind": "rehearse",
-    "title": "Negotiate with a supplier",
-    "bnTitle": "সরবরাহকারীর সাথে দর-কষাকষি",
-    "minutes": 6,
-    "href": "/rehearse/supplier-negotiation"
-   },
-   {
-    "id": "lm-5",
-    "kind": "rehearse",
-    "title": "Mediate a team conflict",
-    "bnTitle": "টিমের বিরোধ মেটানো",
-    "minutes": 6,
-    "href": "/rehearse/mediation"
-   },
-   {
-    "id": "lm-6",
-    "kind": "grammar",
-    "title": "Cleft sentences for emphasis",
-    "bnTitle": "জোর দেওয়ার বাক্য",
-    "minutes": 5,
-    "href": "/grammar/cleft-sentences"
-   }
-  ]
- },
- {
-  "id": "public-speaking",
-  "title": "Public speaking and media",
-  "bnTitle": "জনসমক্ষে বক্তৃতা ও মিডিয়া",
-  "forWhom": "Conference talks, interviews with journalists and press briefings",
-  "dateQuestion": "When do you speak?",
-  "wordIds": [
-   "b-rhetoric",
-   "b-ethos",
-   "b-pathos",
-   "b-logos",
-   "b-anecdote",
-   "b-rhetorical-question",
-   "b-persuasive",
-   "b-eloquent",
-   "b-compelling",
-   "b-credibility",
-   "b-composure",
-   "b-evasive",
-   "b-candid",
-   "b-articulate"
-  ],
-  "steps": [
-   {
-    "id": "ps-1",
-    "kind": "story",
-    "title": "Read: the debate club",
-    "bnTitle": "গল্প: বিতর্ক ক্লাব",
-    "minutes": 6,
-    "href": "/stories/ideas-4"
-   },
-   {
-    "id": "ps-2",
-    "kind": "shadow",
-    "title": "Shadow confident advanced lines",
-    "bnTitle": "উন্নত বাক্যে শ্যাডোয়িং",
-    "minutes": 5,
-    "href": "/speaking"
-   },
-   {
-    "id": "ps-3",
-    "kind": "rehearse",
-    "title": "Radio interview",
-    "bnTitle": "রেডিও সাক্ষাৎকার",
-    "minutes": 6,
-    "href": "/rehearse/media-interview"
-   },
-   {
-    "id": "ps-4",
-    "kind": "grammar",
-    "title": "Inversion for impact",
-    "bnTitle": "উল্টো ক্রমে জোর",
-    "minutes": 5,
-    "href": "/grammar/inversion"
-   },
-   {
-    "id": "ps-5",
-    "kind": "rehearse",
-    "title": "Press conference after a crisis",
-    "bnTitle": "সংকটের পর সংবাদ সম্মেলন",
-    "minutes": 6,
-    "href": "/rehearse/crisis-press"
-   },
-   {
-    "id": "ps-6",
-    "kind": "prompt",
-    "title": "Respond to public criticism",
-    "bnTitle": "সমালোচনার জবাব",
-    "minutes": 4,
-    "href": "/speaking#prompts"
-   }
-  ]
- },
- {
-  "id": "settle-abroad",
-  "title": "Settle in a new country",
-  "bnTitle": "নতুন দেশে থিতু হওয়া",
-  "forWhom": "Your first month abroad: bank, phone, flat, doctor and school",
-  "dateQuestion": "When do you land?",
-  "wordIds": [
-   "b-permanent-residence",
-   "b-biometrics",
-   "b-culture-shock",
-   "b-social-insurance-number",
-   "b-health-card",
-   "b-canadian-experience",
-   "b-networking",
-   "b-small-talk",
-   "b-family-doctor",
-   "b-walk-in-clinic",
-   "b-diaspora",
-   "b-belonging",
-   "b-assimilate"
-  ],
-  "steps": [
-   {
-    "id": "se-1",
-    "kind": "story",
-    "title": "Read: a new life in Toronto",
-    "bnTitle": "গল্প: টরন্টোয় নতুন জীবন",
-    "minutes": 6,
-    "href": "/stories/abroad-1"
-   },
-   {
-    "id": "se-2",
-    "kind": "rehearse",
-    "title": "Get a phone plan",
-    "bnTitle": "মোবাইল প্ল্যান",
-    "minutes": 4,
-    "href": "/rehearse/phone-plan"
-   },
-   {
-    "id": "se-3",
-    "kind": "rehearse",
-    "title": "Open a bank account",
-    "bnTitle": "ব্যাংক অ্যাকাউন্ট",
-    "minutes": 5,
-    "href": "/rehearse/bank-account"
-   },
-   {
-    "id": "se-4",
-    "kind": "rehearse",
-    "title": "Negotiate your rent",
-    "bnTitle": "ভাড়া নিয়ে দর-কষাকষি",
-    "minutes": 5,
-    "href": "/rehearse/rent-negotiation"
-   },
-   {
-    "id": "se-5",
-    "kind": "rehearse",
-    "title": "Book at the clinic",
-    "bnTitle": "ক্লিনিকে সময় নেওয়া",
-    "minutes": 3,
-    "href": "/rehearse/doctor-reception"
-   },
-   {
-    "id": "se-6",
-    "kind": "rehearse",
-    "title": "Parent–teacher meeting",
-    "bnTitle": "শিক্ষকের সাথে মিটিং",
-    "minutes": 5,
-    "href": "/rehearse/parent-teacher"
-   }
-  ]
- },
- {
-  "id": "airport-travel",
-  "title": "Flights and airports",
-  "bnTitle": "বিমানবন্দর ও ফ্লাইট",
-  "forWhom": "Check-in, transit, lost bags, delays and hotel arrival",
-  "dateQuestion": "When do you fly?",
-  "wordIds": [
-   "b-itinerary",
-   "w-accommodation",
-   "b-check-in",
-   "b-excess-baggage",
-   "b-overweight",
-   "w-departure",
-   "w-customs",
-   "w-declare",
-   "b-disembark",
-   "b-jet-lagged",
-   "b-book",
-   "b-souvenir",
-   "b-permit",
-   "b-checkpoint"
-  ],
-  "steps": [
-   {
-    "id": "at-1",
-    "kind": "phrases",
-    "title": "Airport phrases",
-    "bnTitle": "বিমানবন্দরের ভাষা",
-    "minutes": 4,
-    "href": "/say?mission=airport-travel"
-   },
-   {
-    "id": "at-2",
-    "kind": "rehearse",
-    "title": "Check in for your flight",
-    "bnTitle": "চেক-ইন",
-    "minutes": 4,
-    "href": "/rehearse/airport-checkin"
-   },
-   {
-    "id": "at-3",
-    "kind": "rehearse",
-    "title": "Report a lost bag",
-    "bnTitle": "হারানো ব্যাগ",
-    "minutes": 5,
-    "href": "/rehearse/lost-luggage"
-   },
-   {
-    "id": "at-4",
-    "kind": "story",
-    "title": "Read: backpack Bangladesh",
-    "bnTitle": "গল্প: ব্যাকপ্যাকে বাংলাদেশ",
-    "minutes": 6,
-    "href": "/stories/travel-9"
-   },
-   {
-    "id": "at-5",
-    "kind": "rehearse",
-    "title": "Handle a cancelled flight",
-    "bnTitle": "ফ্লাইট বাতিল",
-    "minutes": 5,
-    "href": "/rehearse/flight-cancelled"
-   },
-   {
-    "id": "at-6",
-    "kind": "rehearse",
-    "title": "Clear immigration",
-    "bnTitle": "ইমিগ্রেশন",
-    "minutes": 4,
-    "href": "/rehearse/immigration-desk"
-   }
-  ]
- },
- {
-  "id": "freelance-work",
-  "title": "Freelance clients",
-  "bnTitle": "ফ্রিল্যান্স ক্লায়েন্ট",
-  "forWhom": "Upwork and Fiverr calls, proposals, feedback and getting paid",
-  "dateQuestion": "When is your client call?",
-  "wordIds": [
-   "b-scope-creep",
-   "b-quotation",
-   "b-breakdown",
-   "b-expectation",
-   "b-professionalism",
-   "w-milestone",
-   "b-deliverable",
-   "b-revised",
-   "b-compensation",
-   "b-condition",
-   "b-assertive",
-   "b-unreasonable",
-   "b-phase"
-  ],
-  "steps": [
-   {
-    "id": "fw-1",
-    "kind": "phrases",
-    "title": "Freelance phrases",
-    "bnTitle": "ফ্রিল্যান্সের ভাষা",
-    "minutes": 4,
-    "href": "/say?mission=freelance-work"
-   },
-   {
-    "id": "fw-2",
-    "kind": "rehearse",
-    "title": "First call with a new client",
-    "bnTitle": "নতুন ক্লায়েন্টের সাথে প্রথম কল",
-    "minutes": 5,
-    "href": "/rehearse/freelance-discovery"
-   },
-   {
-    "id": "fw-3",
-    "kind": "rehearse",
-    "title": "Client wants extra work",
-    "bnTitle": "বাড়তি কাজের আবদার",
-    "minutes": 5,
-    "href": "/rehearse/scope-creep"
-   },
-   {
-    "id": "fw-4",
-    "kind": "rehearse",
-    "title": "Client unhappy with the design",
-    "bnTitle": "অখুশি ক্লায়েন্ট",
-    "minutes": 5,
-    "href": "/rehearse/freelance-feedback"
-   },
-   {
-    "id": "fw-5",
-    "kind": "story",
-    "title": "Read: a difficult client",
-    "bnTitle": "গল্প: ঝামেলার ক্লায়েন্ট",
-    "minutes": 5,
-    "href": "/stories/office-8"
-   },
-   {
-    "id": "fw-6",
-    "kind": "rehearse",
-    "title": "Client refuses to pay",
-    "bnTitle": "টাকা দিতে অস্বীকার",
-    "minutes": 6,
-    "href": "/rehearse/freelance-dispute"
-   }
-  ]
- },
- {
-  "id": "remote-job",
-  "title": "Remote job abroad",
-  "bnTitle": "বিদেশি কোম্পানিতে রিমোট চাকরি",
-  "forWhom": "Video interviews, async teamwork and time zones",
-  "dateQuestion": "When is your interview?",
-  "wordIds": [
-   "b-remotely",
-   "b-asynchronous",
-   "b-flexibility",
-   "b-isolated",
-   "b-hybrid",
-   "b-time-zone",
-   "b-overlap",
-   "b-productivity",
-   "b-routine",
-   "b-discipline",
-   "b-contingency-plan",
-   "b-unstable",
-   "b-distraction",
-   "b-empathy"
-  ],
-  "steps": [
-   {
-    "id": "rj-1",
-    "kind": "phrases",
-    "title": "Remote work phrases",
-    "bnTitle": "রিমোট কাজের ভাষা",
-    "minutes": 4,
-    "href": "/say?mission=remote-job"
-   },
-   {
-    "id": "rj-2",
-    "kind": "rehearse",
-    "title": "Remote video interview",
-    "bnTitle": "রিমোট ইন্টারভিউ",
-    "minutes": 6,
-    "href": "/rehearse/remote-interview"
-   },
-   {
-    "id": "rj-3",
-    "kind": "story",
-    "title": "Read: working from home",
-    "bnTitle": "গল্প: ঘরে বসে অফিস",
-    "minutes": 5,
-    "href": "/stories/office-7"
-   },
-   {
-    "id": "rj-4",
-    "kind": "rehearse",
-    "title": "Clarify a task over video",
-    "bnTitle": "কাজ বুঝে নেওয়া",
-    "minutes": 5,
-    "href": "/rehearse/remote-async"
-   },
-   {
-    "id": "rj-5",
-    "kind": "grammar",
-    "title": "Future continuous and perfect",
-    "bnTitle": "ভবিষ্যতের কাল",
-    "minutes": 5,
-    "href": "/grammar/future-continuous-perfect"
-   },
-   {
-    "id": "rj-6",
-    "kind": "rehearse",
-    "title": "Remote performance check-in",
-    "bnTitle": "কাজের মূল্যায়ন",
-    "minutes": 6,
-    "href": "/rehearse/remote-performance"
-   }
-  ]
- },
- {
-  "id": "sales-pitch",
-  "title": "Sell and pitch",
-  "bnTitle": "বিক্রি ও পিচ",
-  "forWhom": "Shop floor, B2B sales and handling objections",
-  "dateQuestion": "When is your pitch?",
-  "wordIds": [
-   "b-value-proposition",
-   "b-target-market",
-   "b-segment",
-   "b-niche",
-   "b-positioning",
-   "b-funnel",
-   "b-conversion-rate",
-   "b-brand",
-   "b-brand-loyalty",
-   "b-word-of-mouth",
-   "b-customer-acquisition-cost",
-   "b-lifetime-value",
-   "b-goodwill",
-   "b-differentiate"
-  ],
-  "steps": [
-   {
-    "id": "sp-1",
-    "kind": "phrases",
-    "title": "Sales phrases",
-    "bnTitle": "বিক্রির ভাষা",
-    "minutes": 4,
-    "href": "/say?mission=sales-pitch"
-   },
-   {
-    "id": "sp-2",
-    "kind": "rehearse",
-    "title": "Help a customer choose",
-    "bnTitle": "ক্রেতাকে সাহায্য",
-    "minutes": 4,
-    "href": "/rehearse/shop-sales"
-   },
-   {
-    "id": "sp-3",
-    "kind": "story",
-    "title": "Read: building Krishi Bazaar",
-    "bnTitle": "গল্প: কৃষি বাজার",
-    "minutes": 6,
-    "href": "/stories/startup-4"
-   },
-   {
-    "id": "sp-4",
-    "kind": "rehearse",
-    "title": "Pitch to a business",
-    "bnTitle": "ব্যবসায়ী ক্রেতার কাছে পিচ",
-    "minutes": 6,
-    "href": "/rehearse/b2b-pitch"
-   },
-   {
-    "id": "sp-5",
-    "kind": "rehearse",
-    "title": "Handle a price objection",
-    "bnTitle": "দামের আপত্তি",
-    "minutes": 6,
-    "href": "/rehearse/objection-handling"
-   },
-   {
-    "id": "sp-6",
-    "kind": "prompt",
-    "title": "Pitch an idea in one minute",
-    "bnTitle": "এক মিনিটের পিচ",
-    "minutes": 3,
-    "href": "/speaking#prompts"
-   }
-  ]
- },
- {
-  "id": "university-life",
-  "title": "University life abroad",
-  "bnTitle": "বিদেশে বিশ্ববিদ্যালয়ের জীবন",
-  "forWhom": "Office hours, group projects and seminars",
-  "dateQuestion": "When does term start?",
-  "wordIds": [
-   "b-supervisor",
-   "b-plagiarism",
-   "b-cite",
-   "b-paraphrase",
-   "b-draft",
-   "b-outline",
-   "b-procrastinate",
-   "b-thesis-statement",
-   "b-argument",
-   "b-critical-thinking",
-   "b-peer-review",
-   "w-deadline",
-   "b-elaborate"
-  ],
-  "steps": [
-   {
-    "id": "ul-1",
-    "kind": "phrases",
-    "title": "Campus phrases",
-    "bnTitle": "ক্যাম্পাসের ভাষা",
-    "minutes": 4,
-    "href": "/say?mission=university-life"
-   },
-   {
-    "id": "ul-2",
-    "kind": "rehearse",
-    "title": "Professor's office hours",
-    "bnTitle": "শিক্ষকের অফিস আওয়ার",
-    "minutes": 4,
-    "href": "/rehearse/office-hours"
-   },
-   {
-    "id": "ul-3",
-    "kind": "rehearse",
-    "title": "Group project conflict",
-    "bnTitle": "গ্রুপ প্রজেক্ট",
-    "minutes": 5,
-    "href": "/rehearse/group-project"
-   },
-   {
-    "id": "ul-4",
-    "kind": "story",
-    "title": "Read: Professor Nahar's lectures",
-    "bnTitle": "গল্প: অধ্যাপক নাহারের ক্লাস",
-    "minutes": 6,
-    "href": "/stories/lecture-1"
-   },
-   {
-    "id": "ul-5",
-    "kind": "rehearse",
-    "title": "Seminar discussion",
-    "bnTitle": "সেমিনারে আলোচনা",
-    "minutes": 6,
-    "href": "/rehearse/seminar-discussion"
-   },
-   {
-    "id": "ul-6",
-    "kind": "grammar",
-    "title": "Reporting verbs",
-    "bnTitle": "উদ্ধৃতির ক্রিয়া",
-    "minutes": 5,
-    "href": "/grammar/reporting-verbs"
-   }
-  ]
- },
- {
-  "id": "care-work",
-  "title": "Care and nursing jobs",
-  "bnTitle": "কেয়ার ও নার্সিং চাকরি",
-  "forWhom": "Care worker interviews, patients, handovers and families",
-  "dateQuestion": "When is your interview or first shift?",
-  "wordIds": [
-   "b-vital-signs",
-   "b-dehydration",
-   "b-fluid",
-   "w-symptom",
-   "b-chronic",
-   "b-dosage",
-   "b-patient-safety",
-   "b-compassion",
-   "b-dignity",
-   "b-palliative-care",
-   "b-burnout",
-   "b-incident-report",
-   "b-double-check",
-   "b-vigilant"
-  ],
-  "steps": [
-   {
-    "id": "cw-1",
-    "kind": "phrases",
-    "title": "Care phrases",
-    "bnTitle": "সেবার ভাষা",
-    "minutes": 4,
-    "href": "/say?mission=care-work"
-   },
-   {
-    "id": "cw-2",
-    "kind": "rehearse",
-    "title": "Care worker interview",
-    "bnTitle": "সেবাকর্মীর ইন্টারভিউ",
-    "minutes": 5,
-    "href": "/rehearse/care-interview"
-   },
-   {
-    "id": "cw-3",
-    "kind": "story",
-    "title": "Read: hospital corridors",
-    "bnTitle": "গল্প: হাসপাতালের করিডোর",
-    "minutes": 6,
-    "href": "/stories/health-1"
-   },
-   {
-    "id": "cw-4",
-    "kind": "rehearse",
-    "title": "Shift handover",
-    "bnTitle": "শিফট হস্তান্তর",
-    "minutes": 5,
-    "href": "/rehearse/care-handover"
-   },
-   {
-    "id": "cw-5",
-    "kind": "rehearse",
-    "title": "Speak to a worried relative",
-    "bnTitle": "উদ্বিগ্ন আত্মীয়",
-    "minutes": 6,
-    "href": "/rehearse/care-family"
-   },
-   {
-    "id": "cw-6",
-    "kind": "rehearse",
-    "title": "GP appointment",
-    "bnTitle": "ডাক্তারের সাথে",
-    "minutes": 5,
-    "href": "/rehearse/gp-appointment"
-   }
-  ]
- },
- {
-  "id": "social-events",
-  "title": "Parties, weddings and networking",
-  "bnTitle": "অনুষ্ঠান, বিয়ে ও নেটওয়ার্কিং",
-  "forWhom": "Small talk, toasts and making connections",
-  "dateQuestion": "When is the event?",
-  "wordIds": [
-   "b-small-talk",
-   "b-networking",
-   "b-gregarious",
-   "b-affable",
-   "b-convivial",
-   "b-genial",
-   "b-jovial",
-   "b-witty",
-   "b-reciprocate",
-   "b-gracious",
-   "b-memorable",
-   "b-camaraderie",
-   "b-rapport",
-   "w-awkward"
-  ],
-  "steps": [
-   {
-    "id": "se2-1",
-    "kind": "phrases",
-    "title": "Social phrases",
-    "bnTitle": "সামাজিক ভাষা",
-    "minutes": 4,
-    "href": "/say?mission=social-events"
-   },
-   {
-    "id": "se2-2",
-    "kind": "rehearse",
-    "title": "Small talk at a party",
-    "bnTitle": "হালকা আলাপ",
-    "minutes": 4,
-    "href": "/rehearse/party-small-talk"
-   },
-   {
-    "id": "se2-3",
-    "kind": "story",
-    "title": "Read: portraits in words",
-    "bnTitle": "গল্প: শব্দে আঁকা মুখ",
-    "minutes": 6,
-    "href": "/stories/portraits-1"
-   },
-   {
-    "id": "se2-4",
-    "kind": "rehearse",
-    "title": "Give a wedding toast",
-    "bnTitle": "বিয়ের বক্তৃতা",
-    "minutes": 4,
-    "href": "/rehearse/wedding-toast"
-   },
-   {
-    "id": "se2-5",
-    "kind": "rehearse",
-    "title": "Networking event",
-    "bnTitle": "নেটওয়ার্কিং",
-    "minutes": 5,
-    "href": "/rehearse/networking-event"
-   },
-   {
-    "id": "se2-6",
-    "kind": "grammar",
-    "title": "So, such, too, enough",
-    "bnTitle": "মাত্রা বোঝানো",
-    "minutes": 4,
-    "href": "/grammar/so-such-too-enough"
-   }
-  ]
- },
- {
-  "id": "police-legal",
-  "title": "Police, rights and lawyers",
-  "bnTitle": "পুলিশ, অধিকার ও আইনজীবী",
-  "forWhom": "Reporting crime, traffic stops and legal advice abroad",
-  "dateQuestion": "When is your appointment?",
-  "wordIds": [
-   "b-alibi",
-   "b-testify",
-   "b-witness-protection",
-   "b-custody",
-   "b-bail",
-   "b-charge",
-   "b-evidence",
-   "b-lease",
-   "b-eviction",
-   "b-general-diary",
-   "b-harassment",
-   "b-report",
-   "b-justice"
-  ],
-  "steps": [
-   {
-    "id": "pl-1",
-    "kind": "phrases",
-    "title": "Legal and police phrases",
-    "bnTitle": "পুলিশ ও আইনের ভাষা",
-    "minutes": 4,
-    "href": "/say?mission=police-legal"
-   },
-   {
-    "id": "pl-2",
-    "kind": "rehearse",
-    "title": "Report a stolen phone",
-    "bnTitle": "চুরির অভিযোগ",
-    "minutes": 5,
-    "href": "/rehearse/report-theft"
-   },
-   {
-    "id": "pl-3",
-    "kind": "rehearse",
-    "title": "Traffic stop",
-    "bnTitle": "ট্রাফিক পুলিশ",
-    "minutes": 4,
-    "href": "/rehearse/traffic-stop"
-   },
-   {
-    "id": "pl-4",
-    "kind": "story",
-    "title": "Read: the courtroom",
-    "bnTitle": "গল্প: আদালতের দিনলিপি",
-    "minutes": 6,
-    "href": "/stories/courtroom-1"
-   },
-   {
-    "id": "pl-5",
-    "kind": "rehearse",
-    "title": "Consult a lawyer",
-    "bnTitle": "আইনজীবীর পরামর্শ",
-    "minutes": 6,
-    "href": "/rehearse/lawyer-consult"
-   },
-   {
-    "id": "pl-6",
-    "kind": "rehearse",
-    "title": "Talk to your landlord",
-    "bnTitle": "বাড়িওয়ালার সাথে",
-    "minutes": 5,
-    "href": "/rehearse/landlord"
-   }
-  ]
- }
+  {
+    "id": "job-interview",
+    "wordIds": [
+      "w-strength",
+      "w-weakness",
+      "w-experience",
+      "w-achieve",
+      "w-reliable",
+      "w-colleague",
+      "w-opportunity",
+      "w-confident",
+      "w-salary",
+      "w-responsible",
+      "w-qualification",
+      "w-background",
+      "w-motivated",
+      "w-organised",
+      "w-handle",
+      "w-pressure",
+      "w-initiative",
+      "w-improve",
+      "w-candidate",
+      "w-teamwork",
+      "w-flexible",
+      "w-punctual"
+    ],
+    "title": "Job interview",
+    "bnTitle": "চাকরির ইন্টারভিউ",
+    "forWhom": "Viva boards, HR rounds and walk-in interviews",
+    "dateQuestion": "When is your interview?",
+    "steps": [
+      {
+        "id": "ji-1",
+        "kind": "phrases",
+        "title": "Introduce yourself without “Myself…”",
+        "bnTitle": "নিজের পরিচয়",
+        "minutes": 4,
+        "href": "/say?mission=job-interview"
+      },
+      {
+        "id": "ji-2",
+        "kind": "fixes",
+        "title": "Red pen: interview mistakes",
+        "bnTitle": "সাধারণ ভুল",
+        "minutes": 3,
+        "href": "/fixes?category=introductions"
+      },
+      {
+        "id": "ji-3",
+        "kind": "rehearse",
+        "title": "Rehearse the HR round",
+        "bnTitle": "HR রাউন্ড রিহার্সাল",
+        "minutes": 6,
+        "href": "/rehearse/hr-interview"
+      },
+      {
+        "id": "ji-4",
+        "kind": "shadow",
+        "title": "Shadow confident answers",
+        "bnTitle": "শ্যাডোয়িং",
+        "minutes": 5,
+        "href": "/speaking"
+      },
+      {
+        "id": "ji-5",
+        "kind": "prompt",
+        "title": "60 seconds: your biggest strength",
+        "bnTitle": "৬০ সেকেন্ডে বলুন",
+        "minutes": 3,
+        "href": "/speaking#prompts"
+      },
+      {
+        "id": "ji-6",
+        "kind": "rehearse",
+        "title": "Rehearse the full interview again",
+        "bnTitle": "আবার পুরো রিহার্সাল",
+        "minutes": 6,
+        "href": "/rehearse/hr-interview"
+      }
+    ]
+  },
+  {
+    "id": "visa-interview",
+    "wordIds": [
+      "w-purpose",
+      "w-sponsor",
+      "w-intend",
+      "w-scholarship",
+      "w-tuition",
+      "w-accommodation",
+      "w-document",
+      "w-confident",
+      "w-enrol",
+      "w-semester",
+      "w-degree",
+      "w-admission",
+      "w-transcript",
+      "w-financial",
+      "w-career",
+      "w-institution",
+      "w-temporary",
+      "w-embassy",
+      "w-genuine",
+      "w-statement"
+    ],
+    "title": "Visa interview",
+    "bnTitle": "ভিসা ইন্টারভিউ",
+    "forWhom": "Student and visitor visa appointments at an embassy",
+    "dateQuestion": "When is your appointment?",
+    "steps": [
+      {
+        "id": "vi-1",
+        "kind": "phrases",
+        "title": "Answer purpose-of-travel questions",
+        "bnTitle": "ভ্রমণের উদ্দেশ্য",
+        "minutes": 4,
+        "href": "/say?mission=visa-interview"
+      },
+      {
+        "id": "vi-2",
+        "kind": "rehearse",
+        "title": "Rehearse with the visa officer",
+        "bnTitle": "ভিসা অফিসারের সাথে রিহার্সাল",
+        "minutes": 6,
+        "href": "/rehearse/visa-officer"
+      },
+      {
+        "id": "vi-3",
+        "kind": "fixes",
+        "title": "Red pen: everyday slips",
+        "bnTitle": "ছোট ভুলগুলো",
+        "minutes": 3,
+        "href": "/fixes?category=daily"
+      },
+      {
+        "id": "vi-4",
+        "kind": "shadow",
+        "title": "Shadow short, clear answers",
+        "bnTitle": "শ্যাডোয়িং",
+        "minutes": 5,
+        "href": "/speaking"
+      },
+      {
+        "id": "vi-5",
+        "kind": "rehearse",
+        "title": "Rehearse again, faster",
+        "bnTitle": "আবার, আরও দ্রুত",
+        "minutes": 6,
+        "href": "/rehearse/visa-officer"
+      }
+    ]
+  },
+  {
+    "id": "client-call",
+    "wordIds": [
+      "w-deadline",
+      "w-invoice",
+      "w-budget",
+      "w-estimate",
+      "w-requirement",
+      "w-confirm",
+      "w-revise",
+      "w-feedback",
+      "w-available",
+      "w-deliver",
+      "w-proposal",
+      "w-milestone",
+      "w-scope",
+      "w-approve",
+      "w-contract",
+      "w-rate",
+      "w-clarify",
+      "w-priority",
+      "w-urgent",
+      "w-portfolio",
+      "w-negotiate",
+      "w-extend",
+      "w-attach",
+      "w-review"
+    ],
+    "title": "Client call",
+    "bnTitle": "ক্লায়েন্ট কল",
+    "forWhom": "Freelancers on Upwork or Fiverr talking to a client",
+    "dateQuestion": "When is the call?",
+    "steps": [
+      {
+        "id": "cc-1",
+        "kind": "phrases",
+        "title": "Ask for details and confirm scope",
+        "bnTitle": "বিস্তারিত জানতে চাওয়া",
+        "minutes": 4,
+        "href": "/say?mission=client-call"
+      },
+      {
+        "id": "cc-2",
+        "kind": "fixes",
+        "title": "Red pen: office English",
+        "bnTitle": "অফিসের ভুল",
+        "minutes": 3,
+        "href": "/fixes?category=office"
+      },
+      {
+        "id": "cc-3",
+        "kind": "rehearse",
+        "title": "Rehearse a first client call",
+        "bnTitle": "প্রথম কল রিহার্সাল",
+        "minutes": 6,
+        "href": "/rehearse/client-call"
+      },
+      {
+        "id": "cc-4",
+        "kind": "words",
+        "title": "Words for deadlines and money",
+        "bnTitle": "ডেডলাইন ও পেমেন্টের শব্দ",
+        "minutes": 4,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "cc-5",
+        "kind": "rehearse",
+        "title": "Rehearse the call again",
+        "bnTitle": "আবার রিহার্সাল",
+        "minutes": 6,
+        "href": "/rehearse/client-call"
+      }
+    ]
+  },
+  {
+    "id": "ielts-speaking",
+    "wordIds": [
+      "w-experience",
+      "w-opportunity",
+      "w-achieve",
+      "w-confident",
+      "w-fluent",
+      "w-responsible",
+      "w-remember",
+      "w-purpose",
+      "w-opinion",
+      "w-however",
+      "w-although",
+      "w-advantage",
+      "w-disadvantage",
+      "w-compare",
+      "w-recommend",
+      "w-culture",
+      "w-festival",
+      "w-commute",
+      "w-crowded",
+      "w-hobby"
+    ],
+    "title": "IELTS speaking",
+    "bnTitle": "IELTS স্পিকিং",
+    "forWhom": "Parts 1, 2 and 3 of the speaking test",
+    "dateQuestion": "When is your speaking test?",
+    "steps": [
+      {
+        "id": "ie-1",
+        "kind": "prompt",
+        "title": "Part 2: speak for 2 minutes",
+        "bnTitle": "পার্ট ২: ২ মিনিট",
+        "minutes": 4,
+        "href": "/speaking#prompts"
+      },
+      {
+        "id": "ie-2",
+        "kind": "shadow",
+        "title": "Shadow natural linking",
+        "bnTitle": "শ্যাডোয়িং",
+        "minutes": 5,
+        "href": "/speaking"
+      },
+      {
+        "id": "ie-3",
+        "kind": "fixes",
+        "title": "Red pen: grammar slips",
+        "bnTitle": "গ্রামারের ভুল",
+        "minutes": 3,
+        "href": "/fixes?category=grammar"
+      },
+      {
+        "id": "ie-4",
+        "kind": "words",
+        "title": "Review your saved words",
+        "bnTitle": "শব্দ রিভিউ",
+        "minutes": 4,
+        "href": "/review"
+      },
+      {
+        "id": "ie-5",
+        "kind": "prompt",
+        "title": "Part 2 again, fewer pauses",
+        "bnTitle": "আবার, কম থেমে",
+        "minutes": 4,
+        "href": "/speaking#prompts"
+      }
+    ]
+  },
+  {
+    "id": "office",
+    "wordIds": [
+      "w-colleague",
+      "w-schedule",
+      "w-postpone",
+      "w-remind",
+      "w-remember",
+      "w-apologise",
+      "w-available",
+      "w-deadline",
+      "w-feedback",
+      "w-responsible",
+      "w-agenda",
+      "w-submit",
+      "w-attend",
+      "w-task",
+      "w-assign",
+      "w-overtime",
+      "w-appraisal",
+      "w-policy",
+      "w-request",
+      "w-handover",
+      "w-efficient",
+      "w-suggestion",
+      "w-advice",
+      "w-advise"
+    ],
+    "title": "New office job",
+    "bnTitle": "নতুন অফিস",
+    "forWhom": "Meetings, emails and small talk at work",
+    "dateQuestion": "When do you start?",
+    "steps": [
+      {
+        "id": "of-1",
+        "kind": "fixes",
+        "title": "Red pen: “revert back”, “do the needful”",
+        "bnTitle": "অফিসের ভুল",
+        "minutes": 3,
+        "href": "/fixes?category=office"
+      },
+      {
+        "id": "of-2",
+        "kind": "phrases",
+        "title": "Ask for time, say you're late",
+        "bnTitle": "সময় চাওয়া, দেরির কথা",
+        "minutes": 4,
+        "href": "/say?mission=office"
+      },
+      {
+        "id": "of-3",
+        "kind": "rehearse",
+        "title": "Rehearse the morning stand-up",
+        "bnTitle": "মর্নিং মিটিং",
+        "minutes": 5,
+        "href": "/rehearse/standup"
+      },
+      {
+        "id": "of-4",
+        "kind": "words",
+        "title": "Office words",
+        "bnTitle": "অফিসের শব্দ",
+        "minutes": 4,
+        "href": "/vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "going-abroad",
+    "wordIds": [
+      "w-queue",
+      "w-luggage",
+      "w-delay",
+      "w-receipt",
+      "w-refund",
+      "w-borrow",
+      "w-lend",
+      "w-accommodation",
+      "w-departure",
+      "w-arrival",
+      "w-customs",
+      "w-declare",
+      "w-aisle",
+      "w-fare",
+      "w-platform",
+      "w-directions",
+      "w-exchange",
+      "w-rent",
+      "w-deposit",
+      "w-lose",
+      "w-loose"
+    ],
+    "title": "Going abroad",
+    "bnTitle": "বিদেশে যাওয়া",
+    "forWhom": "Airport, shops and daily life in a new country",
+    "dateQuestion": "When is your flight?",
+    "steps": [
+      {
+        "id": "ga-1",
+        "kind": "phrases",
+        "title": "Ask for help politely",
+        "bnTitle": "ভদ্রভাবে সাহায্য চাওয়া",
+        "minutes": 4,
+        "href": "/say?mission=going-abroad"
+      },
+      {
+        "id": "ga-2",
+        "kind": "rehearse",
+        "title": "Rehearse ordering at a café",
+        "bnTitle": "ক্যাফেতে অর্ডার",
+        "minutes": 4,
+        "href": "/rehearse/cafe"
+      },
+      {
+        "id": "ga-3",
+        "kind": "fixes",
+        "title": "Red pen: daily-life slips",
+        "bnTitle": "প্রতিদিনের ভুল",
+        "minutes": 3,
+        "href": "/fixes?category=daily"
+      },
+      {
+        "id": "ga-4",
+        "kind": "shadow",
+        "title": "Shadow airport lines",
+        "bnTitle": "শ্যাডোয়িং",
+        "minutes": 5,
+        "href": "/speaking"
+      }
+    ]
+  },
+  {
+    "id": "call-centre",
+    "title": "Call-centre job",
+    "bnTitle": "কল সেন্টারের চাকরি",
+    "forWhom": "Interviews and calls for customer-service jobs",
+    "dateQuestion": "When is your interview or first shift?",
+    "wordIds": [
+      "w-customer",
+      "w-complaint",
+      "w-inconvenience",
+      "w-resolve",
+      "w-verify",
+      "w-account",
+      "w-hold",
+      "w-transfer",
+      "w-assist",
+      "w-issue",
+      "w-patience",
+      "w-escalate",
+      "w-satisfaction",
+      "w-query",
+      "w-apologise"
+    ],
+    "steps": [
+      {
+        "id": "cs-1",
+        "kind": "phrases",
+        "title": "Open and close a call politely",
+        "bnTitle": "কল শুরু ও শেষ করা",
+        "minutes": 4,
+        "href": "/say?mission=call-centre"
+      },
+      {
+        "id": "cs-2",
+        "kind": "words",
+        "title": "Customer-service words",
+        "bnTitle": "গ্রাহকসেবার শব্দ",
+        "minutes": 5,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "cs-3",
+        "kind": "rehearse",
+        "title": "Rehearse an angry-customer call",
+        "bnTitle": "রাগী গ্রাহকের কল",
+        "minutes": 6,
+        "href": "/rehearse/angry-customer"
+      },
+      {
+        "id": "cs-4",
+        "kind": "shadow",
+        "title": "Shadow calm, clear lines",
+        "bnTitle": "শ্যাডোয়িং",
+        "minutes": 5,
+        "href": "/speaking"
+      },
+      {
+        "id": "cs-5",
+        "kind": "rehearse",
+        "title": "Rehearse the call-centre interview",
+        "bnTitle": "কল সেন্টার ইন্টারভিউ",
+        "minutes": 6,
+        "href": "/rehearse/call-centre-interview"
+      },
+      {
+        "id": "cs-6",
+        "kind": "fixes",
+        "title": "Red pen: phone English",
+        "bnTitle": "ফোনের ইংরেজির ভুল",
+        "minutes": 3,
+        "href": "/fixes?category=office"
+      }
+    ]
+  },
+  {
+    "id": "presentation",
+    "title": "Presentation",
+    "bnTitle": "প্রেজেন্টেশন",
+    "forWhom": "Office presentations, thesis defences and class talks",
+    "dateQuestion": "When are you presenting?",
+    "wordIds": [
+      "w-agenda",
+      "w-briefly",
+      "w-highlight",
+      "w-summarise",
+      "w-conclusion",
+      "w-audience",
+      "w-however",
+      "w-compare",
+      "w-mention",
+      "w-advantage",
+      "w-disadvantage",
+      "w-recommend"
+    ],
+    "steps": [
+      {
+        "id": "pr-1",
+        "kind": "phrases",
+        "title": "Signposts: first, next, to sum up",
+        "bnTitle": "কথার পথনির্দেশ",
+        "minutes": 4,
+        "href": "/say?mission=presentation"
+      },
+      {
+        "id": "pr-2",
+        "kind": "words",
+        "title": "Presentation words",
+        "bnTitle": "প্রেজেন্টেশনের শব্দ",
+        "minutes": 5,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "pr-3",
+        "kind": "prompt",
+        "title": "Two minutes: present your project",
+        "bnTitle": "২ মিনিটে প্রজেক্ট",
+        "minutes": 4,
+        "href": "/speaking#prompts"
+      },
+      {
+        "id": "pr-4",
+        "kind": "rehearse",
+        "title": "Rehearse the Q&A after your talk",
+        "bnTitle": "প্রশ্নোত্তর পর্ব",
+        "minutes": 6,
+        "href": "/rehearse/presentation-qa"
+      },
+      {
+        "id": "pr-5",
+        "kind": "shadow",
+        "title": "Shadow strong openings",
+        "bnTitle": "শ্যাডোয়িং",
+        "minutes": 5,
+        "href": "/speaking"
+      }
+    ]
+  },
+  {
+    "id": "doctor-visit",
+    "title": "Doctor's visit abroad",
+    "bnTitle": "বিদেশে ডাক্তার দেখানো",
+    "forWhom": "Explaining symptoms to a GP, pharmacist or hospital",
+    "dateQuestion": "When is your appointment?",
+    "wordIds": [
+      "w-symptom",
+      "w-prescription",
+      "w-pharmacy",
+      "w-allergic",
+      "w-fever",
+      "w-emergency",
+      "w-insurance",
+      "w-dizzy",
+      "w-swollen",
+      "w-cough",
+      "w-headache",
+      "w-register",
+      "w-appointment"
+    ],
+    "steps": [
+      {
+        "id": "dv-1",
+        "kind": "phrases",
+        "title": "Describe where it hurts",
+        "bnTitle": "কোথায় ব্যথা বলা",
+        "minutes": 4,
+        "href": "/say?mission=doctor-visit"
+      },
+      {
+        "id": "dv-2",
+        "kind": "words",
+        "title": "Health words",
+        "bnTitle": "স্বাস্থ্যের শব্দ",
+        "minutes": 5,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "dv-3",
+        "kind": "rehearse",
+        "title": "Rehearse a GP appointment",
+        "bnTitle": "ডাক্তারের সাথে রিহার্সাল",
+        "minutes": 5,
+        "href": "/rehearse/gp-appointment"
+      },
+      {
+        "id": "dv-4",
+        "kind": "rehearse",
+        "title": "Rehearse at the pharmacy",
+        "bnTitle": "ফার্মেসিতে",
+        "minutes": 3,
+        "href": "/rehearse/pharmacy"
+      }
+    ]
+  },
+  {
+    "id": "new-neighbours",
+    "title": "Making friends abroad",
+    "bnTitle": "বিদেশে বন্ধু বানানো",
+    "forWhom": "Small talk with neighbours, classmates and colleagues",
+    "dateQuestion": "When do you move?",
+    "wordIds": [
+      "w-neighbour",
+      "w-invite",
+      "w-hobby",
+      "w-culture",
+      "w-festival",
+      "w-celebrate",
+      "w-familiar",
+      "w-comfortable",
+      "w-awkward",
+      "w-homesick",
+      "w-chat",
+      "w-polite",
+      "w-generous",
+      "w-rent",
+      "w-landlord"
+    ],
+    "steps": [
+      {
+        "id": "nn-1",
+        "kind": "phrases",
+        "title": "Start and keep a small talk going",
+        "bnTitle": "আলাপ শুরু করা",
+        "minutes": 4,
+        "href": "/say?mission=new-neighbours"
+      },
+      {
+        "id": "nn-2",
+        "kind": "rehearse",
+        "title": "Rehearse meeting your neighbour",
+        "bnTitle": "প্রতিবেশীর সাথে আলাপ",
+        "minutes": 4,
+        "href": "/rehearse/neighbour"
+      },
+      {
+        "id": "nn-3",
+        "kind": "words",
+        "title": "Social words",
+        "bnTitle": "আড্ডার শব্দ",
+        "minutes": 5,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "nn-4",
+        "kind": "rehearse",
+        "title": "Rehearse a call with your landlord",
+        "bnTitle": "বাড়িওয়ালার সাথে কথা",
+        "minutes": 4,
+        "href": "/rehearse/landlord"
+      },
+      {
+        "id": "nn-5",
+        "kind": "fixes",
+        "title": "Red pen: daily-life slips",
+        "bnTitle": "প্রতিদিনের ভুল",
+        "minutes": 3,
+        "href": "/fixes?category=daily"
+      }
+    ]
+  },
+  {
+    "id": "salary-talk",
+    "title": "Salary and promotion talk",
+    "bnTitle": "বেতন ও পদোন্নতির আলোচনা",
+    "forWhom": "Negotiating an offer, asking for a raise or a promotion",
+    "dateQuestion": "When is the conversation?",
+    "wordIds": [
+      "b-leverage",
+      "b-counteroffer",
+      "b-valuation",
+      "b-retain",
+      "b-increment",
+      "b-competency",
+      "b-objective",
+      "b-recognition",
+      "b-assertive",
+      "b-candid",
+      "b-track-record",
+      "b-decisive"
+    ],
+    "steps": [
+      {
+        "id": "st-1",
+        "kind": "phrases",
+        "title": "Phrases for asking for more",
+        "bnTitle": "বেশি চাওয়ার ভাষা",
+        "minutes": 4,
+        "href": "/say?mission=job-interview"
+      },
+      {
+        "id": "st-2",
+        "kind": "grammar",
+        "title": "Polite requests that still sound firm",
+        "bnTitle": "ভদ্র কিন্তু দৃঢ় অনুরোধ",
+        "minutes": 5,
+        "href": "/grammar/polite-requests"
+      },
+      {
+        "id": "st-3",
+        "kind": "rehearse",
+        "title": "Rehearse the salary negotiation",
+        "bnTitle": "বেতন নিয়ে রিহার্সাল",
+        "minutes": 4,
+        "href": "/rehearse/salary-talk"
+      },
+      {
+        "id": "st-4",
+        "kind": "rehearse",
+        "title": "Rehearse the job offer call",
+        "bnTitle": "চাকরির প্রস্তাবের ফোন",
+        "minutes": 5,
+        "href": "/rehearse/job-offer-call"
+      },
+      {
+        "id": "st-5",
+        "kind": "prompt",
+        "title": "Explain why you deserve a promotion",
+        "bnTitle": "পদোন্নতির যুক্তি",
+        "minutes": 3,
+        "href": "/speaking#prompts"
+      },
+      {
+        "id": "st-6",
+        "kind": "rehearse",
+        "title": "Rehearse asking for a promotion",
+        "bnTitle": "প্রমোশন চাওয়ার রিহার্সাল",
+        "minutes": 6,
+        "href": "/rehearse/performance-review"
+      }
+    ]
+  },
+  {
+    "id": "study-abroad",
+    "title": "Study abroad",
+    "bnTitle": "বিদেশে উচ্চশিক্ষা",
+    "forWhom": "Admissions interviews, visa follow-ups and your first weeks at university",
+    "dateQuestion": "When does your programme start?",
+    "wordIds": [
+      "b-supervisor",
+      "b-research-question",
+      "b-methodology",
+      "b-literature-review",
+      "b-statement-of-purpose",
+      "b-plagiarism",
+      "b-cite",
+      "b-hypothesis",
+      "b-empirical",
+      "b-peer-review",
+      "b-interdisciplinary",
+      "b-rigorous",
+      "b-limitation"
+    ],
+    "steps": [
+      {
+        "id": "sa-1",
+        "kind": "story",
+        "title": "Read: the research years",
+        "bnTitle": "গল্প: গবেষণার দিনগুলো",
+        "minutes": 6,
+        "href": "/stories/campus-1"
+      },
+      {
+        "id": "sa-2",
+        "kind": "rehearse",
+        "title": "Rehearse the tough visa follow-ups",
+        "bnTitle": "ভিসার কঠিন প্রশ্ন",
+        "minutes": 5,
+        "href": "/rehearse/embassy-followup"
+      },
+      {
+        "id": "sa-3",
+        "kind": "grammar",
+        "title": "Hedging like an academic",
+        "bnTitle": "একাডেমিক সতর্ক ভাষা",
+        "minutes": 5,
+        "href": "/grammar/hedging-language"
+      },
+      {
+        "id": "sa-4",
+        "kind": "rehearse",
+        "title": "Meet your supervisor",
+        "bnTitle": "সুপারভাইজারের সাথে মিটিং",
+        "minutes": 6,
+        "href": "/rehearse/academic-supervisor"
+      },
+      {
+        "id": "sa-5",
+        "kind": "words",
+        "title": "Academic words",
+        "bnTitle": "একাডেমিক শব্দ",
+        "minutes": 5,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "sa-6",
+        "kind": "rehearse",
+        "title": "Handle a hostile conference question",
+        "bnTitle": "সম্মেলনে কঠিন প্রশ্ন",
+        "minutes": 5,
+        "href": "/rehearse/conference-qa"
+      }
+    ]
+  },
+  {
+    "id": "ielts-writing",
+    "title": "IELTS Writing Task 2",
+    "bnTitle": "আইইএলটিএস রাইটিং",
+    "forWhom": "Essays that score Band 7 and above",
+    "dateQuestion": "When is your test?",
+    "wordIds": [
+      "b-curriculum",
+      "b-sedentary",
+      "b-food-security",
+      "b-remittance",
+      "b-brain-drain",
+      "b-ageing-population",
+      "b-inequality",
+      "b-sustainable",
+      "b-detrimental",
+      "b-feasible",
+      "b-on-balance",
+      "b-proficiency"
+    ],
+    "steps": [
+      {
+        "id": "iw-1",
+        "kind": "story",
+        "title": "Read: Band 8 diary, writing",
+        "bnTitle": "গল্প: রাইটিংয়ের ডায়েরি",
+        "minutes": 6,
+        "href": "/stories/ielts2-1"
+      },
+      {
+        "id": "iw-2",
+        "kind": "grammar",
+        "title": "Discourse markers",
+        "bnTitle": "যুক্তির সংযোজক",
+        "minutes": 5,
+        "href": "/grammar/discourse-markers"
+      },
+      {
+        "id": "iw-3",
+        "kind": "grammar",
+        "title": "Nominalisation for formal style",
+        "bnTitle": "বিশেষ্যকরণ",
+        "minutes": 5,
+        "href": "/grammar/nominalisation"
+      },
+      {
+        "id": "iw-4",
+        "kind": "fixes",
+        "title": "Red pen: academic mistakes",
+        "bnTitle": "একাডেমিক ভুল",
+        "minutes": 4,
+        "href": "/fixes?category=grammar"
+      },
+      {
+        "id": "iw-5",
+        "kind": "prompt",
+        "title": "Argue both sides, then give your view",
+        "bnTitle": "দুই দিক, তারপর মত",
+        "minutes": 4,
+        "href": "/speaking#prompts"
+      },
+      {
+        "id": "iw-6",
+        "kind": "grammar",
+        "title": "Formal and informal register",
+        "bnTitle": "আনুষ্ঠানিকতার মাত্রা",
+        "minutes": 5,
+        "href": "/grammar/register-formality"
+      }
+    ]
+  },
+  {
+    "id": "lead-meetings",
+    "title": "Lead meetings and negotiate",
+    "bnTitle": "মিটিং পরিচালনা ও দর-কষাকষি",
+    "forWhom": "Team leads and managers who run meetings in English",
+    "dateQuestion": "When is the big meeting?",
+    "wordIds": [
+      "b-consensus",
+      "b-stakeholder",
+      "b-deliverable",
+      "b-key-performance-indicator",
+      "b-batna",
+      "b-anchor",
+      "b-win-win",
+      "b-concession",
+      "b-memorandum-of-understanding",
+      "b-delegate",
+      "b-accountability",
+      "b-candour",
+      "b-pivot"
+    ],
+    "steps": [
+      {
+        "id": "lm-1",
+        "kind": "phrases",
+        "title": "Run the meeting: park, recap, assign",
+        "bnTitle": "মিটিং চালানোর ভাষা",
+        "minutes": 4,
+        "href": "/say?mission=office"
+      },
+      {
+        "id": "lm-2",
+        "kind": "story",
+        "title": "Read: notes from the boardroom",
+        "bnTitle": "গল্প: বোর্ডরুমের নোট",
+        "minutes": 6,
+        "href": "/stories/boardroom-1"
+      },
+      {
+        "id": "lm-3",
+        "kind": "rehearse",
+        "title": "Defend your budget",
+        "bnTitle": "বাজেট রক্ষা",
+        "minutes": 6,
+        "href": "/rehearse/budget-defence"
+      },
+      {
+        "id": "lm-4",
+        "kind": "rehearse",
+        "title": "Negotiate with a supplier",
+        "bnTitle": "সরবরাহকারীর সাথে দর-কষাকষি",
+        "minutes": 6,
+        "href": "/rehearse/supplier-negotiation"
+      },
+      {
+        "id": "lm-5",
+        "kind": "rehearse",
+        "title": "Mediate a team conflict",
+        "bnTitle": "টিমের বিরোধ মেটানো",
+        "minutes": 6,
+        "href": "/rehearse/mediation"
+      },
+      {
+        "id": "lm-6",
+        "kind": "grammar",
+        "title": "Cleft sentences for emphasis",
+        "bnTitle": "জোর দেওয়ার বাক্য",
+        "minutes": 5,
+        "href": "/grammar/cleft-sentences"
+      }
+    ]
+  },
+  {
+    "id": "public-speaking",
+    "title": "Public speaking and media",
+    "bnTitle": "জনসমক্ষে বক্তৃতা ও মিডিয়া",
+    "forWhom": "Conference talks, interviews with journalists and press briefings",
+    "dateQuestion": "When do you speak?",
+    "wordIds": [
+      "b-rhetoric",
+      "b-ethos",
+      "b-pathos",
+      "b-logos",
+      "b-anecdote",
+      "b-rhetorical-question",
+      "b-persuasive",
+      "b-eloquent",
+      "b-compelling",
+      "b-credibility",
+      "b-composure",
+      "b-evasive",
+      "b-candid",
+      "b-articulate"
+    ],
+    "steps": [
+      {
+        "id": "ps-1",
+        "kind": "story",
+        "title": "Read: the debate club",
+        "bnTitle": "গল্প: বিতর্ক ক্লাব",
+        "minutes": 6,
+        "href": "/stories/ideas-4"
+      },
+      {
+        "id": "ps-2",
+        "kind": "shadow",
+        "title": "Shadow confident advanced lines",
+        "bnTitle": "উন্নত বাক্যে শ্যাডোয়িং",
+        "minutes": 5,
+        "href": "/speaking"
+      },
+      {
+        "id": "ps-3",
+        "kind": "rehearse",
+        "title": "Radio interview",
+        "bnTitle": "রেডিও সাক্ষাৎকার",
+        "minutes": 6,
+        "href": "/rehearse/media-interview"
+      },
+      {
+        "id": "ps-4",
+        "kind": "grammar",
+        "title": "Inversion for impact",
+        "bnTitle": "উল্টো ক্রমে জোর",
+        "minutes": 5,
+        "href": "/grammar/inversion"
+      },
+      {
+        "id": "ps-5",
+        "kind": "rehearse",
+        "title": "Press conference after a crisis",
+        "bnTitle": "সংকটের পর সংবাদ সম্মেলন",
+        "minutes": 6,
+        "href": "/rehearse/crisis-press"
+      },
+      {
+        "id": "ps-6",
+        "kind": "prompt",
+        "title": "Respond to public criticism",
+        "bnTitle": "সমালোচনার জবাব",
+        "minutes": 4,
+        "href": "/speaking#prompts"
+      }
+    ]
+  },
+  {
+    "id": "settle-abroad",
+    "title": "Settle in a new country",
+    "bnTitle": "নতুন দেশে থিতু হওয়া",
+    "forWhom": "Your first month abroad: bank, phone, flat, doctor and school",
+    "dateQuestion": "When do you land?",
+    "wordIds": [
+      "b-permanent-residence",
+      "b-biometrics",
+      "b-culture-shock",
+      "b-social-insurance-number",
+      "b-health-card",
+      "b-canadian-experience",
+      "b-networking",
+      "b-small-talk",
+      "b-family-doctor",
+      "b-walk-in-clinic",
+      "b-diaspora",
+      "b-belonging",
+      "b-assimilate"
+    ],
+    "steps": [
+      {
+        "id": "se-1",
+        "kind": "story",
+        "title": "Read: a new life in Toronto",
+        "bnTitle": "গল্প: টরন্টোয় নতুন জীবন",
+        "minutes": 6,
+        "href": "/stories/abroad-1"
+      },
+      {
+        "id": "se-2",
+        "kind": "rehearse",
+        "title": "Get a phone plan",
+        "bnTitle": "মোবাইল প্ল্যান",
+        "minutes": 4,
+        "href": "/rehearse/phone-plan"
+      },
+      {
+        "id": "se-3",
+        "kind": "rehearse",
+        "title": "Open a bank account",
+        "bnTitle": "ব্যাংক অ্যাকাউন্ট",
+        "minutes": 5,
+        "href": "/rehearse/bank-account"
+      },
+      {
+        "id": "se-4",
+        "kind": "rehearse",
+        "title": "Negotiate your rent",
+        "bnTitle": "ভাড়া নিয়ে দর-কষাকষি",
+        "minutes": 5,
+        "href": "/rehearse/rent-negotiation"
+      },
+      {
+        "id": "se-5",
+        "kind": "rehearse",
+        "title": "Book at the clinic",
+        "bnTitle": "ক্লিনিকে সময় নেওয়া",
+        "minutes": 3,
+        "href": "/rehearse/doctor-reception"
+      },
+      {
+        "id": "se-6",
+        "kind": "rehearse",
+        "title": "Parent–teacher meeting",
+        "bnTitle": "শিক্ষকের সাথে মিটিং",
+        "minutes": 5,
+        "href": "/rehearse/parent-teacher"
+      }
+    ]
+  },
+  {
+    "id": "airport-travel",
+    "title": "Flights and airports",
+    "bnTitle": "বিমানবন্দর ও ফ্লাইট",
+    "forWhom": "Check-in, transit, lost bags, delays and hotel arrival",
+    "dateQuestion": "When do you fly?",
+    "wordIds": [
+      "b-itinerary",
+      "w-accommodation",
+      "b-check-in",
+      "b-excess-baggage",
+      "b-overweight",
+      "w-departure",
+      "w-customs",
+      "w-declare",
+      "b-disembark",
+      "b-jet-lagged",
+      "b-book",
+      "b-souvenir",
+      "b-permit",
+      "b-checkpoint"
+    ],
+    "steps": [
+      {
+        "id": "at-1",
+        "kind": "phrases",
+        "title": "Airport phrases",
+        "bnTitle": "বিমানবন্দরের ভাষা",
+        "minutes": 4,
+        "href": "/say?mission=airport-travel"
+      },
+      {
+        "id": "at-2",
+        "kind": "rehearse",
+        "title": "Check in for your flight",
+        "bnTitle": "চেক-ইন",
+        "minutes": 4,
+        "href": "/rehearse/airport-checkin"
+      },
+      {
+        "id": "at-3",
+        "kind": "rehearse",
+        "title": "Report a lost bag",
+        "bnTitle": "হারানো ব্যাগ",
+        "minutes": 5,
+        "href": "/rehearse/lost-luggage"
+      },
+      {
+        "id": "at-4",
+        "kind": "story",
+        "title": "Read: backpack Bangladesh",
+        "bnTitle": "গল্প: ব্যাকপ্যাকে বাংলাদেশ",
+        "minutes": 6,
+        "href": "/stories/travel-9"
+      },
+      {
+        "id": "at-5",
+        "kind": "rehearse",
+        "title": "Handle a cancelled flight",
+        "bnTitle": "ফ্লাইট বাতিল",
+        "minutes": 5,
+        "href": "/rehearse/flight-cancelled"
+      },
+      {
+        "id": "at-6",
+        "kind": "rehearse",
+        "title": "Clear immigration",
+        "bnTitle": "ইমিগ্রেশন",
+        "minutes": 4,
+        "href": "/rehearse/immigration-desk"
+      }
+    ]
+  },
+  {
+    "id": "freelance-work",
+    "title": "Freelance clients",
+    "bnTitle": "ফ্রিল্যান্স ক্লায়েন্ট",
+    "forWhom": "Upwork and Fiverr calls, proposals, feedback and getting paid",
+    "dateQuestion": "When is your client call?",
+    "wordIds": [
+      "b-scope-creep",
+      "b-quotation",
+      "b-breakdown",
+      "b-expectation",
+      "b-professionalism",
+      "w-milestone",
+      "b-deliverable",
+      "b-revised",
+      "b-compensation",
+      "b-condition",
+      "b-assertive",
+      "b-unreasonable",
+      "b-phase"
+    ],
+    "steps": [
+      {
+        "id": "fw-1",
+        "kind": "phrases",
+        "title": "Freelance phrases",
+        "bnTitle": "ফ্রিল্যান্সের ভাষা",
+        "minutes": 4,
+        "href": "/say?mission=freelance-work"
+      },
+      {
+        "id": "fw-2",
+        "kind": "rehearse",
+        "title": "First call with a new client",
+        "bnTitle": "নতুন ক্লায়েন্টের সাথে প্রথম কল",
+        "minutes": 5,
+        "href": "/rehearse/freelance-discovery"
+      },
+      {
+        "id": "fw-3",
+        "kind": "rehearse",
+        "title": "Client wants extra work",
+        "bnTitle": "বাড়তি কাজের আবদার",
+        "minutes": 5,
+        "href": "/rehearse/scope-creep"
+      },
+      {
+        "id": "fw-4",
+        "kind": "rehearse",
+        "title": "Client unhappy with the design",
+        "bnTitle": "অখুশি ক্লায়েন্ট",
+        "minutes": 5,
+        "href": "/rehearse/freelance-feedback"
+      },
+      {
+        "id": "fw-5",
+        "kind": "story",
+        "title": "Read: a difficult client",
+        "bnTitle": "গল্প: ঝামেলার ক্লায়েন্ট",
+        "minutes": 5,
+        "href": "/stories/office-8"
+      },
+      {
+        "id": "fw-6",
+        "kind": "rehearse",
+        "title": "Client refuses to pay",
+        "bnTitle": "টাকা দিতে অস্বীকার",
+        "minutes": 6,
+        "href": "/rehearse/freelance-dispute"
+      }
+    ]
+  },
+  {
+    "id": "remote-job",
+    "title": "Remote job abroad",
+    "bnTitle": "বিদেশি কোম্পানিতে রিমোট চাকরি",
+    "forWhom": "Video interviews, async teamwork and time zones",
+    "dateQuestion": "When is your interview?",
+    "wordIds": [
+      "b-remotely",
+      "b-asynchronous",
+      "b-flexibility",
+      "b-isolated",
+      "b-hybrid",
+      "b-time-zone",
+      "b-overlap",
+      "b-productivity",
+      "b-routine",
+      "b-discipline",
+      "b-contingency-plan",
+      "b-unstable",
+      "b-distraction",
+      "b-empathy"
+    ],
+    "steps": [
+      {
+        "id": "rj-1",
+        "kind": "phrases",
+        "title": "Remote work phrases",
+        "bnTitle": "রিমোট কাজের ভাষা",
+        "minutes": 4,
+        "href": "/say?mission=remote-job"
+      },
+      {
+        "id": "rj-2",
+        "kind": "rehearse",
+        "title": "Remote video interview",
+        "bnTitle": "রিমোট ইন্টারভিউ",
+        "minutes": 6,
+        "href": "/rehearse/remote-interview"
+      },
+      {
+        "id": "rj-3",
+        "kind": "story",
+        "title": "Read: working from home",
+        "bnTitle": "গল্প: ঘরে বসে অফিস",
+        "minutes": 5,
+        "href": "/stories/office-7"
+      },
+      {
+        "id": "rj-4",
+        "kind": "rehearse",
+        "title": "Clarify a task over video",
+        "bnTitle": "কাজ বুঝে নেওয়া",
+        "minutes": 5,
+        "href": "/rehearse/remote-async"
+      },
+      {
+        "id": "rj-5",
+        "kind": "grammar",
+        "title": "Future continuous and perfect",
+        "bnTitle": "ভবিষ্যতের কাল",
+        "minutes": 5,
+        "href": "/grammar/future-continuous-perfect"
+      },
+      {
+        "id": "rj-6",
+        "kind": "rehearse",
+        "title": "Remote performance check-in",
+        "bnTitle": "কাজের মূল্যায়ন",
+        "minutes": 6,
+        "href": "/rehearse/remote-performance"
+      }
+    ]
+  },
+  {
+    "id": "sales-pitch",
+    "title": "Sell and pitch",
+    "bnTitle": "বিক্রি ও পিচ",
+    "forWhom": "Shop floor, B2B sales and handling objections",
+    "dateQuestion": "When is your pitch?",
+    "wordIds": [
+      "b-value-proposition",
+      "b-target-market",
+      "b-segment",
+      "b-niche",
+      "b-positioning",
+      "b-funnel",
+      "b-conversion-rate",
+      "b-brand",
+      "b-brand-loyalty",
+      "b-word-of-mouth",
+      "b-customer-acquisition-cost",
+      "b-lifetime-value",
+      "b-goodwill",
+      "b-differentiate"
+    ],
+    "steps": [
+      {
+        "id": "sp-1",
+        "kind": "phrases",
+        "title": "Sales phrases",
+        "bnTitle": "বিক্রির ভাষা",
+        "minutes": 4,
+        "href": "/say?mission=sales-pitch"
+      },
+      {
+        "id": "sp-2",
+        "kind": "rehearse",
+        "title": "Help a customer choose",
+        "bnTitle": "ক্রেতাকে সাহায্য",
+        "minutes": 4,
+        "href": "/rehearse/shop-sales"
+      },
+      {
+        "id": "sp-3",
+        "kind": "story",
+        "title": "Read: building Krishi Bazaar",
+        "bnTitle": "গল্প: কৃষি বাজার",
+        "minutes": 6,
+        "href": "/stories/startup-4"
+      },
+      {
+        "id": "sp-4",
+        "kind": "rehearse",
+        "title": "Pitch to a business",
+        "bnTitle": "ব্যবসায়ী ক্রেতার কাছে পিচ",
+        "minutes": 6,
+        "href": "/rehearse/b2b-pitch"
+      },
+      {
+        "id": "sp-5",
+        "kind": "rehearse",
+        "title": "Handle a price objection",
+        "bnTitle": "দামের আপত্তি",
+        "minutes": 6,
+        "href": "/rehearse/objection-handling"
+      },
+      {
+        "id": "sp-6",
+        "kind": "prompt",
+        "title": "Pitch an idea in one minute",
+        "bnTitle": "এক মিনিটের পিচ",
+        "minutes": 3,
+        "href": "/speaking#prompts"
+      }
+    ]
+  },
+  {
+    "id": "university-life",
+    "title": "University life abroad",
+    "bnTitle": "বিদেশে বিশ্ববিদ্যালয়ের জীবন",
+    "forWhom": "Office hours, group projects and seminars",
+    "dateQuestion": "When does term start?",
+    "wordIds": [
+      "b-supervisor",
+      "b-plagiarism",
+      "b-cite",
+      "b-paraphrase",
+      "b-draft",
+      "b-outline",
+      "b-procrastinate",
+      "b-thesis-statement",
+      "b-argument",
+      "b-critical-thinking",
+      "b-peer-review",
+      "w-deadline",
+      "b-elaborate"
+    ],
+    "steps": [
+      {
+        "id": "ul-1",
+        "kind": "phrases",
+        "title": "Campus phrases",
+        "bnTitle": "ক্যাম্পাসের ভাষা",
+        "minutes": 4,
+        "href": "/say?mission=university-life"
+      },
+      {
+        "id": "ul-2",
+        "kind": "rehearse",
+        "title": "Professor's office hours",
+        "bnTitle": "শিক্ষকের অফিস আওয়ার",
+        "minutes": 4,
+        "href": "/rehearse/office-hours"
+      },
+      {
+        "id": "ul-3",
+        "kind": "rehearse",
+        "title": "Group project conflict",
+        "bnTitle": "গ্রুপ প্রজেক্ট",
+        "minutes": 5,
+        "href": "/rehearse/group-project"
+      },
+      {
+        "id": "ul-4",
+        "kind": "story",
+        "title": "Read: Professor Nahar's lectures",
+        "bnTitle": "গল্প: অধ্যাপক নাহারের ক্লাস",
+        "minutes": 6,
+        "href": "/stories/lecture-1"
+      },
+      {
+        "id": "ul-5",
+        "kind": "rehearse",
+        "title": "Seminar discussion",
+        "bnTitle": "সেমিনারে আলোচনা",
+        "minutes": 6,
+        "href": "/rehearse/seminar-discussion"
+      },
+      {
+        "id": "ul-6",
+        "kind": "grammar",
+        "title": "Reporting verbs",
+        "bnTitle": "উদ্ধৃতির ক্রিয়া",
+        "minutes": 5,
+        "href": "/grammar/reporting-verbs"
+      }
+    ]
+  },
+  {
+    "id": "care-work",
+    "title": "Care and nursing jobs",
+    "bnTitle": "কেয়ার ও নার্সিং চাকরি",
+    "forWhom": "Care worker interviews, patients, handovers and families",
+    "dateQuestion": "When is your interview or first shift?",
+    "wordIds": [
+      "b-vital-signs",
+      "b-dehydration",
+      "b-fluid",
+      "w-symptom",
+      "b-chronic",
+      "b-dosage",
+      "b-patient-safety",
+      "b-compassion",
+      "b-dignity",
+      "b-palliative-care",
+      "b-burnout",
+      "b-incident-report",
+      "b-double-check",
+      "b-vigilant"
+    ],
+    "steps": [
+      {
+        "id": "cw-1",
+        "kind": "phrases",
+        "title": "Care phrases",
+        "bnTitle": "সেবার ভাষা",
+        "minutes": 4,
+        "href": "/say?mission=care-work"
+      },
+      {
+        "id": "cw-2",
+        "kind": "rehearse",
+        "title": "Care worker interview",
+        "bnTitle": "সেবাকর্মীর ইন্টারভিউ",
+        "minutes": 5,
+        "href": "/rehearse/care-interview"
+      },
+      {
+        "id": "cw-3",
+        "kind": "story",
+        "title": "Read: hospital corridors",
+        "bnTitle": "গল্প: হাসপাতালের করিডোর",
+        "minutes": 6,
+        "href": "/stories/health-1"
+      },
+      {
+        "id": "cw-4",
+        "kind": "rehearse",
+        "title": "Shift handover",
+        "bnTitle": "শিফট হস্তান্তর",
+        "minutes": 5,
+        "href": "/rehearse/care-handover"
+      },
+      {
+        "id": "cw-5",
+        "kind": "rehearse",
+        "title": "Speak to a worried relative",
+        "bnTitle": "উদ্বিগ্ন আত্মীয়",
+        "minutes": 6,
+        "href": "/rehearse/care-family"
+      },
+      {
+        "id": "cw-6",
+        "kind": "rehearse",
+        "title": "GP appointment",
+        "bnTitle": "ডাক্তারের সাথে",
+        "minutes": 5,
+        "href": "/rehearse/gp-appointment"
+      }
+    ]
+  },
+  {
+    "id": "social-events",
+    "title": "Parties, weddings and networking",
+    "bnTitle": "অনুষ্ঠান, বিয়ে ও নেটওয়ার্কিং",
+    "forWhom": "Small talk, toasts and making connections",
+    "dateQuestion": "When is the event?",
+    "wordIds": [
+      "b-small-talk",
+      "b-networking",
+      "b-gregarious",
+      "b-affable",
+      "b-convivial",
+      "b-genial",
+      "b-jovial",
+      "b-witty",
+      "b-reciprocate",
+      "b-gracious",
+      "b-memorable",
+      "b-camaraderie",
+      "b-rapport",
+      "w-awkward"
+    ],
+    "steps": [
+      {
+        "id": "se2-1",
+        "kind": "phrases",
+        "title": "Social phrases",
+        "bnTitle": "সামাজিক ভাষা",
+        "minutes": 4,
+        "href": "/say?mission=social-events"
+      },
+      {
+        "id": "se2-2",
+        "kind": "rehearse",
+        "title": "Small talk at a party",
+        "bnTitle": "হালকা আলাপ",
+        "minutes": 4,
+        "href": "/rehearse/party-small-talk"
+      },
+      {
+        "id": "se2-3",
+        "kind": "story",
+        "title": "Read: portraits in words",
+        "bnTitle": "গল্প: শব্দে আঁকা মুখ",
+        "minutes": 6,
+        "href": "/stories/portraits-1"
+      },
+      {
+        "id": "se2-4",
+        "kind": "rehearse",
+        "title": "Give a wedding toast",
+        "bnTitle": "বিয়ের বক্তৃতা",
+        "minutes": 4,
+        "href": "/rehearse/wedding-toast"
+      },
+      {
+        "id": "se2-5",
+        "kind": "rehearse",
+        "title": "Networking event",
+        "bnTitle": "নেটওয়ার্কিং",
+        "minutes": 5,
+        "href": "/rehearse/networking-event"
+      },
+      {
+        "id": "se2-6",
+        "kind": "grammar",
+        "title": "So, such, too, enough",
+        "bnTitle": "মাত্রা বোঝানো",
+        "minutes": 4,
+        "href": "/grammar/so-such-too-enough"
+      }
+    ]
+  },
+  {
+    "id": "police-legal",
+    "title": "Police, rights and lawyers",
+    "bnTitle": "পুলিশ, অধিকার ও আইনজীবী",
+    "forWhom": "Reporting crime, traffic stops and legal advice abroad",
+    "dateQuestion": "When is your appointment?",
+    "wordIds": [
+      "b-alibi",
+      "b-testify",
+      "b-witness-protection",
+      "b-custody",
+      "b-bail",
+      "b-charge",
+      "b-evidence",
+      "b-lease",
+      "b-eviction",
+      "b-general-diary",
+      "b-harassment",
+      "b-report",
+      "b-justice"
+    ],
+    "steps": [
+      {
+        "id": "pl-1",
+        "kind": "phrases",
+        "title": "Legal and police phrases",
+        "bnTitle": "পুলিশ ও আইনের ভাষা",
+        "minutes": 4,
+        "href": "/say?mission=police-legal"
+      },
+      {
+        "id": "pl-2",
+        "kind": "rehearse",
+        "title": "Report a stolen phone",
+        "bnTitle": "চুরির অভিযোগ",
+        "minutes": 5,
+        "href": "/rehearse/report-theft"
+      },
+      {
+        "id": "pl-3",
+        "kind": "rehearse",
+        "title": "Traffic stop",
+        "bnTitle": "ট্রাফিক পুলিশ",
+        "minutes": 4,
+        "href": "/rehearse/traffic-stop"
+      },
+      {
+        "id": "pl-4",
+        "kind": "story",
+        "title": "Read: the courtroom",
+        "bnTitle": "গল্প: আদালতের দিনলিপি",
+        "minutes": 6,
+        "href": "/stories/courtroom-1"
+      },
+      {
+        "id": "pl-5",
+        "kind": "rehearse",
+        "title": "Consult a lawyer",
+        "bnTitle": "আইনজীবীর পরামর্শ",
+        "minutes": 6,
+        "href": "/rehearse/lawyer-consult"
+      },
+      {
+        "id": "pl-6",
+        "kind": "rehearse",
+        "title": "Talk to your landlord",
+        "bnTitle": "বাড়িওয়ালার সাথে",
+        "minutes": 5,
+        "href": "/rehearse/landlord"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-remote-swe",
+    "title": "Remote Software Engineer Interview",
+    "bnTitle": "রিমোট সফটওয়্যার ইঞ্জিনিয়ার ইন্টারভিউ",
+    "forWhom": "Developers applying to remote roles at foreign companies.",
+    "dateQuestion": "When is your remote engineering interview scheduled?",
+    "wordIds": [
+      "w-strength",
+      "w-weakness",
+      "w-achieve",
+      "w-reliable",
+      "w-confident",
+      "w-deadline",
+      "w-deliver",
+      "w-colleague",
+      "w-clarify",
+      "w-opportunity"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-remote-swe-s1",
+        "kind": "words",
+        "title": "Interview power words",
+        "bnTitle": "ইন্টারভিউয়ের গুরুত্বপূর্ণ শব্দ",
+        "minutes": 8,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-remote-swe-s2",
+        "kind": "phrases",
+        "title": "Introduce yourself clearly",
+        "bnTitle": "নিজেকে পরিষ্কারভাবে পরিচয় দিন",
+        "minutes": 10,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-remote-swe-s3",
+        "kind": "rehearse",
+        "title": "Answer 'Tell me about a project'",
+        "bnTitle": "'একটি প্রজেক্টের কথা বলুন' প্রশ্নের উত্তর",
+        "minutes": 12,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-remote-swe-s4",
+        "kind": "fixes",
+        "title": "Fix common Bangla-English slips",
+        "bnTitle": "সাধারণ বাংলা-ইংরেজি ভুল ঠিক করুন",
+        "minutes": 7,
+        "href": "/fixes"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-tech-lead-promotion",
+    "title": "Tech Lead Promotion Talk",
+    "bnTitle": "টেক লিড পদোন্নতির আলোচনা",
+    "forWhom": "Senior engineers ready to ask for a lead role.",
+    "dateQuestion": "When will you discuss the promotion with your manager?",
+    "wordIds": [
+      "w-initiative",
+      "w-responsible",
+      "w-achieve",
+      "w-milestone",
+      "w-highlight",
+      "w-opportunity",
+      "w-confident",
+      "w-feedback",
+      "w-deliver"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-tech-lead-promotion-s1",
+        "kind": "words",
+        "title": "Leadership vocabulary",
+        "bnTitle": "নেতৃত্বের শব্দভান্ডার",
+        "minutes": 8,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-tech-lead-promotion-s2",
+        "kind": "grammar",
+        "title": "Present perfect for achievements",
+        "bnTitle": "অর্জন বলতে present perfect",
+        "minutes": 10,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-0-tech-lead-promotion-s3",
+        "kind": "rehearse",
+        "title": "Make your case for promotion",
+        "bnTitle": "পদোন্নতির পক্ষে যুক্তি দিন",
+        "minutes": 12,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-tech-lead-promotion-s4",
+        "kind": "shadow",
+        "title": "Shadow a confident pitch",
+        "bnTitle": "আত্মবিশ্বাসী উপস্থাপনা অনুকরণ করুন",
+        "minutes": 7,
+        "href": "/speaking"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-salary-raise",
+    "title": "Salary Raise Negotiation",
+    "bnTitle": "বেতন বৃদ্ধির দর-কষাকষি",
+    "forWhom": "Employees asking for a fair pay increase.",
+    "dateQuestion": "When do you plan to ask for your raise?",
+    "wordIds": [
+      "w-negotiate",
+      "w-achieve",
+      "w-budget",
+      "w-financial",
+      "w-confident",
+      "w-genuine",
+      "w-responsible",
+      "w-highlight",
+      "w-confirm"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-salary-raise-s1",
+        "kind": "phrases",
+        "title": "Polite asking phrases",
+        "bnTitle": "ভদ্রভাবে চাওয়ার বাক্য",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-salary-raise-s2",
+        "kind": "words",
+        "title": "Money and value words",
+        "bnTitle": "অর্থ ও মূল্যের শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-salary-raise-s3",
+        "kind": "rehearse",
+        "title": "Handle 'We have no budget'",
+        "bnTitle": "'বাজেট নেই' উত্তর সামলান",
+        "minutes": 12,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-salary-raise-s4",
+        "kind": "fixes",
+        "title": "Avoid sounding too direct",
+        "bnTitle": "অতিরিক্ত সরাসরি শোনানো এড়ান",
+        "minutes": 6,
+        "href": "/fixes"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-performance-review",
+    "title": "Performance Review Meeting",
+    "bnTitle": "পারফরম্যান্স রিভিউ মিটিং",
+    "forWhom": "Staff preparing for a mid-year or annual review.",
+    "dateQuestion": "When is your next performance review?",
+    "wordIds": [
+      "w-feedback",
+      "w-strength",
+      "w-weakness",
+      "w-achieve",
+      "w-milestone",
+      "w-efficient",
+      "w-responsible",
+      "w-summarise",
+      "w-clarify"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-performance-review-s1",
+        "kind": "words",
+        "title": "Review meeting vocabulary",
+        "bnTitle": "রিভিউ মিটিংয়ের শব্দ",
+        "minutes": 8,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-performance-review-s2",
+        "kind": "phrases",
+        "title": "Receive feedback gracefully",
+        "bnTitle": "ফিডব্যাক সুন্দরভাবে গ্রহণ করুন",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-performance-review-s3",
+        "kind": "prompt",
+        "title": "Summarise your year in 90 seconds",
+        "bnTitle": "৯০ সেকেন্ডে বছরের সারসংক্ষেপ",
+        "minutes": 10,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-0-performance-review-s4",
+        "kind": "grammar",
+        "title": "Past simple vs present perfect",
+        "bnTitle": "Past simple বনাম present perfect",
+        "minutes": 8,
+        "href": "/grammar"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-investor-pitch",
+    "title": "Startup Investor Pitch",
+    "bnTitle": "স্টার্টআপ বিনিয়োগকারীর কাছে পিচ",
+    "forWhom": "Founders pitching to angels or VCs.",
+    "dateQuestion": "When is your investor pitch meeting?",
+    "wordIds": [
+      "w-opportunity",
+      "w-budget",
+      "w-financial",
+      "w-milestone",
+      "w-highlight",
+      "w-intend",
+      "w-genuine",
+      "w-confident",
+      "w-estimate",
+      "w-purpose"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-investor-pitch-s1",
+        "kind": "story",
+        "title": "Read a founder's pitch story",
+        "bnTitle": "একজন ফাউন্ডারের পিচের গল্প পড়ুন",
+        "minutes": 8,
+        "href": "/stories"
+      },
+      {
+        "id": "m-exp-0-investor-pitch-s2",
+        "kind": "words",
+        "title": "Pitch and finance words",
+        "bnTitle": "পিচ ও অর্থের শব্দ",
+        "minutes": 8,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-investor-pitch-s3",
+        "kind": "rehearse",
+        "title": "Deliver a 2-minute pitch",
+        "bnTitle": "২ মিনিটের পিচ দিন",
+        "minutes": 14,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-investor-pitch-s4",
+        "kind": "shadow",
+        "title": "Shadow strong stress and pauses",
+        "bnTitle": "জোর ও বিরতির অনুকরণ",
+        "minutes": 7,
+        "href": "/speaking"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-upwork-discovery",
+    "title": "Freelance Upwork Discovery Call",
+    "bnTitle": "আপওয়ার্ক ক্লায়েন্টের সাথে প্রথম কল",
+    "forWhom": "Freelancers on their first call with a new client.",
+    "dateQuestion": "When is your discovery call with the client?",
+    "wordIds": [
+      "w-requirement",
+      "w-scope",
+      "w-clarify",
+      "w-deadline",
+      "w-budget",
+      "w-estimate",
+      "w-portfolio",
+      "w-deliver",
+      "w-confirm",
+      "w-invoice"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-upwork-discovery-s1",
+        "kind": "phrases",
+        "title": "Ask smart discovery questions",
+        "bnTitle": "বুদ্ধিদীপ্ত প্রশ্ন জিজ্ঞাসা",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-upwork-discovery-s2",
+        "kind": "words",
+        "title": "Freelance project words",
+        "bnTitle": "ফ্রিল্যান্স প্রজেক্টের শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-upwork-discovery-s3",
+        "kind": "rehearse",
+        "title": "Run a full discovery call",
+        "bnTitle": "পুরো ডিসকভারি কল অনুশীলন",
+        "minutes": 13,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-upwork-discovery-s4",
+        "kind": "fixes",
+        "title": "Fix question word order",
+        "bnTitle": "প্রশ্নের শব্দক্রম ঠিক করুন",
+        "minutes": 6,
+        "href": "/fixes"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-scope-pushback",
+    "title": "Client Scope Pushback",
+    "bnTitle": "ক্লায়েন্টের অতিরিক্ত কাজের চাপে না বলা",
+    "forWhom": "Freelancers and agencies facing scope creep.",
+    "dateQuestion": "When will you talk to the client about the extra work?",
+    "wordIds": [
+      "w-scope",
+      "w-requirement",
+      "w-revise",
+      "w-estimate",
+      "w-budget",
+      "w-deadline",
+      "w-negotiate",
+      "w-clarify",
+      "w-invoice"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-scope-pushback-s1",
+        "kind": "phrases",
+        "title": "Say no politely",
+        "bnTitle": "ভদ্রভাবে না বলুন",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-scope-pushback-s2",
+        "kind": "grammar",
+        "title": "Conditionals for offers",
+        "bnTitle": "প্রস্তাবে conditional ব্যবহার",
+        "minutes": 9,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-0-scope-pushback-s3",
+        "kind": "rehearse",
+        "title": "Push back and propose a change order",
+        "bnTitle": "আপত্তি ও নতুন প্রস্তাব দিন",
+        "minutes": 12,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-scope-pushback-s4",
+        "kind": "fixes",
+        "title": "Soften harsh phrasing",
+        "bnTitle": "কঠোর ভাষা নরম করুন",
+        "minutes": 6,
+        "href": "/fixes"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-sprint-demo",
+    "title": "Sprint Demo Presentation",
+    "bnTitle": "স্প্রিন্ট ডেমো উপস্থাপনা",
+    "forWhom": "Engineers demoing features to stakeholders.",
+    "dateQuestion": "When is your next sprint demo?",
+    "wordIds": [
+      "w-milestone",
+      "w-deliver",
+      "w-highlight",
+      "w-summarise",
+      "w-feedback",
+      "w-requirement",
+      "w-efficient",
+      "w-clarify"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-sprint-demo-s1",
+        "kind": "phrases",
+        "title": "Signposting phrases for demos",
+        "bnTitle": "ডেমোর জন্য সংযোগ বাক্য",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-sprint-demo-s2",
+        "kind": "words",
+        "title": "Demo vocabulary",
+        "bnTitle": "ডেমোর শব্দভান্ডার",
+        "minutes": 6,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-sprint-demo-s3",
+        "kind": "prompt",
+        "title": "Walk through a feature aloud",
+        "bnTitle": "একটি ফিচার মুখে ব্যাখ্যা করুন",
+        "minutes": 11,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-0-sprint-demo-s4",
+        "kind": "shadow",
+        "title": "Shadow a clear presenter",
+        "bnTitle": "স্পষ্ট উপস্থাপকের অনুকরণ",
+        "minutes": 7,
+        "href": "/speaking"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-resignation-handover",
+    "title": "Resignation & Handover",
+    "bnTitle": "পদত্যাগ ও দায়িত্ব হস্তান্তর",
+    "forWhom": "Professionals leaving a job on good terms.",
+    "dateQuestion": "When will you tell your manager you are resigning?",
+    "wordIds": [
+      "w-resign",
+      "w-handover",
+      "w-responsible",
+      "w-colleague",
+      "w-deadline",
+      "w-assign",
+      "w-genuine",
+      "w-opportunity",
+      "w-confirm"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-resignation-handover-s1",
+        "kind": "words",
+        "title": "Leaving-a-job words",
+        "bnTitle": "চাকরি ছাড়ার শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-resignation-handover-s2",
+        "kind": "phrases",
+        "title": "Break the news gracefully",
+        "bnTitle": "সুন্দরভাবে খবরটি জানান",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-resignation-handover-s3",
+        "kind": "rehearse",
+        "title": "Plan the handover with your manager",
+        "bnTitle": "ম্যানেজারের সাথে হস্তান্তর পরিকল্পনা",
+        "minutes": 12,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-resignation-handover-s4",
+        "kind": "grammar",
+        "title": "Future forms for plans",
+        "bnTitle": "পরিকল্পনায় future forms",
+        "minutes": 8,
+        "href": "/grammar"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-tech-conference",
+    "title": "Networking at a Tech Conference",
+    "bnTitle": "টেক কনফারেন্সে নেটওয়ার্কিং",
+    "forWhom": "Anyone meeting strangers at tech events.",
+    "dateQuestion": "Which tech event are you attending next?",
+    "wordIds": [
+      "w-opportunity",
+      "w-colleague",
+      "w-portfolio",
+      "w-initiative",
+      "w-confident",
+      "w-genuine",
+      "w-awkward",
+      "w-highlight"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-tech-conference-s1",
+        "kind": "phrases",
+        "title": "Start and end small talk",
+        "bnTitle": "ছোট আলাপ শুরু ও শেষ করুন",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-tech-conference-s2",
+        "kind": "shadow",
+        "title": "Shadow natural intonation",
+        "bnTitle": "স্বাভাবিক সুরের অনুকরণ",
+        "minutes": 7,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-0-tech-conference-s3",
+        "kind": "rehearse",
+        "title": "Network with three strangers",
+        "bnTitle": "তিনজন অপরিচিতের সাথে আলাপ",
+        "minutes": 12,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-tech-conference-s4",
+        "kind": "fixes",
+        "title": "Escape awkward silences",
+        "bnTitle": "অস্বস্তিকর নীরবতা কাটান",
+        "minutes": 6,
+        "href": "/fixes"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-linkedin-coffee-chat",
+    "title": "LinkedIn Coffee Chat",
+    "bnTitle": "লিংকডইন কফি চ্যাট",
+    "forWhom": "Learners meeting a professional contact informally.",
+    "dateQuestion": "When is your coffee chat?",
+    "wordIds": [
+      "w-opportunity",
+      "w-genuine",
+      "w-feedback",
+      "w-query",
+      "w-colleague",
+      "w-intend",
+      "w-confident",
+      "w-purpose"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-linkedin-coffee-chat-s1",
+        "kind": "phrases",
+        "title": "Warm openers and thank-yous",
+        "bnTitle": "আন্তরিক শুরু ও ধন্যবাদ",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-linkedin-coffee-chat-s2",
+        "kind": "words",
+        "title": "Career curiosity words",
+        "bnTitle": "ক্যারিয়ার প্রশ্নের শব্দ",
+        "minutes": 6,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-linkedin-coffee-chat-s3",
+        "kind": "rehearse",
+        "title": "Hold a 15-minute chat",
+        "bnTitle": "১৫ মিনিটের আলাপ অনুশীলন",
+        "minutes": 12,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-linkedin-coffee-chat-s4",
+        "kind": "grammar",
+        "title": "Indirect questions",
+        "bnTitle": "পরোক্ষ প্রশ্ন",
+        "minutes": 8,
+        "href": "/grammar"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-recruiter-outreach",
+    "title": "Cold Outreach to a Recruiter",
+    "bnTitle": "রিক্রুটারের সাথে প্রথম যোগাযোগ",
+    "forWhom": "Job seekers calling or messaging recruiters first.",
+    "dateQuestion": "When will you contact the recruiter?",
+    "wordIds": [
+      "w-opportunity",
+      "w-portfolio",
+      "w-strength",
+      "w-achieve",
+      "w-intend",
+      "w-purpose",
+      "w-confident",
+      "w-confirm",
+      "w-query"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-recruiter-outreach-s1",
+        "kind": "words",
+        "title": "Job-search vocabulary",
+        "bnTitle": "চাকরি খোঁজার শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-recruiter-outreach-s2",
+        "kind": "phrases",
+        "title": "30-second elevator pitch",
+        "bnTitle": "৩০ সেকেন্ডের পরিচিতি",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-recruiter-outreach-s3",
+        "kind": "prompt",
+        "title": "Leave a voicemail",
+        "bnTitle": "ভয়েসমেইল রেখে দিন",
+        "minutes": 8,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-0-recruiter-outreach-s4",
+        "kind": "fixes",
+        "title": "Fix overly formal Banglish",
+        "bnTitle": "অতিরিক্ত আনুষ্ঠানিক বাংলিশ ঠিক করুন",
+        "minutes": 6,
+        "href": "/fixes"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-system-design",
+    "title": "System Design Walkthrough",
+    "bnTitle": "সিস্টেম ডিজাইন ব্যাখ্যা",
+    "forWhom": "Engineers facing system design interviews.",
+    "dateQuestion": "When is your system design round?",
+    "wordIds": [
+      "w-requirement",
+      "w-clarify",
+      "w-estimate",
+      "w-scope",
+      "w-reliable",
+      "w-efficient",
+      "w-summarise",
+      "w-verify",
+      "w-confident"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-system-design-s1",
+        "kind": "phrases",
+        "title": "Clarify requirements out loud",
+        "bnTitle": "রিকোয়ারমেন্ট মুখে স্পষ্ট করুন",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-system-design-s2",
+        "kind": "words",
+        "title": "Design trade-off words",
+        "bnTitle": "ডিজাইন ট্রেড-অফের শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-system-design-s3",
+        "kind": "rehearse",
+        "title": "Design a URL shortener aloud",
+        "bnTitle": "মুখে URL শর্টেনার ডিজাইন করুন",
+        "minutes": 15,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-system-design-s4",
+        "kind": "grammar",
+        "title": "Modals for trade-offs",
+        "bnTitle": "ট্রেড-অফে modal verbs",
+        "minutes": 8,
+        "href": "/grammar"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-onboard-teammate",
+    "title": "Onboarding a New Teammate",
+    "bnTitle": "নতুন সহকর্মীকে অনবোর্ড করা",
+    "forWhom": "Team members welcoming and guiding new hires.",
+    "dateQuestion": "When does your new teammate start?",
+    "wordIds": [
+      "w-colleague",
+      "w-assign",
+      "w-clarify",
+      "w-assist",
+      "w-responsible",
+      "w-requirement",
+      "w-feedback",
+      "w-efficient"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-onboard-teammate-s1",
+        "kind": "phrases",
+        "title": "Welcome and explain routines",
+        "bnTitle": "স্বাগত জানান ও নিয়ম ব্যাখ্যা করুন",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-onboard-teammate-s2",
+        "kind": "grammar",
+        "title": "Imperatives vs polite requests",
+        "bnTitle": "আদেশ বনাম ভদ্র অনুরোধ",
+        "minutes": 8,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-0-onboard-teammate-s3",
+        "kind": "rehearse",
+        "title": "Give a first-day walkthrough",
+        "bnTitle": "প্রথম দিনের পরিচিতি দিন",
+        "minutes": 11,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-onboard-teammate-s4",
+        "kind": "shadow",
+        "title": "Shadow a friendly mentor",
+        "bnTitle": "বন্ধুসুলভ মেন্টরের অনুকরণ",
+        "minutes": 6,
+        "href": "/speaking"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-incident-call",
+    "title": "Handling a Production Incident Call",
+    "bnTitle": "প্রোডাকশন ইনসিডেন্ট কল সামলানো",
+    "forWhom": "On-call engineers communicating during outages.",
+    "dateQuestion": "When is your next on-call shift?",
+    "wordIds": [
+      "w-escalate",
+      "w-symptom",
+      "w-resolve",
+      "w-verify",
+      "w-estimate",
+      "w-confirm",
+      "w-clarify",
+      "w-responsible",
+      "w-summarise",
+      "w-inconvenience"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-incident-call-s1",
+        "kind": "words",
+        "title": "Incident vocabulary",
+        "bnTitle": "ইনসিডেন্টের শব্দভান্ডার",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-incident-call-s2",
+        "kind": "phrases",
+        "title": "Give calm status updates",
+        "bnTitle": "শান্তভাবে আপডেট দিন",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-incident-call-s3",
+        "kind": "rehearse",
+        "title": "Lead an outage bridge call",
+        "bnTitle": "আউটেজ কল পরিচালনা করুন",
+        "minutes": 13,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-incident-call-s4",
+        "kind": "grammar",
+        "title": "Present continuous for live updates",
+        "bnTitle": "লাইভ আপডেটে present continuous",
+        "minutes": 7,
+        "href": "/grammar"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-appraisal-defense",
+    "title": "Annual Appraisal Defense",
+    "bnTitle": "বার্ষিক মূল্যায়নে নিজের পক্ষে বলা",
+    "forWhom": "Employees challenging an unfair rating politely.",
+    "dateQuestion": "When is your annual appraisal meeting?",
+    "wordIds": [
+      "w-appraisal",
+      "w-achieve",
+      "w-milestone",
+      "w-highlight",
+      "w-feedback",
+      "w-genuine",
+      "w-responsible",
+      "w-confident",
+      "w-clarify"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-appraisal-defense-s1",
+        "kind": "words",
+        "title": "Appraisal vocabulary",
+        "bnTitle": "মূল্যায়নের শব্দভান্ডার",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-appraisal-defense-s2",
+        "kind": "phrases",
+        "title": "Disagree respectfully",
+        "bnTitle": "সম্মানের সাথে দ্বিমত",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-appraisal-defense-s3",
+        "kind": "rehearse",
+        "title": "Defend your rating with evidence",
+        "bnTitle": "প্রমাণসহ রেটিংয়ের পক্ষে বলুন",
+        "minutes": 12,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-appraisal-defense-s4",
+        "kind": "fixes",
+        "title": "Avoid emotional overstatement",
+        "bnTitle": "আবেগী বাড়াবাড়ি এড়ান",
+        "minutes": 6,
+        "href": "/fixes"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-agency-retainer",
+    "title": "Agency Retainer Pitch",
+    "bnTitle": "এজেন্সি রিটেইনার প্রস্তাব",
+    "forWhom": "Agency owners selling monthly retainers.",
+    "dateQuestion": "When are you pitching the retainer?",
+    "wordIds": [
+      "w-portfolio",
+      "w-budget",
+      "w-scope",
+      "w-deliver",
+      "w-reliable",
+      "w-invoice",
+      "w-negotiate",
+      "w-satisfaction",
+      "w-milestone"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-agency-retainer-s1",
+        "kind": "story",
+        "title": "Read a retainer win story",
+        "bnTitle": "রিটেইনার জয়ের গল্প পড়ুন",
+        "minutes": 7,
+        "href": "/stories"
+      },
+      {
+        "id": "m-exp-0-agency-retainer-s2",
+        "kind": "phrases",
+        "title": "Value-first pitch phrases",
+        "bnTitle": "মূল্যভিত্তিক পিচের বাক্য",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-agency-retainer-s3",
+        "kind": "rehearse",
+        "title": "Pitch and handle price objections",
+        "bnTitle": "পিচ ও দাম নিয়ে আপত্তি সামলান",
+        "minutes": 13,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-agency-retainer-s4",
+        "kind": "words",
+        "title": "Contract and billing words",
+        "bnTitle": "চুক্তি ও বিলিংয়ের শব্দ",
+        "minutes": 6,
+        "href": "/vocabulary"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-pm-case-interview",
+    "title": "Product Manager Case Interview",
+    "bnTitle": "প্রোডাক্ট ম্যানেজার কেস ইন্টারভিউ",
+    "forWhom": "Aspiring PMs practising product case questions.",
+    "dateQuestion": "When is your PM case interview?",
+    "wordIds": [
+      "w-requirement",
+      "w-estimate",
+      "w-scope",
+      "w-purpose",
+      "w-clarify",
+      "w-summarise",
+      "w-feedback",
+      "w-satisfaction",
+      "w-confident"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-pm-case-interview-s1",
+        "kind": "phrases",
+        "title": "Structure your answer aloud",
+        "bnTitle": "উত্তরের কাঠামো মুখে বলুন",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-pm-case-interview-s2",
+        "kind": "words",
+        "title": "Product thinking words",
+        "bnTitle": "প্রোডাক্ট চিন্তার শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-pm-case-interview-s3",
+        "kind": "rehearse",
+        "title": "Improve a ride-sharing app",
+        "bnTitle": "রাইড-শেয়ারিং অ্যাপ উন্নত করুন",
+        "minutes": 14,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-pm-case-interview-s4",
+        "kind": "grammar",
+        "title": "Sequencing words and linkers",
+        "bnTitle": "ক্রম বোঝানোর শব্দ",
+        "minutes": 7,
+        "href": "/grammar"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-data-portfolio-review",
+    "title": "Data Analyst Portfolio Review",
+    "bnTitle": "ডেটা অ্যানালিস্ট পোর্টফোলিও রিভিউ",
+    "forWhom": "Analysts presenting projects to hiring managers.",
+    "dateQuestion": "When will you present your portfolio?",
+    "wordIds": [
+      "w-portfolio",
+      "w-highlight",
+      "w-summarise",
+      "w-achieve",
+      "w-verify",
+      "w-reliable",
+      "w-purpose",
+      "w-feedback"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-data-portfolio-review-s1",
+        "kind": "words",
+        "title": "Data storytelling words",
+        "bnTitle": "ডেটা গল্প বলার শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-data-portfolio-review-s2",
+        "kind": "phrases",
+        "title": "Describe charts and trends",
+        "bnTitle": "চার্ট ও ট্রেন্ড বর্ণনা",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-data-portfolio-review-s3",
+        "kind": "prompt",
+        "title": "Present one project in 2 minutes",
+        "bnTitle": "২ মিনিটে একটি প্রজেক্ট উপস্থাপন",
+        "minutes": 10,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-0-data-portfolio-review-s4",
+        "kind": "grammar",
+        "title": "Comparatives for data",
+        "bnTitle": "ডেটায় তুলনামূলক বাক্য",
+        "minutes": 8,
+        "href": "/grammar"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-career-switch",
+    "title": "Switching Career Paths",
+    "bnTitle": "ক্যারিয়ার পরিবর্তন",
+    "forWhom": "Professionals explaining a move into a new field.",
+    "dateQuestion": "When do you want to make your career switch?",
+    "wordIds": [
+      "w-opportunity",
+      "w-intend",
+      "w-strength",
+      "w-genuine",
+      "w-purpose",
+      "w-achieve",
+      "w-confident",
+      "w-portfolio",
+      "w-initiative"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-career-switch-s1",
+        "kind": "story",
+        "title": "Read a career-switch story",
+        "bnTitle": "ক্যারিয়ার পরিবর্তনের গল্প",
+        "minutes": 8,
+        "href": "/stories"
+      },
+      {
+        "id": "m-exp-0-career-switch-s2",
+        "kind": "phrases",
+        "title": "Explain your 'why'",
+        "bnTitle": "আপনার 'কেন' ব্যাখ্যা করুন",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-career-switch-s3",
+        "kind": "rehearse",
+        "title": "Answer 'Why the change?'",
+        "bnTitle": "'কেন পরিবর্তন?' প্রশ্নের উত্তর",
+        "minutes": 11,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-career-switch-s4",
+        "kind": "fixes",
+        "title": "Stop apologising for your past",
+        "bnTitle": "অতীতের জন্য অজুহাত দেওয়া বন্ধ করুন",
+        "minutes": 6,
+        "href": "/fixes"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-difficult-manager",
+    "title": "Working with a Difficult Manager",
+    "bnTitle": "কঠিন ম্যানেজারের সাথে কাজ",
+    "forWhom": "Employees setting boundaries with tough bosses.",
+    "dateQuestion": "When is your next one-on-one with your manager?",
+    "wordIds": [
+      "w-clarify",
+      "w-deadline",
+      "w-feedback",
+      "w-responsible",
+      "w-resolve",
+      "w-escalate",
+      "w-confident",
+      "w-genuine",
+      "w-assign"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-difficult-manager-s1",
+        "kind": "phrases",
+        "title": "Assertive but polite lines",
+        "bnTitle": "দৃঢ় কিন্তু ভদ্র বাক্য",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-difficult-manager-s2",
+        "kind": "grammar",
+        "title": "'I' statements and softeners",
+        "bnTitle": "'I' বাক্য ও নরম শব্দ",
+        "minutes": 8,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-0-difficult-manager-s3",
+        "kind": "rehearse",
+        "title": "Push back on an impossible deadline",
+        "bnTitle": "অসম্ভব ডেডলাইনে আপত্তি",
+        "minutes": 12,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-difficult-manager-s4",
+        "kind": "shadow",
+        "title": "Shadow a calm, steady tone",
+        "bnTitle": "শান্ত ও স্থির সুরের অনুকরণ",
+        "minutes": 6,
+        "href": "/speaking"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-ask-mentorship",
+    "title": "Asking for Mentorship",
+    "bnTitle": "মেন্টরশিপ চাওয়া",
+    "forWhom": "Early-career learners approaching a senior mentor.",
+    "dateQuestion": "When will you ask your potential mentor?",
+    "wordIds": [
+      "w-genuine",
+      "w-opportunity",
+      "w-feedback",
+      "w-intend",
+      "w-purpose",
+      "w-achieve",
+      "w-weakness",
+      "w-confident"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-ask-mentorship-s1",
+        "kind": "words",
+        "title": "Growth and goal words",
+        "bnTitle": "উন্নতি ও লক্ষ্যের শব্দ",
+        "minutes": 6,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-ask-mentorship-s2",
+        "kind": "phrases",
+        "title": "Make a respectful ask",
+        "bnTitle": "সম্মানজনক অনুরোধ করুন",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-ask-mentorship-s3",
+        "kind": "rehearse",
+        "title": "Request mentorship in person",
+        "bnTitle": "সরাসরি মেন্টরশিপ চান",
+        "minutes": 10,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-ask-mentorship-s4",
+        "kind": "grammar",
+        "title": "Would/could for polite requests",
+        "bnTitle": "ভদ্র অনুরোধে would/could",
+        "minutes": 7,
+        "href": "/grammar"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-all-hands",
+    "title": "Leading an All-Hands Meeting",
+    "bnTitle": "অল-হ্যান্ডস মিটিং পরিচালনা",
+    "forWhom": "Leads and founders addressing the whole company.",
+    "dateQuestion": "When is your next all-hands meeting?",
+    "wordIds": [
+      "w-milestone",
+      "w-highlight",
+      "w-summarise",
+      "w-achieve",
+      "w-colleague",
+      "w-initiative",
+      "w-opportunity",
+      "w-confident",
+      "w-purpose",
+      "w-declare"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-all-hands-s1",
+        "kind": "phrases",
+        "title": "Open and close with energy",
+        "bnTitle": "উদ্যমের সাথে শুরু ও শেষ",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-all-hands-s2",
+        "kind": "shadow",
+        "title": "Shadow a keynote speaker",
+        "bnTitle": "কিনোট বক্তার অনুকরণ",
+        "minutes": 8,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-0-all-hands-s3",
+        "kind": "rehearse",
+        "title": "Share wins and next goals",
+        "bnTitle": "সাফল্য ও পরবর্তী লক্ষ্য জানান",
+        "minutes": 13,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-all-hands-s4",
+        "kind": "fixes",
+        "title": "Cut filler words",
+        "bnTitle": "অপ্রয়োজনীয় শব্দ বাদ দিন",
+        "minutes": 6,
+        "href": "/fixes"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-cross-timezone-standup",
+    "title": "Cross-Timezone Standup",
+    "bnTitle": "ভিন্ন টাইমজোনের স্ট্যান্ডআপ",
+    "forWhom": "Remote engineers in daily standups with global teams.",
+    "dateQuestion": "What time is your daily standup in Bangladesh time?",
+    "wordIds": [
+      "w-punctual",
+      "w-deadline",
+      "w-escalate",
+      "w-estimate",
+      "w-colleague",
+      "w-summarise",
+      "w-clarify",
+      "w-deliver"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-cross-timezone-standup-s1",
+        "kind": "phrases",
+        "title": "Yesterday, today, blockers",
+        "bnTitle": "গতকাল, আজ, বাধা",
+        "minutes": 7,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-cross-timezone-standup-s2",
+        "kind": "grammar",
+        "title": "Tenses for standup updates",
+        "bnTitle": "স্ট্যান্ডআপে সঠিক কাল",
+        "minutes": 8,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-0-cross-timezone-standup-s3",
+        "kind": "prompt",
+        "title": "Give a 60-second update",
+        "bnTitle": "৬০ সেকেন্ডের আপডেট দিন",
+        "minutes": 6,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-0-cross-timezone-standup-s4",
+        "kind": "fixes",
+        "title": "Fix time and date expressions",
+        "bnTitle": "সময় ও তারিখের ভুল ঠিক করুন",
+        "minutes": 6,
+        "href": "/fixes"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-0-intern-conversion",
+    "title": "Intern-to-Fulltime Conversion",
+    "bnTitle": "ইন্টার্ন থেকে ফুলটাইম রূপান্তর",
+    "forWhom": "Interns asking to be hired permanently.",
+    "dateQuestion": "When does your internship end?",
+    "wordIds": [
+      "w-opportunity",
+      "w-achieve",
+      "w-initiative",
+      "w-reliable",
+      "w-punctual",
+      "w-feedback",
+      "w-responsible",
+      "w-confident",
+      "w-intend"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-0-intern-conversion-s1",
+        "kind": "words",
+        "title": "Show-your-value words",
+        "bnTitle": "নিজের মূল্য দেখানোর শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-0-intern-conversion-s2",
+        "kind": "phrases",
+        "title": "Express interest in staying",
+        "bnTitle": "থাকার আগ্রহ প্রকাশ করুন",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-0-intern-conversion-s3",
+        "kind": "rehearse",
+        "title": "Ask your manager for a full-time offer",
+        "bnTitle": "ফুলটাইম অফার চান",
+        "minutes": 11,
+        "href": "/rehearse"
+      },
+      {
+        "id": "m-exp-0-intern-conversion-s4",
+        "kind": "shadow",
+        "title": "Shadow a confident request",
+        "bnTitle": "আত্মবিশ্বাসী অনুরোধের অনুকরণ",
+        "minutes": 6,
+        "href": "/speaking"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-ielts-academic-band8",
+    "title": "IELTS Academic Speaking: Aim for Band 8",
+    "bnTitle": "আইইএলটিএস একাডেমিক স্পিকিং: ব্যান্ড ৮ লক্ষ্য",
+    "forWhom": "Learners preparing for IELTS Academic who want fluent, well-developed answers.",
+    "dateQuestion": "When is your IELTS Academic speaking test?",
+    "wordIds": [
+      "w-fluent",
+      "w-confident",
+      "w-highlight",
+      "w-summarise",
+      "w-clarify",
+      "w-opportunity",
+      "w-achieve",
+      "w-institution",
+      "w-purpose"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-ielts-academic-band8-s1",
+        "kind": "phrases",
+        "title": "Band 8 linking phrases",
+        "bnTitle": "ব্যান্ড ৮ সংযোগ বাক্যাংশ",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-ielts-academic-band8-s2",
+        "kind": "prompt",
+        "title": "Part 2 cue card practice",
+        "bnTitle": "পার্ট ২ কিউ কার্ড অনুশীলন",
+        "minutes": 12,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-ielts-academic-band8-s3",
+        "kind": "fixes",
+        "title": "Common Bangla-English slips",
+        "bnTitle": "বাংলা-ইংরেজির সাধারণ ভুল",
+        "minutes": 7,
+        "href": "/fixes"
+      },
+      {
+        "id": "m-exp-1-ielts-academic-band8-s4",
+        "kind": "rehearse",
+        "title": "Full Part 3 discussion",
+        "bnTitle": "সম্পূর্ণ পার্ট ৩ আলোচনা",
+        "minutes": 15,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-ielts-general-training",
+    "title": "IELTS General Training Speaking",
+    "bnTitle": "আইইএলটিএস জেনারেল ট্রেনিং স্পিকিং",
+    "forWhom": "Migrants preparing for IELTS General Training for work or residency.",
+    "dateQuestion": "When is your IELTS General Training exam?",
+    "wordIds": [
+      "w-commute",
+      "w-colleague",
+      "w-responsible",
+      "w-reliable",
+      "w-opportunity",
+      "w-intend",
+      "w-strength",
+      "w-weakness",
+      "w-confident"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-ielts-general-training-s1",
+        "kind": "words",
+        "title": "Everyday life vocabulary",
+        "bnTitle": "দৈনন্দিন জীবনের শব্দভাণ্ডার",
+        "minutes": 8,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-ielts-general-training-s2",
+        "kind": "phrases",
+        "title": "Talking about work and home",
+        "bnTitle": "কাজ ও বাড়ি নিয়ে কথা বলা",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-ielts-general-training-s3",
+        "kind": "grammar",
+        "title": "Present perfect for experience",
+        "bnTitle": "অভিজ্ঞতা বোঝাতে প্রেজেন্ট পারফেক্ট",
+        "minutes": 10,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-1-ielts-general-training-s4",
+        "kind": "rehearse",
+        "title": "Mock speaking test",
+        "bnTitle": "মক স্পিকিং টেস্ট",
+        "minutes": 14,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-uk-student-visa-interview",
+    "title": "UK Student Visa Credibility Interview",
+    "bnTitle": "যুক্তরাজ্য স্টুডেন্ট ভিসা ইন্টারভিউ",
+    "forWhom": "Students facing a UK credibility interview before their visa decision.",
+    "dateQuestion": "When is your UK visa credibility interview?",
+    "wordIds": [
+      "w-genuine",
+      "w-intend",
+      "w-tuition",
+      "w-sponsor",
+      "w-financial",
+      "w-institution",
+      "w-admission",
+      "w-purpose",
+      "w-accommodation",
+      "w-scholarship"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-uk-student-visa-interview-s1",
+        "kind": "words",
+        "title": "Visa interview key words",
+        "bnTitle": "ভিসা ইন্টারভিউয়ের মূল শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-uk-student-visa-interview-s2",
+        "kind": "phrases",
+        "title": "Explaining your study plan",
+        "bnTitle": "পড়াশোনার পরিকল্পনা ব্যাখ্যা",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-uk-student-visa-interview-s3",
+        "kind": "shadow",
+        "title": "Shadow a confident applicant",
+        "bnTitle": "আত্মবিশ্বাসী আবেদনকারীকে অনুসরণ",
+        "minutes": 8,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-uk-student-visa-interview-s4",
+        "kind": "rehearse",
+        "title": "Mock credibility interview",
+        "bnTitle": "মক ক্রেডিবিলিটি ইন্টারভিউ",
+        "minutes": 15,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-canada-express-entry",
+    "title": "Canada Express Entry & Settlement",
+    "bnTitle": "কানাডা এক্সপ্রেস এন্ট্রি ও বসবাস শুরু",
+    "forWhom": "Skilled workers moving to Canada and settling into a new life.",
+    "dateQuestion": "When do you plan to land in Canada?",
+    "wordIds": [
+      "w-verify",
+      "w-declare",
+      "w-financial",
+      "w-accommodation",
+      "w-opportunity",
+      "w-requirement",
+      "w-confirm",
+      "w-intend",
+      "w-queue"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-canada-express-entry-s1",
+        "kind": "words",
+        "title": "Immigration and settlement terms",
+        "bnTitle": "অভিবাসন ও বসবাসের শব্দ",
+        "minutes": 8,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-canada-express-entry-s2",
+        "kind": "story",
+        "title": "First week in Toronto",
+        "bnTitle": "টরন্টোতে প্রথম সপ্তাহ",
+        "minutes": 10,
+        "href": "/stories"
+      },
+      {
+        "id": "m-exp-1-canada-express-entry-s3",
+        "kind": "phrases",
+        "title": "Service Canada office phrases",
+        "bnTitle": "সার্ভিস কানাডা অফিসের বাক্য",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-canada-express-entry-s4",
+        "kind": "rehearse",
+        "title": "Landing interview roleplay",
+        "bnTitle": "ল্যান্ডিং ইন্টারভিউ অভিনয়",
+        "minutes": 12,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-australia-uni-orientation",
+    "title": "Australia University Orientation Week",
+    "bnTitle": "অস্ট্রেলিয়ার বিশ্ববিদ্যালয়ে ওরিয়েন্টেশন সপ্তাহ",
+    "forWhom": "New international students starting university in Australia.",
+    "dateQuestion": "When does your orientation week start?",
+    "wordIds": [
+      "w-enrol",
+      "w-institution",
+      "w-transcript",
+      "w-tuition",
+      "w-accommodation",
+      "w-colleague",
+      "w-query",
+      "w-assist",
+      "w-opportunity"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-australia-uni-orientation-s1",
+        "kind": "phrases",
+        "title": "Introducing yourself on campus",
+        "bnTitle": "ক্যাম্পাসে নিজের পরিচয় দেওয়া",
+        "minutes": 7,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-australia-uni-orientation-s2",
+        "kind": "words",
+        "title": "Enrolment and campus words",
+        "bnTitle": "ভর্তি ও ক্যাম্পাসের শব্দ",
+        "minutes": 8,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-australia-uni-orientation-s3",
+        "kind": "fixes",
+        "title": "Asking questions politely",
+        "bnTitle": "ভদ্রভাবে প্রশ্ন করা",
+        "minutes": 6,
+        "href": "/fixes"
+      },
+      {
+        "id": "m-exp-1-australia-uni-orientation-s4",
+        "kind": "rehearse",
+        "title": "Student services desk visit",
+        "bnTitle": "স্টুডেন্ট সার্ভিস ডেস্কে যাওয়া",
+        "minutes": 12,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-phd-supervisor-meeting",
+    "title": "PhD Supervisor Progress Meeting",
+    "bnTitle": "পিএইচডি সুপারভাইজারের সঙ্গে অগ্রগতি সভা",
+    "forWhom": "PhD students reporting progress and asking for guidance.",
+    "dateQuestion": "When is your next supervisor meeting?",
+    "wordIds": [
+      "w-milestone",
+      "w-deadline",
+      "w-feedback",
+      "w-revise",
+      "w-scope",
+      "w-clarify",
+      "w-summarise",
+      "w-estimate",
+      "w-highlight",
+      "w-initiative"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-phd-supervisor-meeting-s1",
+        "kind": "phrases",
+        "title": "Reporting research progress",
+        "bnTitle": "গবেষণার অগ্রগতি জানানো",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-phd-supervisor-meeting-s2",
+        "kind": "grammar",
+        "title": "Hedging language in academia",
+        "bnTitle": "একাডেমিক সতর্ক ভাষা",
+        "minutes": 10,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-1-phd-supervisor-meeting-s3",
+        "kind": "prompt",
+        "title": "Explain a setback clearly",
+        "bnTitle": "একটি বাধা স্পষ্টভাবে ব্যাখ্যা",
+        "minutes": 9,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-phd-supervisor-meeting-s4",
+        "kind": "rehearse",
+        "title": "Full supervisor meeting",
+        "bnTitle": "পূর্ণ সুপারভাইজার সভা",
+        "minutes": 13,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-thesis-defense-qa",
+    "title": "Thesis Defense Q&A",
+    "bnTitle": "থিসিস ডিফেন্সের প্রশ্নোত্তর",
+    "forWhom": "Master's or PhD candidates preparing to defend their thesis.",
+    "dateQuestion": "When is your thesis defense?",
+    "wordIds": [
+      "w-clarify",
+      "w-summarise",
+      "w-highlight",
+      "w-scope",
+      "w-weakness",
+      "w-strength",
+      "w-confident",
+      "w-purpose",
+      "w-achieve"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-thesis-defense-qa-s1",
+        "kind": "phrases",
+        "title": "Handling tough examiner questions",
+        "bnTitle": "কঠিন পরীক্ষকের প্রশ্ন সামলানো",
+        "minutes": 9,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-thesis-defense-qa-s2",
+        "kind": "shadow",
+        "title": "Shadow a calm presenter",
+        "bnTitle": "শান্ত উপস্থাপককে অনুসরণ",
+        "minutes": 8,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-thesis-defense-qa-s3",
+        "kind": "fixes",
+        "title": "Avoid over-apologising",
+        "bnTitle": "অতিরিক্ত ক্ষমা চাওয়া এড়ানো",
+        "minutes": 6,
+        "href": "/fixes"
+      },
+      {
+        "id": "m-exp-1-thesis-defense-qa-s4",
+        "kind": "rehearse",
+        "title": "Mock defense panel",
+        "bnTitle": "মক ডিফেন্স প্যানেল",
+        "minutes": 15,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-scholarship-panel-interview",
+    "title": "Scholarship Panel Interview",
+    "bnTitle": "স্কলারশিপ প্যানেল ইন্টারভিউ",
+    "forWhom": "Applicants for Chevening, Commonwealth, Fulbright or similar scholarships.",
+    "dateQuestion": "When is your scholarship interview?",
+    "wordIds": [
+      "w-scholarship",
+      "w-achieve",
+      "w-initiative",
+      "w-strength",
+      "w-weakness",
+      "w-purpose",
+      "w-opportunity",
+      "w-responsible",
+      "w-genuine",
+      "w-intend"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-scholarship-panel-interview-s1",
+        "kind": "words",
+        "title": "Leadership and impact words",
+        "bnTitle": "নেতৃত্ব ও প্রভাবের শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-scholarship-panel-interview-s2",
+        "kind": "story",
+        "title": "Tell your leadership story",
+        "bnTitle": "আপনার নেতৃত্বের গল্প বলুন",
+        "minutes": 10,
+        "href": "/stories"
+      },
+      {
+        "id": "m-exp-1-scholarship-panel-interview-s3",
+        "kind": "prompt",
+        "title": "Why you deserve this award",
+        "bnTitle": "কেন আপনি এই বৃত্তির যোগ্য",
+        "minutes": 9,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-scholarship-panel-interview-s4",
+        "kind": "rehearse",
+        "title": "Three-person panel mock",
+        "bnTitle": "তিন সদস্যের প্যানেল মক",
+        "minutes": 14,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-renting-apartment-abroad",
+    "title": "Renting an Apartment Abroad",
+    "bnTitle": "বিদেশে ফ্ল্যাট ভাড়া নেওয়া",
+    "forWhom": "Students and workers looking for a flat in a new country.",
+    "dateQuestion": "When do you need to move into your new place?",
+    "wordIds": [
+      "w-accommodation",
+      "w-negotiate",
+      "w-budget",
+      "w-commute",
+      "w-verify",
+      "w-confirm",
+      "w-requirement",
+      "w-query",
+      "w-deliver"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-renting-apartment-abroad-s1",
+        "kind": "phrases",
+        "title": "Calling a landlord",
+        "bnTitle": "বাড়িওয়ালাকে ফোন করা",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-renting-apartment-abroad-s2",
+        "kind": "words",
+        "title": "Lease and deposit vocabulary",
+        "bnTitle": "চুক্তি ও জামানতের শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-renting-apartment-abroad-s3",
+        "kind": "grammar",
+        "title": "Polite questions with could/would",
+        "bnTitle": "could/would দিয়ে ভদ্র প্রশ্ন",
+        "minutes": 8,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-1-renting-apartment-abroad-s4",
+        "kind": "rehearse",
+        "title": "Flat viewing and negotiation",
+        "bnTitle": "ফ্ল্যাট দেখা ও দরকষাকষি",
+        "minutes": 12,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-foreign-bank-account",
+    "title": "Opening a Bank Account Abroad",
+    "bnTitle": "বিদেশে ব্যাংক অ্যাকাউন্ট খোলা",
+    "forWhom": "Newcomers who need a local bank account to get paid or pay rent.",
+    "dateQuestion": "When is your bank appointment?",
+    "wordIds": [
+      "w-verify",
+      "w-financial",
+      "w-confirm",
+      "w-requirement",
+      "w-declare",
+      "w-query",
+      "w-assist",
+      "w-institution",
+      "w-clarify"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-foreign-bank-account-s1",
+        "kind": "words",
+        "title": "Banking essentials",
+        "bnTitle": "ব্যাংকিংয়ের প্রয়োজনীয় শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-foreign-bank-account-s2",
+        "kind": "phrases",
+        "title": "Asking about account types",
+        "bnTitle": "অ্যাকাউন্টের ধরন জানতে চাওয়া",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-foreign-bank-account-s3",
+        "kind": "fixes",
+        "title": "Numbers and dates said right",
+        "bnTitle": "সংখ্যা ও তারিখ সঠিকভাবে বলা",
+        "minutes": 6,
+        "href": "/fixes"
+      },
+      {
+        "id": "m-exp-1-foreign-bank-account-s4",
+        "kind": "rehearse",
+        "title": "Bank advisor appointment",
+        "bnTitle": "ব্যাংক উপদেষ্টার সাক্ষাৎ",
+        "minutes": 12,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-doctor-consultation-abroad",
+    "title": "Doctor Consultation Abroad",
+    "bnTitle": "বিদেশে ডাক্তারের পরামর্শ",
+    "forWhom": "People who need to describe health problems to a GP or clinic doctor.",
+    "dateQuestion": "When is your doctor's appointment?",
+    "wordIds": [
+      "w-symptom",
+      "w-prescription",
+      "w-swollen",
+      "w-clarify",
+      "w-confirm",
+      "w-awkward",
+      "w-query",
+      "w-estimate"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-doctor-consultation-abroad-s1",
+        "kind": "words",
+        "title": "Body and illness words",
+        "bnTitle": "শরীর ও অসুস্থতার শব্দ",
+        "minutes": 8,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-doctor-consultation-abroad-s2",
+        "kind": "phrases",
+        "title": "Describing pain and duration",
+        "bnTitle": "ব্যথা ও সময়কাল বর্ণনা",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-doctor-consultation-abroad-s3",
+        "kind": "grammar",
+        "title": "Since/for with symptoms",
+        "bnTitle": "উপসর্গে since/for ব্যবহার",
+        "minutes": 7,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-1-doctor-consultation-abroad-s4",
+        "kind": "rehearse",
+        "title": "GP consultation roleplay",
+        "bnTitle": "জিপি পরামর্শ অভিনয়",
+        "minutes": 12,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-pharmacy-symptoms",
+    "title": "Pharmacy & Describing Symptoms",
+    "bnTitle": "ফার্মেসি ও উপসর্গ বর্ণনা",
+    "forWhom": "Anyone buying medicine abroad without a doctor's visit.",
+    "dateQuestion": "When will you next visit a pharmacy?",
+    "wordIds": [
+      "w-symptom",
+      "w-prescription",
+      "w-swollen",
+      "w-clarify",
+      "w-assist",
+      "w-query",
+      "w-confirm",
+      "w-verify"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-pharmacy-symptoms-s1",
+        "kind": "phrases",
+        "title": "Asking the pharmacist for advice",
+        "bnTitle": "ফার্মাসিস্টের পরামর্শ চাওয়া",
+        "minutes": 7,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-pharmacy-symptoms-s2",
+        "kind": "words",
+        "title": "Medicine and dosage words",
+        "bnTitle": "ওষুধ ও মাত্রার শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-pharmacy-symptoms-s3",
+        "kind": "shadow",
+        "title": "Shadow a pharmacy dialogue",
+        "bnTitle": "ফার্মেসির সংলাপ অনুসরণ",
+        "minutes": 6,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-pharmacy-symptoms-s4",
+        "kind": "rehearse",
+        "title": "At the pharmacy counter",
+        "bnTitle": "ফার্মেসির কাউন্টারে",
+        "minutes": 10,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-airport-immigration-customs",
+    "title": "Airport Immigration & Customs",
+    "bnTitle": "বিমানবন্দরে ইমিগ্রেশন ও কাস্টমস",
+    "forWhom": "First-time international travellers from Bangladesh.",
+    "dateQuestion": "When is your international flight?",
+    "wordIds": [
+      "w-declare",
+      "w-purpose",
+      "w-accommodation",
+      "w-verify",
+      "w-queue",
+      "w-confirm",
+      "w-intend",
+      "w-genuine",
+      "w-sponsor"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-airport-immigration-customs-s1",
+        "kind": "phrases",
+        "title": "Answering the immigration officer",
+        "bnTitle": "ইমিগ্রেশন অফিসারের প্রশ্নের উত্তর",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-airport-immigration-customs-s2",
+        "kind": "words",
+        "title": "Customs declaration words",
+        "bnTitle": "কাস্টমস ঘোষণার শব্দ",
+        "minutes": 6,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-airport-immigration-customs-s3",
+        "kind": "fixes",
+        "title": "Short, clear answers",
+        "bnTitle": "সংক্ষিপ্ত, স্পষ্ট উত্তর",
+        "minutes": 6,
+        "href": "/fixes"
+      },
+      {
+        "id": "m-exp-1-airport-immigration-customs-s4",
+        "kind": "rehearse",
+        "title": "Border control roleplay",
+        "bnTitle": "বর্ডার কন্ট্রোল অভিনয়",
+        "minutes": 10,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-lost-luggage-flight-delay",
+    "title": "Lost Luggage & Flight Delay",
+    "bnTitle": "হারানো লাগেজ ও ফ্লাইট বিলম্ব",
+    "forWhom": "Travellers who need to report lost bags or rebook delayed flights.",
+    "dateQuestion": "When is your next trip?",
+    "wordIds": [
+      "w-inconvenience",
+      "w-resolve",
+      "w-escalate",
+      "w-verify",
+      "w-confirm",
+      "w-assist",
+      "w-satisfaction",
+      "w-query",
+      "w-deliver"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-lost-luggage-flight-delay-s1",
+        "kind": "phrases",
+        "title": "Reporting a missing bag",
+        "bnTitle": "হারানো ব্যাগের অভিযোগ",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-lost-luggage-flight-delay-s2",
+        "kind": "grammar",
+        "title": "Past simple for what happened",
+        "bnTitle": "ঘটনা বলতে পাস্ট সিম্পল",
+        "minutes": 8,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-1-lost-luggage-flight-delay-s3",
+        "kind": "prompt",
+        "title": "Ask for compensation firmly",
+        "bnTitle": "দৃঢ়ভাবে ক্ষতিপূরণ চাওয়া",
+        "minutes": 8,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-lost-luggage-flight-delay-s4",
+        "kind": "rehearse",
+        "title": "Airline desk roleplay",
+        "bnTitle": "এয়ারলাইন ডেস্ক অভিনয়",
+        "minutes": 12,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-hotel-checkin-upgrade",
+    "title": "Hotel Check-in & Room Upgrade",
+    "bnTitle": "হোটেলে চেক-ইন ও রুম আপগ্রেড",
+    "forWhom": "Travellers who want a smooth check-in and to ask for better rooms.",
+    "dateQuestion": "When is your hotel check-in?",
+    "wordIds": [
+      "w-confirm",
+      "w-accommodation",
+      "w-negotiate",
+      "w-inconvenience",
+      "w-satisfaction",
+      "w-query",
+      "w-assist",
+      "w-verify"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-hotel-checkin-upgrade-s1",
+        "kind": "phrases",
+        "title": "Check-in desk phrases",
+        "bnTitle": "চেক-ইন ডেস্কের বাক্য",
+        "minutes": 6,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-hotel-checkin-upgrade-s2",
+        "kind": "words",
+        "title": "Hotel and booking words",
+        "bnTitle": "হোটেল ও বুকিংয়ের শব্দ",
+        "minutes": 6,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-hotel-checkin-upgrade-s3",
+        "kind": "fixes",
+        "title": "Requesting without sounding rude",
+        "bnTitle": "অভদ্র না শুনিয়ে অনুরোধ",
+        "minutes": 6,
+        "href": "/fixes"
+      },
+      {
+        "id": "m-exp-1-hotel-checkin-upgrade-s4",
+        "kind": "rehearse",
+        "title": "Polite upgrade request",
+        "bnTitle": "ভদ্রভাবে আপগ্রেড অনুরোধ",
+        "minutes": 10,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-fine-dining-allergies",
+    "title": "Fine Dining & Food Allergies",
+    "bnTitle": "ফাইন ডাইনিং ও খাবারে অ্যালার্জি",
+    "forWhom": "Diners who need to order confidently and explain dietary needs (halal, allergies).",
+    "dateQuestion": "When is your restaurant booking?",
+    "wordIds": [
+      "w-clarify",
+      "w-confirm",
+      "w-symptom",
+      "w-swollen",
+      "w-awkward",
+      "w-satisfaction",
+      "w-feedback",
+      "w-query"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-fine-dining-allergies-s1",
+        "kind": "phrases",
+        "title": "Ordering and dietary requests",
+        "bnTitle": "অর্ডার ও খাদ্যাভ্যাসের অনুরোধ",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-fine-dining-allergies-s2",
+        "kind": "words",
+        "title": "Menu and ingredient words",
+        "bnTitle": "মেনু ও উপকরণের শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-fine-dining-allergies-s3",
+        "kind": "shadow",
+        "title": "Shadow a waiter conversation",
+        "bnTitle": "ওয়েটারের সংলাপ অনুসরণ",
+        "minutes": 6,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-fine-dining-allergies-s4",
+        "kind": "rehearse",
+        "title": "Dinner with an allergy",
+        "bnTitle": "অ্যালার্জি নিয়ে ডিনার",
+        "minutes": 11,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-car-rental-insurance",
+    "title": "Car Rental & Insurance",
+    "bnTitle": "গাড়ি ভাড়া ও বীমা",
+    "forWhom": "Drivers renting a car abroad who must understand insurance options.",
+    "dateQuestion": "When do you pick up your rental car?",
+    "wordIds": [
+      "w-warranty",
+      "w-budget",
+      "w-verify",
+      "w-confirm",
+      "w-negotiate",
+      "w-invoice",
+      "w-requirement",
+      "w-clarify",
+      "w-declare"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-car-rental-insurance-s1",
+        "kind": "words",
+        "title": "Insurance and excess terms",
+        "bnTitle": "বীমা ও এক্সেসের শব্দ",
+        "minutes": 8,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-car-rental-insurance-s2",
+        "kind": "phrases",
+        "title": "At the rental counter",
+        "bnTitle": "ভাড়ার কাউন্টারে",
+        "minutes": 7,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-car-rental-insurance-s3",
+        "kind": "grammar",
+        "title": "Conditionals: what if it breaks?",
+        "bnTitle": "শর্তবাক্য: নষ্ট হলে কী?",
+        "minutes": 9,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-1-car-rental-insurance-s4",
+        "kind": "rehearse",
+        "title": "Rental pickup roleplay",
+        "bnTitle": "গাড়ি নেওয়ার অভিনয়",
+        "minutes": 11,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-customer-support-refund",
+    "title": "Calling Customer Support for a Refund",
+    "bnTitle": "রিফান্ডের জন্য কাস্টমার সাপোর্টে ফোন",
+    "forWhom": "Shoppers who need to get money back for faulty orders or services.",
+    "dateQuestion": "When will you call customer support?",
+    "wordIds": [
+      "w-escalate",
+      "w-resolve",
+      "w-inconvenience",
+      "w-invoice",
+      "w-verify",
+      "w-satisfaction",
+      "w-warranty",
+      "w-query",
+      "w-deliver",
+      "w-confirm"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-customer-support-refund-s1",
+        "kind": "phrases",
+        "title": "Explaining the problem on a call",
+        "bnTitle": "ফোনে সমস্যা ব্যাখ্যা",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-customer-support-refund-s2",
+        "kind": "fixes",
+        "title": "Firm but polite tone",
+        "bnTitle": "দৃঢ় কিন্তু ভদ্র সুর",
+        "minutes": 6,
+        "href": "/fixes"
+      },
+      {
+        "id": "m-exp-1-customer-support-refund-s3",
+        "kind": "prompt",
+        "title": "Ask to escalate to a manager",
+        "bnTitle": "ম্যানেজারের কাছে নিতে বলা",
+        "minutes": 8,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-customer-support-refund-s4",
+        "kind": "rehearse",
+        "title": "Full refund call",
+        "bnTitle": "সম্পূর্ণ রিফান্ড কল",
+        "minutes": 12,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-parent-teacher-meeting",
+    "title": "Parent-Teacher Meeting Abroad",
+    "bnTitle": "বিদেশে অভিভাবক-শিক্ষক সভা",
+    "forWhom": "Bangladeshi parents whose children attend school overseas.",
+    "dateQuestion": "When is your parent-teacher meeting?",
+    "wordIds": [
+      "w-feedback",
+      "w-strength",
+      "w-weakness",
+      "w-achieve",
+      "w-clarify",
+      "w-responsible",
+      "w-confident",
+      "w-highlight",
+      "w-query"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-parent-teacher-meeting-s1",
+        "kind": "words",
+        "title": "School report vocabulary",
+        "bnTitle": "স্কুল রিপোর্টের শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-parent-teacher-meeting-s2",
+        "kind": "phrases",
+        "title": "Asking about your child's progress",
+        "bnTitle": "সন্তানের অগ্রগতি জানতে চাওয়া",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-parent-teacher-meeting-s3",
+        "kind": "story",
+        "title": "A first meeting with Ms. Clarke",
+        "bnTitle": "মিস ক্লার্কের সঙ্গে প্রথম সভা",
+        "minutes": 8,
+        "href": "/stories"
+      },
+      {
+        "id": "m-exp-1-parent-teacher-meeting-s4",
+        "kind": "rehearse",
+        "title": "Parent-teacher roleplay",
+        "bnTitle": "অভিভাবক-শিক্ষক অভিনয়",
+        "minutes": 11,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-making-friends-new-city",
+    "title": "Making Friends in a New City",
+    "bnTitle": "নতুন শহরে বন্ধু বানানো",
+    "forWhom": "Newcomers who feel shy starting casual conversations abroad.",
+    "dateQuestion": "When is your next social event or meetup?",
+    "wordIds": [
+      "w-awkward",
+      "w-confident",
+      "w-commute",
+      "w-colleague",
+      "w-opportunity",
+      "w-genuine",
+      "w-intend",
+      "w-fluent"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-making-friends-new-city-s1",
+        "kind": "phrases",
+        "title": "Small talk openers",
+        "bnTitle": "ছোট আলাপ শুরুর বাক্য",
+        "minutes": 7,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-making-friends-new-city-s2",
+        "kind": "shadow",
+        "title": "Shadow natural casual chat",
+        "bnTitle": "স্বাভাবিক আড্ডা অনুসরণ",
+        "minutes": 8,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-making-friends-new-city-s3",
+        "kind": "fixes",
+        "title": "Sound friendly, not formal",
+        "bnTitle": "আনুষ্ঠানিক নয়, বন্ধুসুলভ শোনানো",
+        "minutes": 6,
+        "href": "/fixes"
+      },
+      {
+        "id": "m-exp-1-making-friends-new-city-s4",
+        "kind": "rehearse",
+        "title": "Meetup conversation",
+        "bnTitle": "মিটআপে আলাপ",
+        "minutes": 10,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-gym-trainer-consultation",
+    "title": "Gym & Fitness Trainer Consultation",
+    "bnTitle": "জিম ও ফিটনেস ট্রেনারের পরামর্শ",
+    "forWhom": "People joining a gym abroad and setting goals with a trainer.",
+    "dateQuestion": "When is your first gym session?",
+    "wordIds": [
+      "w-achieve",
+      "w-milestone",
+      "w-budget",
+      "w-symptom",
+      "w-swollen",
+      "w-strength",
+      "w-weakness",
+      "w-clarify",
+      "w-punctual"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-gym-trainer-consultation-s1",
+        "kind": "words",
+        "title": "Fitness and body words",
+        "bnTitle": "ফিটনেস ও শরীরের শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-gym-trainer-consultation-s2",
+        "kind": "phrases",
+        "title": "Explaining your fitness goals",
+        "bnTitle": "ফিটনেস লক্ষ্য ব্যাখ্যা",
+        "minutes": 7,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-gym-trainer-consultation-s3",
+        "kind": "grammar",
+        "title": "Going to vs will for plans",
+        "bnTitle": "পরিকল্পনায় going to বনাম will",
+        "minutes": 8,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-1-gym-trainer-consultation-s4",
+        "kind": "rehearse",
+        "title": "Trainer intake session",
+        "bnTitle": "ট্রেনারের প্রাথমিক সেশন",
+        "minutes": 10,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-buying-laptop-phone-abroad",
+    "title": "Buying a Laptop or Phone Abroad",
+    "bnTitle": "বিদেশে ল্যাপটপ বা ফোন কেনা",
+    "forWhom": "Shoppers comparing specs, prices and warranties in electronics stores.",
+    "dateQuestion": "When are you planning to buy your device?",
+    "wordIds": [
+      "w-warranty",
+      "w-bargain",
+      "w-budget",
+      "w-negotiate",
+      "w-invoice",
+      "w-reliable",
+      "w-clarify",
+      "w-verify",
+      "w-efficient"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-buying-laptop-phone-abroad-s1",
+        "kind": "words",
+        "title": "Tech specs vocabulary",
+        "bnTitle": "টেক স্পেসিফিকেশনের শব্দ",
+        "minutes": 7,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-buying-laptop-phone-abroad-s2",
+        "kind": "grammar",
+        "title": "Comparatives and superlatives",
+        "bnTitle": "তুলনামূলক বিশেষণ",
+        "minutes": 8,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-1-buying-laptop-phone-abroad-s3",
+        "kind": "phrases",
+        "title": "Asking about deals and warranty",
+        "bnTitle": "অফার ও ওয়ারেন্টি জানতে চাওয়া",
+        "minutes": 7,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-buying-laptop-phone-abroad-s4",
+        "kind": "rehearse",
+        "title": "Electronics store roleplay",
+        "bnTitle": "ইলেকট্রনিক্স দোকানে অভিনয়",
+        "minutes": 11,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-police-embassy-emergency",
+    "title": "Police & Embassy Emergency Report",
+    "bnTitle": "পুলিশ ও দূতাবাসে জরুরি রিপোর্ট",
+    "forWhom": "Travellers who lose a passport or face theft and must report it.",
+    "dateQuestion": "When does your stay abroad begin?",
+    "wordIds": [
+      "w-declare",
+      "w-verify",
+      "w-confirm",
+      "w-clarify",
+      "w-assist",
+      "w-escalate",
+      "w-resolve",
+      "w-genuine",
+      "w-queue"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-police-embassy-emergency-s1",
+        "kind": "phrases",
+        "title": "Reporting theft or loss",
+        "bnTitle": "চুরি বা হারানোর রিপোর্ট",
+        "minutes": 8,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-police-embassy-emergency-s2",
+        "kind": "grammar",
+        "title": "Past continuous: what was happening",
+        "bnTitle": "পাস্ট কন্টিনিউয়াস: তখন কী ঘটছিল",
+        "minutes": 9,
+        "href": "/grammar"
+      },
+      {
+        "id": "m-exp-1-police-embassy-emergency-s3",
+        "kind": "shadow",
+        "title": "Shadow a calm emergency call",
+        "bnTitle": "শান্ত জরুরি কল অনুসরণ",
+        "minutes": 6,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-police-embassy-emergency-s4",
+        "kind": "rehearse",
+        "title": "Police station statement",
+        "bnTitle": "থানায় জবানবন্দি",
+        "minutes": 12,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-volunteering-interview",
+    "title": "Volunteering Interview",
+    "bnTitle": "স্বেচ্ছাসেবী ইন্টারভিউ",
+    "forWhom": "Students and newcomers applying to volunteer with charities or events.",
+    "dateQuestion": "When is your volunteering interview?",
+    "wordIds": [
+      "w-initiative",
+      "w-reliable",
+      "w-responsible",
+      "w-punctual",
+      "w-strength",
+      "w-opportunity",
+      "w-genuine",
+      "w-assist",
+      "w-purpose"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-volunteering-interview-s1",
+        "kind": "words",
+        "title": "Community and service words",
+        "bnTitle": "সমাজসেবার শব্দ",
+        "minutes": 6,
+        "href": "/vocabulary"
+      },
+      {
+        "id": "m-exp-1-volunteering-interview-s2",
+        "kind": "story",
+        "title": "Share a time you helped others",
+        "bnTitle": "অন্যকে সাহায্যের গল্প",
+        "minutes": 9,
+        "href": "/stories"
+      },
+      {
+        "id": "m-exp-1-volunteering-interview-s3",
+        "kind": "prompt",
+        "title": "Why do you want to volunteer?",
+        "bnTitle": "কেন স্বেচ্ছাসেবী হতে চান?",
+        "minutes": 8,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-volunteering-interview-s4",
+        "kind": "rehearse",
+        "title": "Charity coordinator interview",
+        "bnTitle": "চ্যারিটি সমন্বয়কের ইন্টারভিউ",
+        "minutes": 11,
+        "href": "/rehearse"
+      }
+    ]
+  },
+  {
+    "id": "m-exp-1-hosting-international-guests",
+    "title": "Hosting International Guests",
+    "bnTitle": "বিদেশি অতিথি আপ্যায়ন",
+    "forWhom": "Hosts welcoming foreign friends, colleagues or partners to Bangladesh.",
+    "dateQuestion": "When are your guests arriving?",
+    "wordIds": [
+      "w-accommodation",
+      "w-commute",
+      "w-confirm",
+      "w-colleague",
+      "w-satisfaction",
+      "w-assist",
+      "w-awkward",
+      "w-highlight",
+      "w-punctual"
+    ],
+    "steps": [
+      {
+        "id": "m-exp-1-hosting-international-guests-s1",
+        "kind": "phrases",
+        "title": "Welcoming and offering help",
+        "bnTitle": "স্বাগত জানানো ও সাহায্যের প্রস্তাব",
+        "minutes": 7,
+        "href": "/say"
+      },
+      {
+        "id": "m-exp-1-hosting-international-guests-s2",
+        "kind": "prompt",
+        "title": "Describe Dhaka's highlights",
+        "bnTitle": "ঢাকার বিশেষ দিকগুলো বর্ণনা",
+        "minutes": 9,
+        "href": "/speaking"
+      },
+      {
+        "id": "m-exp-1-hosting-international-guests-s3",
+        "kind": "fixes",
+        "title": "Natural hospitality English",
+        "bnTitle": "স্বাভাবিক আতিথেয়তার ইংরেজি",
+        "minutes": 6,
+        "href": "/fixes"
+      },
+      {
+        "id": "m-exp-1-hosting-international-guests-s4",
+        "kind": "rehearse",
+        "title": "Airport pickup to dinner",
+        "bnTitle": "বিমানবন্দর থেকে ডিনার পর্যন্ত",
+        "minutes": 12,
+        "href": "/rehearse"
+      }
+    ]
+  }
 ]

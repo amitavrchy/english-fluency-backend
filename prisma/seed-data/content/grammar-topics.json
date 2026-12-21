@@ -1,394 +1,1794 @@
 [
- {
-  "id": "g1",
-  "slug": "present-simple-vs-continuous",
-  "title": "I work vs I am working",
-  "bnTitle": "সাধারণ বর্তমান বনাম চলমান বর্তমান",
-  "level": "A2"
- },
- {
-  "id": "g2",
-  "slug": "questions-word-order",
-  "title": "Word order in questions",
-  "bnTitle": "প্রশ্নে শব্দের ক্রম",
-  "level": "A2"
- },
- {
-  "id": "g3",
-  "slug": "articles",
-  "title": "A, an and the",
-  "bnTitle": "আর্টিকেল: কখন কোনটা",
-  "level": "A2"
- },
- {
-  "id": "g4",
-  "slug": "present-perfect",
-  "title": "I have done vs I did",
-  "bnTitle": "প্রেজেন্ট পারফেক্ট",
-  "level": "B1"
- },
- {
-  "id": "g5",
-  "slug": "polite-requests",
-  "title": "Could you… / Would you mind…",
-  "bnTitle": "ভদ্রভাবে অনুরোধ",
-  "level": "B1"
- },
- {
-  "id": "g6",
-  "slug": "prepositions-time",
-  "title": "In, on and at for time",
-  "bnTitle": "সময়ের প্রিপোজিশন",
-  "level": "A2"
- },
- {
-  "id": "g7",
-  "slug": "conditionals",
-  "title": "If I had… I would…",
-  "bnTitle": "শর্তসাপেক্ষ বাক্য",
-  "level": "B2"
- },
- {
-  "id": "g8",
-  "slug": "reported-speech",
-  "title": "He said that…",
-  "bnTitle": "পরোক্ষ উক্তি",
-  "level": "B2"
- },
- {
-  "id": "gm1",
-  "slug": "be-verb",
-  "title": "I am, you are, he is",
-  "bnTitle": "am, is, are কখন",
-  "level": "A1"
- },
- {
-  "id": "gm2",
-  "slug": "plurals-uncountable",
-  "title": "Information, advice, furniture",
-  "bnTitle": "যেসব শব্দ গোনা যায় না",
-  "level": "A2"
- },
- {
-  "id": "gm3",
-  "slug": "do-does-questions",
-  "title": "Do you…? Does she…?",
-  "bnTitle": "do/does দিয়ে প্রশ্ন",
-  "level": "A1"
- },
- {
-  "id": "gm4",
-  "slug": "past-simple",
-  "title": "I went, I saw, I did",
-  "bnTitle": "সাধারণ অতীত",
-  "level": "A2"
- },
- {
-  "id": "gm5",
-  "slug": "past-continuous",
-  "title": "I was working when…",
-  "bnTitle": "চলমান অতীত",
-  "level": "B1"
- },
- {
-  "id": "gm6",
-  "slug": "future-will-going-to",
-  "title": "I'll vs I'm going to",
-  "bnTitle": "ভবিষ্যৎ: will না going to",
-  "level": "A2"
- },
- {
-  "id": "gm7",
-  "slug": "present-perfect-since-for",
-  "title": "Since vs for",
-  "bnTitle": "since আর for",
-  "level": "B1"
- },
- {
-  "id": "gm8",
-  "slug": "modals-ability",
-  "title": "Can, could, be able to",
-  "bnTitle": "পারা বোঝানো",
-  "level": "A2"
- },
- {
-  "id": "gm9",
-  "slug": "modals-advice",
-  "title": "Should, ought to, had better",
-  "bnTitle": "পরামর্শ দেওয়া",
-  "level": "B1"
- },
- {
-  "id": "gm10",
-  "slug": "comparatives",
-  "title": "Bigger, more expensive, better",
-  "bnTitle": "তুলনা করা",
-  "level": "A2"
- },
- {
-  "id": "gm11",
-  "slug": "superlatives",
-  "title": "The biggest, the best",
-  "bnTitle": "সবচেয়ে বোঝানো",
-  "level": "A2"
- },
- {
-  "id": "gm12",
-  "slug": "prepositions-place",
-  "title": "In, on, at for places",
-  "bnTitle": "জায়গার প্রিপোজিশন",
-  "level": "A2"
- },
- {
-  "id": "gm13",
-  "slug": "gerund-infinitive",
-  "title": "I enjoy reading / I want to read",
-  "bnTitle": "-ing না to",
-  "level": "B1"
- },
- {
-  "id": "gm14",
-  "slug": "passive-voice",
-  "title": "It was built in 1971",
-  "bnTitle": "কর্মবাচ্য",
-  "level": "B1"
- },
- {
-  "id": "gm15",
-  "slug": "relative-clauses",
-  "title": "The man who called…",
-  "bnTitle": "who, which, that",
-  "level": "B1"
- },
- {
-  "id": "gm16",
-  "slug": "linking-words",
-  "title": "However, although, because",
-  "bnTitle": "বাক্য জোড়ার শব্দ",
-  "level": "B1"
- },
- {
-  "id": "gm17",
-  "slug": "question-tags",
-  "title": "It's cold, isn't it?",
-  "bnTitle": "প্রশ্নের লেজ",
-  "level": "B2"
- },
- {
-  "id": "gm18",
-  "slug": "indirect-questions",
-  "title": "Could you tell me where…?",
-  "bnTitle": "ভদ্রভাবে প্রশ্ন",
-  "level": "B2"
- },
- {
-  "id": "gm19",
-  "slug": "used-to",
-  "title": "I used to live in Khulna",
-  "bnTitle": "আগে করতাম",
-  "level": "B1"
- },
- {
-  "id": "gm20",
-  "slug": "phrasal-verbs-work",
-  "title": "Follow up, set up, carry on",
-  "bnTitle": "অফিসের ফ্রেজাল ভার্ব",
-  "level": "B2"
- },
- {
-  "id": "gm21",
-  "slug": "second-conditional",
-  "title": "If I had more time, I would…",
-  "bnTitle": "কাল্পনিক শর্ত",
-  "level": "B2"
- },
- {
-  "id": "gm22",
-  "slug": "third-conditional",
-  "title": "If I had known, I would have…",
-  "bnTitle": "অতীতের আফসোস",
-  "level": "C1"
- },
- {
-  "id": "gl1",
-  "slug": "narrative-tenses",
-  "title": "Telling a story in the past",
-  "bnTitle": "গল্প বলার কাল",
-  "level": "B2"
- },
- {
-  "id": "gl2",
-  "slug": "future-continuous-perfect",
-  "title": "I'll be working / I'll have finished",
-  "bnTitle": "ভবিষ্যতের চলমান ও পূর্ণ কাল",
-  "level": "B2"
- },
- {
-  "id": "gl3",
-  "slug": "modal-perfects",
-  "title": "Must have, should have, could have",
-  "bnTitle": "অতীত নিয়ে অনুমান ও আফসোস",
-  "level": "B2"
- },
- {
-  "id": "gl4",
-  "slug": "wish-if-only",
-  "title": "I wish / If only",
-  "bnTitle": "ইচ্ছা ও আফসোস",
-  "level": "B2"
- },
- {
-  "id": "gl5",
-  "slug": "causative",
-  "title": "I had my hair cut",
-  "bnTitle": "অন্যকে দিয়ে করানো",
-  "level": "B2"
- },
- {
-  "id": "gl6",
-  "slug": "so-such-too-enough",
-  "title": "So, such, too, enough",
-  "bnTitle": "মাত্রা বোঝানো",
-  "level": "B2"
- },
- {
-  "id": "gl7",
-  "slug": "quantifiers",
-  "title": "Few, a few, little, a little",
-  "bnTitle": "পরিমাণের সূক্ষ্মতা",
-  "level": "B2"
- },
- {
-  "id": "gl8",
-  "slug": "dependent-prepositions",
-  "title": "Interested in, good at, depend on",
-  "bnTitle": "নির্দিষ্ট প্রিপোজিশন",
-  "level": "B2"
- },
- {
-  "id": "gl9",
-  "slug": "reporting-verbs",
-  "title": "She advised me to… / He denied…",
-  "bnTitle": "উদ্ধৃতির ক্রিয়ার কাঠামো",
-  "level": "C1"
- },
- {
-  "id": "gl10",
-  "slug": "participle-clauses",
-  "title": "Having finished, she left",
-  "bnTitle": "পার্টিসিপল দিয়ে বাক্য ছোট করা",
-  "level": "C1"
- },
- {
-  "id": "gl11",
-  "slug": "advanced-passive",
-  "title": "It is said that… / He is believed to…",
-  "bnTitle": "নৈর্ব্যক্তিক কর্মবাচ্য",
-  "level": "C1"
- },
- {
-  "id": "gl12",
-  "slug": "mixed-conditionals",
-  "title": "If I had studied, I would be…",
-  "bnTitle": "মিশ্র শর্ত",
-  "level": "C1"
- },
- {
-  "id": "gl13",
-  "slug": "inversion",
-  "title": "Never have I seen… / Not only…",
-  "bnTitle": "জোর দিতে উল্টো ক্রম",
-  "level": "C1"
- },
- {
-  "id": "gl14",
-  "slug": "cleft-sentences",
-  "title": "What I need is… / It was Rafi who…",
-  "bnTitle": "জোর দেওয়ার বাক্য",
-  "level": "C1"
- },
- {
-  "id": "gl15",
-  "slug": "unreal-past",
-  "title": "It's time we… / I'd rather you…",
-  "bnTitle": "অবাস্তব অতীত কাল",
-  "level": "C1"
- },
- {
-  "id": "gl16",
-  "slug": "subjunctive",
-  "title": "I suggest that he be…",
-  "bnTitle": "আনুষ্ঠানিক সাবজাংটিভ",
-  "level": "C1"
- },
- {
-  "id": "gl17",
-  "slug": "discourse-markers",
-  "title": "Furthermore, nevertheless, in contrast",
-  "bnTitle": "যুক্তির সংযোজক",
-  "level": "C1"
- },
- {
-  "id": "gl18",
-  "slug": "hedging-language",
-  "title": "It seems that… / tends to…",
-  "bnTitle": "দাবি নরম করা",
-  "level": "C1"
- },
- {
-  "id": "gl19",
-  "slug": "nominalisation",
-  "title": "The decision, the reduction",
-  "bnTitle": "বিশেষ্যকরণ",
-  "level": "C1"
- },
- {
-  "id": "gl20",
-  "slug": "articles-advanced",
-  "title": "The rich, a Mr Khan, the 1990s",
-  "bnTitle": "আর্টিকেলের সূক্ষ্ম নিয়ম",
-  "level": "C1"
- },
- {
-  "id": "gl21",
-  "slug": "ellipsis-substitution",
-  "title": "So do I / I hope so / I'd love to",
-  "bnTitle": "পুনরাবৃত্তি এড়ানো",
-  "level": "C1"
- },
- {
-  "id": "gl22",
-  "slug": "fronting",
-  "title": "This I cannot accept",
-  "bnTitle": "সামনে এনে জোর দেওয়া",
-  "level": "C2"
- },
- {
-  "id": "gl23",
-  "slug": "verb-patterns-advanced",
-  "title": "Remember doing vs remember to do",
-  "bnTitle": "অর্থ বদলানো ক্রিয়ার ধরন",
-  "level": "C2"
- },
- {
-  "id": "gl24",
-  "slug": "collocations",
-  "title": "Make a decision, heavy rain",
-  "bnTitle": "শব্দজোড়ের স্বাভাবিকতা",
-  "level": "C2"
- },
- {
-  "id": "gl25",
-  "slug": "word-formation",
-  "title": "Happy, unhappiness, happily",
-  "bnTitle": "শব্দ গঠন",
-  "level": "C2"
- },
- {
-  "id": "gl26",
-  "slug": "register-formality",
-  "title": "Get vs obtain, ask vs inquire",
-  "bnTitle": "আনুষ্ঠানিকতার মাত্রা",
-  "level": "C2"
- }
+  {
+    "id": "g1",
+    "slug": "present-simple-vs-continuous",
+    "title": "I work vs I am working",
+    "bnTitle": "সাধারণ বর্তমান বনাম চলমান বর্তমান",
+    "level": "A2"
+  },
+  {
+    "id": "g2",
+    "slug": "questions-word-order",
+    "title": "Word order in questions",
+    "bnTitle": "প্রশ্নে শব্দের ক্রম",
+    "level": "A2"
+  },
+  {
+    "id": "g3",
+    "slug": "articles",
+    "title": "A, an and the",
+    "bnTitle": "আর্টিকেল: কখন কোনটা",
+    "level": "A2"
+  },
+  {
+    "id": "g4",
+    "slug": "present-perfect",
+    "title": "I have done vs I did",
+    "bnTitle": "প্রেজেন্ট পারফেক্ট",
+    "level": "B1"
+  },
+  {
+    "id": "g5",
+    "slug": "polite-requests",
+    "title": "Could you… / Would you mind…",
+    "bnTitle": "ভদ্রভাবে অনুরোধ",
+    "level": "B1"
+  },
+  {
+    "id": "g6",
+    "slug": "prepositions-time",
+    "title": "In, on and at for time",
+    "bnTitle": "সময়ের প্রিপোজিশন",
+    "level": "A2"
+  },
+  {
+    "id": "g7",
+    "slug": "conditionals",
+    "title": "If I had… I would…",
+    "bnTitle": "শর্তসাপেক্ষ বাক্য",
+    "level": "B2"
+  },
+  {
+    "id": "g8",
+    "slug": "reported-speech",
+    "title": "He said that…",
+    "bnTitle": "পরোক্ষ উক্তি",
+    "level": "B2"
+  },
+  {
+    "id": "gm1",
+    "slug": "be-verb",
+    "title": "I am, you are, he is",
+    "bnTitle": "am, is, are কখন",
+    "level": "A1"
+  },
+  {
+    "id": "gm2",
+    "slug": "plurals-uncountable",
+    "title": "Information, advice, furniture",
+    "bnTitle": "যেসব শব্দ গোনা যায় না",
+    "level": "A2"
+  },
+  {
+    "id": "gm3",
+    "slug": "do-does-questions",
+    "title": "Do you…? Does she…?",
+    "bnTitle": "do/does দিয়ে প্রশ্ন",
+    "level": "A1"
+  },
+  {
+    "id": "gm4",
+    "slug": "past-simple",
+    "title": "I went, I saw, I did",
+    "bnTitle": "সাধারণ অতীত",
+    "level": "A2"
+  },
+  {
+    "id": "gm5",
+    "slug": "past-continuous",
+    "title": "I was working when…",
+    "bnTitle": "চলমান অতীত",
+    "level": "B1"
+  },
+  {
+    "id": "gm6",
+    "slug": "future-will-going-to",
+    "title": "I'll vs I'm going to",
+    "bnTitle": "ভবিষ্যৎ: will না going to",
+    "level": "A2"
+  },
+  {
+    "id": "gm7",
+    "slug": "present-perfect-since-for",
+    "title": "Since vs for",
+    "bnTitle": "since আর for",
+    "level": "B1"
+  },
+  {
+    "id": "gm8",
+    "slug": "modals-ability",
+    "title": "Can, could, be able to",
+    "bnTitle": "পারা বোঝানো",
+    "level": "A2"
+  },
+  {
+    "id": "gm9",
+    "slug": "modals-advice",
+    "title": "Should, ought to, had better",
+    "bnTitle": "পরামর্শ দেওয়া",
+    "level": "B1"
+  },
+  {
+    "id": "gm10",
+    "slug": "comparatives",
+    "title": "Bigger, more expensive, better",
+    "bnTitle": "তুলনা করা",
+    "level": "A2"
+  },
+  {
+    "id": "gm11",
+    "slug": "superlatives",
+    "title": "The biggest, the best",
+    "bnTitle": "সবচেয়ে বোঝানো",
+    "level": "A2"
+  },
+  {
+    "id": "gm12",
+    "slug": "prepositions-place",
+    "title": "In, on, at for places",
+    "bnTitle": "জায়গার প্রিপোজিশন",
+    "level": "A2"
+  },
+  {
+    "id": "gm13",
+    "slug": "gerund-infinitive",
+    "title": "I enjoy reading / I want to read",
+    "bnTitle": "-ing না to",
+    "level": "B1"
+  },
+  {
+    "id": "gm14",
+    "slug": "passive-voice",
+    "title": "It was built in 1971",
+    "bnTitle": "কর্মবাচ্য",
+    "level": "B1"
+  },
+  {
+    "id": "gm15",
+    "slug": "relative-clauses",
+    "title": "The man who called…",
+    "bnTitle": "who, which, that",
+    "level": "B1"
+  },
+  {
+    "id": "gm16",
+    "slug": "linking-words",
+    "title": "However, although, because",
+    "bnTitle": "বাক্য জোড়ার শব্দ",
+    "level": "B1"
+  },
+  {
+    "id": "gm17",
+    "slug": "question-tags",
+    "title": "It's cold, isn't it?",
+    "bnTitle": "প্রশ্নের লেজ",
+    "level": "B2"
+  },
+  {
+    "id": "gm18",
+    "slug": "indirect-questions",
+    "title": "Could you tell me where…?",
+    "bnTitle": "ভদ্রভাবে প্রশ্ন",
+    "level": "B2"
+  },
+  {
+    "id": "gm19",
+    "slug": "used-to",
+    "title": "I used to live in Khulna",
+    "bnTitle": "আগে করতাম",
+    "level": "B1"
+  },
+  {
+    "id": "gm20",
+    "slug": "phrasal-verbs-work",
+    "title": "Follow up, set up, carry on",
+    "bnTitle": "অফিসের ফ্রেজাল ভার্ব",
+    "level": "B2"
+  },
+  {
+    "id": "gm21",
+    "slug": "second-conditional",
+    "title": "If I had more time, I would…",
+    "bnTitle": "কাল্পনিক শর্ত",
+    "level": "B2"
+  },
+  {
+    "id": "gm22",
+    "slug": "third-conditional",
+    "title": "If I had known, I would have…",
+    "bnTitle": "অতীতের আফসোস",
+    "level": "C1"
+  },
+  {
+    "id": "gl1",
+    "slug": "narrative-tenses",
+    "title": "Telling a story in the past",
+    "bnTitle": "গল্প বলার কাল",
+    "level": "B2"
+  },
+  {
+    "id": "gl2",
+    "slug": "future-continuous-perfect",
+    "title": "I'll be working / I'll have finished",
+    "bnTitle": "ভবিষ্যতের চলমান ও পূর্ণ কাল",
+    "level": "B2"
+  },
+  {
+    "id": "gl3",
+    "slug": "modal-perfects",
+    "title": "Must have, should have, could have",
+    "bnTitle": "অতীত নিয়ে অনুমান ও আফসোস",
+    "level": "B2"
+  },
+  {
+    "id": "gl4",
+    "slug": "wish-if-only",
+    "title": "I wish / If only",
+    "bnTitle": "ইচ্ছা ও আফসোস",
+    "level": "B2"
+  },
+  {
+    "id": "gl5",
+    "slug": "causative",
+    "title": "I had my hair cut",
+    "bnTitle": "অন্যকে দিয়ে করানো",
+    "level": "B2"
+  },
+  {
+    "id": "gl6",
+    "slug": "so-such-too-enough",
+    "title": "So, such, too, enough",
+    "bnTitle": "মাত্রা বোঝানো",
+    "level": "B2"
+  },
+  {
+    "id": "gl7",
+    "slug": "quantifiers",
+    "title": "Few, a few, little, a little",
+    "bnTitle": "পরিমাণের সূক্ষ্মতা",
+    "level": "B2"
+  },
+  {
+    "id": "gl8",
+    "slug": "dependent-prepositions",
+    "title": "Interested in, good at, depend on",
+    "bnTitle": "নির্দিষ্ট প্রিপোজিশন",
+    "level": "B2"
+  },
+  {
+    "id": "gl9",
+    "slug": "reporting-verbs",
+    "title": "She advised me to… / He denied…",
+    "bnTitle": "উদ্ধৃতির ক্রিয়ার কাঠামো",
+    "level": "C1"
+  },
+  {
+    "id": "gl10",
+    "slug": "participle-clauses",
+    "title": "Having finished, she left",
+    "bnTitle": "পার্টিসিপল দিয়ে বাক্য ছোট করা",
+    "level": "C1"
+  },
+  {
+    "id": "gl11",
+    "slug": "advanced-passive",
+    "title": "It is said that… / He is believed to…",
+    "bnTitle": "নৈর্ব্যক্তিক কর্মবাচ্য",
+    "level": "C1"
+  },
+  {
+    "id": "gl12",
+    "slug": "mixed-conditionals",
+    "title": "If I had studied, I would be…",
+    "bnTitle": "মিশ্র শর্ত",
+    "level": "C1"
+  },
+  {
+    "id": "gl13",
+    "slug": "inversion",
+    "title": "Never have I seen… / Not only…",
+    "bnTitle": "জোর দিতে উল্টো ক্রম",
+    "level": "C1"
+  },
+  {
+    "id": "gl14",
+    "slug": "cleft-sentences",
+    "title": "What I need is… / It was Rafi who…",
+    "bnTitle": "জোর দেওয়ার বাক্য",
+    "level": "C1"
+  },
+  {
+    "id": "gl15",
+    "slug": "unreal-past",
+    "title": "It's time we… / I'd rather you…",
+    "bnTitle": "অবাস্তব অতীত কাল",
+    "level": "C1"
+  },
+  {
+    "id": "gl16",
+    "slug": "subjunctive",
+    "title": "I suggest that he be…",
+    "bnTitle": "আনুষ্ঠানিক সাবজাংটিভ",
+    "level": "C1"
+  },
+  {
+    "id": "gl17",
+    "slug": "discourse-markers",
+    "title": "Furthermore, nevertheless, in contrast",
+    "bnTitle": "যুক্তির সংযোজক",
+    "level": "C1"
+  },
+  {
+    "id": "gl18",
+    "slug": "hedging-language",
+    "title": "It seems that… / tends to…",
+    "bnTitle": "দাবি নরম করা",
+    "level": "C1"
+  },
+  {
+    "id": "gl19",
+    "slug": "nominalisation",
+    "title": "The decision, the reduction",
+    "bnTitle": "বিশেষ্যকরণ",
+    "level": "C1"
+  },
+  {
+    "id": "gl20",
+    "slug": "articles-advanced",
+    "title": "The rich, a Mr Khan, the 1990s",
+    "bnTitle": "আর্টিকেলের সূক্ষ্ম নিয়ম",
+    "level": "C1"
+  },
+  {
+    "id": "gl21",
+    "slug": "ellipsis-substitution",
+    "title": "So do I / I hope so / I'd love to",
+    "bnTitle": "পুনরাবৃত্তি এড়ানো",
+    "level": "C1"
+  },
+  {
+    "id": "gl22",
+    "slug": "fronting",
+    "title": "This I cannot accept",
+    "bnTitle": "সামনে এনে জোর দেওয়া",
+    "level": "C2"
+  },
+  {
+    "id": "gl23",
+    "slug": "verb-patterns-advanced",
+    "title": "Remember doing vs remember to do",
+    "bnTitle": "অর্থ বদলানো ক্রিয়ার ধরন",
+    "level": "C2"
+  },
+  {
+    "id": "gl24",
+    "slug": "collocations",
+    "title": "Make a decision, heavy rain",
+    "bnTitle": "শব্দজোড়ের স্বাভাবিকতা",
+    "level": "C2"
+  },
+  {
+    "id": "gl25",
+    "slug": "word-formation",
+    "title": "Happy, unhappiness, happily",
+    "bnTitle": "শব্দ গঠন",
+    "level": "C2"
+  },
+  {
+    "id": "gl26",
+    "slug": "register-formality",
+    "title": "Get vs obtain, ask vs inquire",
+    "bnTitle": "আনুষ্ঠানিকতার মাত্রা",
+    "level": "C2"
+  },
+  {
+    "id": "g57",
+    "slug": "gr-exp-0-present-simple-habits",
+    "title": "Present Simple for Habits",
+    "bnTitle": "অভ্যাস বোঝাতে Present Simple",
+    "level": "A1"
+  },
+  {
+    "id": "g58",
+    "slug": "gr-exp-0-present-simple-facts",
+    "title": "Present Simple for Facts",
+    "bnTitle": "সাধারণ সত্যে Present Simple",
+    "level": "A1"
+  },
+  {
+    "id": "g59",
+    "slug": "gr-exp-0-present-continuous-now",
+    "title": "Present Continuous for Actions Now",
+    "bnTitle": "এখন চলমান কাজে Present Continuous",
+    "level": "A1"
+  },
+  {
+    "id": "g60",
+    "slug": "gr-exp-0-present-habit-versus-now",
+    "title": "Habit or Action Happening Now",
+    "bnTitle": "অভ্যাস ও এখনকার কাজের পার্থক্য",
+    "level": "A2"
+  },
+  {
+    "id": "g61",
+    "slug": "gr-exp-0-present-continuous-temporary",
+    "title": "Present Continuous for Temporary Situations",
+    "bnTitle": "অস্থায়ী অবস্থায় Present Continuous",
+    "level": "A2"
+  },
+  {
+    "id": "g62",
+    "slug": "gr-exp-0-stative-verbs-present",
+    "title": "Stative Verbs in the Present",
+    "bnTitle": "বর্তমানকালে অবস্থাসূচক Verb",
+    "level": "A2"
+  },
+  {
+    "id": "g63",
+    "slug": "gr-exp-0-past-simple-finished",
+    "title": "Past Simple for Finished Actions",
+    "bnTitle": "শেষ হওয়া কাজে Past Simple",
+    "level": "A1"
+  },
+  {
+    "id": "g64",
+    "slug": "gr-exp-0-past-simple-negatives-questions",
+    "title": "Past Simple Negatives and Questions",
+    "bnTitle": "Past Simple-এ না-বোধক বাক্য ও প্রশ্ন",
+    "level": "A2"
+  },
+  {
+    "id": "g65",
+    "slug": "gr-exp-0-past-continuous-background",
+    "title": "Past Continuous for Background Actions",
+    "bnTitle": "অতীতে চলমান পটভূমির কাজে Past Continuous",
+    "level": "A2"
+  },
+  {
+    "id": "g66",
+    "slug": "gr-exp-0-past-interrupted-action",
+    "title": "An Interrupted Past Action",
+    "bnTitle": "অতীতে চলমান কাজে বাধা",
+    "level": "A2"
+  },
+  {
+    "id": "g67",
+    "slug": "gr-exp-0-used-to-past-habits",
+    "title": "Used to for Past Habits",
+    "bnTitle": "অতীতের অভ্যাসে Used to",
+    "level": "A2"
+  },
+  {
+    "id": "g68",
+    "slug": "gr-exp-0-present-perfect-experience",
+    "title": "Present Perfect for Experience",
+    "bnTitle": "অভিজ্ঞতা বোঝাতে Present Perfect",
+    "level": "A2"
+  },
+  {
+    "id": "g69",
+    "slug": "gr-exp-0-present-perfect-result",
+    "title": "Present Perfect for a Present Result",
+    "bnTitle": "বর্তমান ফল বোঝাতে Present Perfect",
+    "level": "A2"
+  },
+  {
+    "id": "g70",
+    "slug": "gr-exp-0-present-perfect-versus-past",
+    "title": "Present Perfect or Past Simple",
+    "bnTitle": "Present Perfect ও Past Simple-এর পার্থক্য",
+    "level": "B1"
+  },
+  {
+    "id": "g71",
+    "slug": "gr-exp-0-present-perfect-since-for",
+    "title": "Present Perfect with Since and For",
+    "bnTitle": "Since ও For দিয়ে Present Perfect",
+    "level": "B1"
+  },
+  {
+    "id": "g72",
+    "slug": "gr-exp-0-present-perfect-continuous-duration",
+    "title": "Present Perfect Continuous for Duration",
+    "bnTitle": "সময়কাল বোঝাতে Present Perfect Continuous",
+    "level": "B1"
+  },
+  {
+    "id": "g73",
+    "slug": "gr-exp-0-past-perfect-sequence",
+    "title": "Past Perfect for Earlier Events",
+    "bnTitle": "অতীতের আগের ঘটনায় Past Perfect",
+    "level": "B1"
+  },
+  {
+    "id": "g74",
+    "slug": "gr-exp-0-will-instant-decisions",
+    "title": "Will for Decisions and Predictions",
+    "bnTitle": "সিদ্ধান্ত ও পূর্বানুমানে Will",
+    "level": "A2"
+  },
+  {
+    "id": "g75",
+    "slug": "gr-exp-0-going-to-plans-evidence",
+    "title": "Going to for Plans and Evidence",
+    "bnTitle": "পরিকল্পনা ও লক্ষণ দেখে অনুমানে Going to",
+    "level": "A2"
+  },
+  {
+    "id": "g76",
+    "slug": "gr-exp-0-future-continuous-progress",
+    "title": "Future Continuous for Actions in Progress",
+    "bnTitle": "ভবিষ্যতে চলমান কাজে Future Continuous",
+    "level": "B1"
+  },
+  {
+    "id": "g77",
+    "slug": "gr-exp-1-can-for-ability",
+    "title": "Can for Ability",
+    "bnTitle": "সামর্থ্য বোঝাতে Can",
+    "level": "A1"
+  },
+  {
+    "id": "g78",
+    "slug": "gr-exp-1-could-for-past-ability",
+    "title": "Could for Past Ability",
+    "bnTitle": "অতীতের সামর্থ্য বোঝাতে Could",
+    "level": "A2"
+  },
+  {
+    "id": "g79",
+    "slug": "gr-exp-1-can-for-permission",
+    "title": "Can for Permission",
+    "bnTitle": "অনুমতি চাইতে Can",
+    "level": "A1"
+  },
+  {
+    "id": "g80",
+    "slug": "gr-exp-1-could-for-polite-requests",
+    "title": "Could for Polite Requests",
+    "bnTitle": "ভদ্র অনুরোধে Could",
+    "level": "A2"
+  },
+  {
+    "id": "g81",
+    "slug": "gr-exp-1-may-for-formal-permission",
+    "title": "May for Formal Permission",
+    "bnTitle": "আনুষ্ঠানিক অনুমতিতে May",
+    "level": "A2"
+  },
+  {
+    "id": "g82",
+    "slug": "gr-exp-1-must-for-obligation",
+    "title": "Must for Obligation",
+    "bnTitle": "বাধ্যবাধকতা বোঝাতে Must",
+    "level": "A2"
+  },
+  {
+    "id": "g83",
+    "slug": "gr-exp-1-have-to-for-necessity",
+    "title": "Have To for Necessity",
+    "bnTitle": "প্রয়োজন বোঝাতে Have To",
+    "level": "A2"
+  },
+  {
+    "id": "g84",
+    "slug": "gr-exp-1-must-not-and-dont-have-to",
+    "title": "Mustn't and Don't Have To",
+    "bnTitle": "নিষেধ ও বাধ্যবাধকতার অভাব",
+    "level": "B1"
+  },
+  {
+    "id": "g85",
+    "slug": "gr-exp-1-should-for-advice",
+    "title": "Should for Advice",
+    "bnTitle": "পরামর্শ দিতে Should",
+    "level": "A2"
+  },
+  {
+    "id": "g86",
+    "slug": "gr-exp-1-might-for-possibility",
+    "title": "Might for Possibility",
+    "bnTitle": "সম্ভাবনা বোঝাতে Might",
+    "level": "A2"
+  },
+  {
+    "id": "g87",
+    "slug": "gr-exp-1-must-for-present-deduction",
+    "title": "Must for Present Deduction",
+    "bnTitle": "বর্তমান সম্পর্কে জোরালো অনুমানে Must",
+    "level": "B1"
+  },
+  {
+    "id": "g88",
+    "slug": "gr-exp-1-cant-for-present-deduction",
+    "title": "Can't for Present Deduction",
+    "bnTitle": "অসম্ভব অনুমানে Can't",
+    "level": "B1"
+  },
+  {
+    "id": "g89",
+    "slug": "gr-exp-1-may-might-could-deduction",
+    "title": "May, Might and Could for Possibility",
+    "bnTitle": "অনিশ্চিত অনুমানে May, Might ও Could",
+    "level": "B1"
+  },
+  {
+    "id": "g90",
+    "slug": "gr-exp-1-would-for-polite-offers",
+    "title": "Would for Polite Offers",
+    "bnTitle": "ভদ্র প্রস্তাবে Would",
+    "level": "A2"
+  },
+  {
+    "id": "g91",
+    "slug": "gr-exp-1-should-have-for-regret",
+    "title": "Should Have for Past Regret",
+    "bnTitle": "অতীতের আক্ষেপে Should Have",
+    "level": "B1"
+  },
+  {
+    "id": "g92",
+    "slug": "gr-exp-1-could-have-for-past-opportunity",
+    "title": "Could Have for Past Opportunity",
+    "bnTitle": "অতীতের সুযোগ বোঝাতে Could Have",
+    "level": "B1"
+  },
+  {
+    "id": "g93",
+    "slug": "gr-exp-1-must-have-for-past-deduction",
+    "title": "Must Have for Past Deduction",
+    "bnTitle": "অতীত সম্পর্কে জোরালো অনুমানে Must Have",
+    "level": "B2"
+  },
+  {
+    "id": "g94",
+    "slug": "gr-exp-1-might-have-for-past-possibility",
+    "title": "Might Have for Past Possibility",
+    "bnTitle": "অতীতের সম্ভাবনায় Might Have",
+    "level": "B2"
+  },
+  {
+    "id": "g95",
+    "slug": "gr-exp-1-cant-have-for-past-deduction",
+    "title": "Can't Have for Past Deduction",
+    "bnTitle": "অতীতে অসম্ভব ঘটনা বোঝাতে Can't Have",
+    "level": "B2"
+  },
+  {
+    "id": "g96",
+    "slug": "gr-exp-1-neednt-have-versus-didnt-need-to",
+    "title": "Needn't Have and Didn't Need To",
+    "bnTitle": "অপ্রয়োজনীয় অতীত কাজ বোঝানো",
+    "level": "B2"
+  },
+  {
+    "id": "g97",
+    "slug": "gr-exp-2-zero-conditional-facts",
+    "title": "Zero Conditional: General Facts",
+    "bnTitle": "জিরো কন্ডিশনাল: সাধারণ সত্য",
+    "level": "A2"
+  },
+  {
+    "id": "g98",
+    "slug": "gr-exp-2-zero-conditional-habits",
+    "title": "Zero Conditional: Habits",
+    "bnTitle": "জিরো কন্ডিশনাল: অভ্যাস",
+    "level": "A2"
+  },
+  {
+    "id": "g99",
+    "slug": "gr-exp-2-first-conditional-basics",
+    "title": "First Conditional: Real Possibilities",
+    "bnTitle": "ফার্স্ট কন্ডিশনাল: বাস্তব সম্ভাবনা",
+    "level": "A2"
+  },
+  {
+    "id": "g100",
+    "slug": "gr-exp-2-first-conditional-modals",
+    "title": "First Conditional with Modals",
+    "bnTitle": "মোডাল দিয়ে ফার্স্ট কন্ডিশনাল",
+    "level": "B1"
+  },
+  {
+    "id": "g101",
+    "slug": "gr-exp-2-first-conditional-commands",
+    "title": "First Conditional with Commands",
+    "bnTitle": "নির্দেশনার সঙ্গে ফার্স্ট কন্ডিশনাল",
+    "level": "B1"
+  },
+  {
+    "id": "g102",
+    "slug": "gr-exp-2-second-conditional-basics",
+    "title": "Second Conditional: Imaginary Situations",
+    "bnTitle": "সেকেন্ড কন্ডিশনাল: কাল্পনিক পরিস্থিতি",
+    "level": "B1"
+  },
+  {
+    "id": "g103",
+    "slug": "gr-exp-2-second-conditional-were",
+    "title": "Second Conditional with Were",
+    "bnTitle": "Were দিয়ে সেকেন্ড কন্ডিশনাল",
+    "level": "B1"
+  },
+  {
+    "id": "g104",
+    "slug": "gr-exp-2-second-conditional-could",
+    "title": "Second Conditional with Could and Might",
+    "bnTitle": "Could ও Might দিয়ে সেকেন্ড কন্ডিশনাল",
+    "level": "B1"
+  },
+  {
+    "id": "g105",
+    "slug": "gr-exp-2-third-conditional-basics",
+    "title": "Third Conditional: Imagining the Past",
+    "bnTitle": "থার্ড কন্ডিশনাল: অতীতের কল্পনা",
+    "level": "B1"
+  },
+  {
+    "id": "g106",
+    "slug": "gr-exp-2-third-conditional-negatives",
+    "title": "Third Conditional: Negative Forms",
+    "bnTitle": "থার্ড কন্ডিশনাল: নেতিবাচক রূপ",
+    "level": "B2"
+  },
+  {
+    "id": "g107",
+    "slug": "gr-exp-2-third-conditional-modals",
+    "title": "Third Conditional with Could and Might",
+    "bnTitle": "Could ও Might দিয়ে থার্ড কন্ডিশনাল",
+    "level": "B2"
+  },
+  {
+    "id": "g108",
+    "slug": "gr-exp-2-mixed-past-to-present",
+    "title": "Mixed Conditional: Past Cause, Present Result",
+    "bnTitle": "মিক্সড কন্ডিশনাল: অতীতের কারণ ও বর্তমান ফল",
+    "level": "B2"
+  },
+  {
+    "id": "g109",
+    "slug": "gr-exp-2-mixed-present-to-past",
+    "title": "Mixed Conditional: Present Condition, Past Result",
+    "bnTitle": "মিক্সড কন্ডিশনাল: বর্তমান শর্ত ও অতীত ফল",
+    "level": "B2"
+  },
+  {
+    "id": "g110",
+    "slug": "gr-exp-2-unless-conditions",
+    "title": "Conditions with Unless",
+    "bnTitle": "Unless দিয়ে শর্ত",
+    "level": "B1"
+  },
+  {
+    "id": "g111",
+    "slug": "gr-exp-2-provided-that",
+    "title": "Conditions with Provided That",
+    "bnTitle": "Provided That দিয়ে শর্ত",
+    "level": "B2"
+  },
+  {
+    "id": "g112",
+    "slug": "gr-exp-2-as-long-as",
+    "title": "Conditions with As Long As",
+    "bnTitle": "As Long As দিয়ে শর্ত",
+    "level": "B1"
+  },
+  {
+    "id": "g113",
+    "slug": "gr-exp-2-inverted-had",
+    "title": "Inverted Conditionals with Had",
+    "bnTitle": "Had দিয়ে ইনভার্টেড কন্ডিশনাল",
+    "level": "C1"
+  },
+  {
+    "id": "g114",
+    "slug": "gr-exp-2-inverted-were",
+    "title": "Inverted Conditionals with Were",
+    "bnTitle": "Were দিয়ে ইনভার্টেড কন্ডিশনাল",
+    "level": "C1"
+  },
+  {
+    "id": "g115",
+    "slug": "gr-exp-2-inverted-should",
+    "title": "Inverted Conditionals with Should",
+    "bnTitle": "Should দিয়ে ইনভার্টেড কন্ডিশনাল",
+    "level": "C1"
+  },
+  {
+    "id": "g116",
+    "slug": "gr-exp-2-conditional-clause-order",
+    "title": "Conditional Clause Order and Punctuation",
+    "bnTitle": "কন্ডিশনাল বাক্যের ক্রম ও যতিচিহ্ন",
+    "level": "A2"
+  },
+  {
+    "id": "g117",
+    "slug": "gr-exp-3-a-before-consonant-sounds",
+    "title": "A Before Consonant Sounds",
+    "bnTitle": "ব্যঞ্জনধ্বনির আগে A",
+    "level": "A1"
+  },
+  {
+    "id": "g118",
+    "slug": "gr-exp-3-an-before-vowel-sounds",
+    "title": "An Before Vowel Sounds",
+    "bnTitle": "স্বরধ্বনির আগে An",
+    "level": "A1"
+  },
+  {
+    "id": "g119",
+    "slug": "gr-exp-3-articles-with-jobs",
+    "title": "Articles With Jobs",
+    "bnTitle": "পেশার সঙ্গে Article",
+    "level": "A1"
+  },
+  {
+    "id": "g120",
+    "slug": "gr-exp-3-first-and-second-mention",
+    "title": "First and Second Mention",
+    "bnTitle": "প্রথম ও পরবর্তী উল্লেখে Article",
+    "level": "A2"
+  },
+  {
+    "id": "g121",
+    "slug": "gr-exp-3-the-for-shared-context",
+    "title": "The for Shared Context",
+    "bnTitle": "পরিচিত প্রসঙ্গে The",
+    "level": "A2"
+  },
+  {
+    "id": "g122",
+    "slug": "gr-exp-3-zero-article-general-plurals",
+    "title": "General Plural Nouns",
+    "bnTitle": "সাধারণ অর্থে বহুবচন বিশেষ্য",
+    "level": "A2"
+  },
+  {
+    "id": "g123",
+    "slug": "gr-exp-3-zero-article-uncountable-nouns",
+    "title": "General Uncountable Nouns",
+    "bnTitle": "সাধারণ অর্থে অগণনযোগ্য বিশেষ্য",
+    "level": "A2"
+  },
+  {
+    "id": "g124",
+    "slug": "gr-exp-3-some-and-any",
+    "title": "Some and Any",
+    "bnTitle": "Some ও Any-এর ব্যবহার",
+    "level": "A2"
+  },
+  {
+    "id": "g125",
+    "slug": "gr-exp-3-much-and-many",
+    "title": "Much and Many",
+    "bnTitle": "Much ও Many",
+    "level": "A2"
+  },
+  {
+    "id": "g126",
+    "slug": "gr-exp-3-few-and-a-few",
+    "title": "Few and A Few",
+    "bnTitle": "Few ও A Few-এর পার্থক্য",
+    "level": "B1"
+  },
+  {
+    "id": "g127",
+    "slug": "gr-exp-3-little-and-a-little",
+    "title": "Little and A Little",
+    "bnTitle": "Little ও A Little-এর পার্থক্য",
+    "level": "B1"
+  },
+  {
+    "id": "g128",
+    "slug": "gr-exp-3-counting-uncountable-nouns",
+    "title": "Counting Uncountable Nouns",
+    "bnTitle": "অগণনযোগ্য বিশেষ্য গণনা",
+    "level": "A2"
+  },
+  {
+    "id": "g129",
+    "slug": "gr-exp-3-countable-uncountable-meaning",
+    "title": "Nouns With Two Uses",
+    "bnTitle": "একই বিশেষ্যের গণনাযোগ্য ও অগণনযোগ্য ব্যবহার",
+    "level": "B1"
+  },
+  {
+    "id": "g130",
+    "slug": "gr-exp-3-each-and-every",
+    "title": "Each and Every",
+    "bnTitle": "Each ও Every",
+    "level": "B1"
+  },
+  {
+    "id": "g131",
+    "slug": "gr-exp-3-both-either-neither",
+    "title": "Both, Either and Neither",
+    "bnTitle": "Both, Either ও Neither",
+    "level": "B1"
+  },
+  {
+    "id": "g132",
+    "slug": "gr-exp-3-this-that-these-those",
+    "title": "This, That, These and Those",
+    "bnTitle": "This, That, These ও Those",
+    "level": "A1"
+  },
+  {
+    "id": "g133",
+    "slug": "gr-exp-3-enough-before-nouns",
+    "title": "Enough Before Nouns",
+    "bnTitle": "বিশেষ্যের আগে Enough",
+    "level": "A2"
+  },
+  {
+    "id": "g134",
+    "slug": "gr-exp-3-all-most-and-of",
+    "title": "All, Most and Of",
+    "bnTitle": "All, Most ও Of",
+    "level": "B1"
+  },
+  {
+    "id": "g135",
+    "slug": "gr-exp-3-articles-with-place-names",
+    "title": "Articles With Place Names",
+    "bnTitle": "স্থাননামের সঙ্গে Article",
+    "level": "B1"
+  },
+  {
+    "id": "g136",
+    "slug": "gr-exp-3-quantifiers-with-of",
+    "title": "Quantifiers With Of",
+    "bnTitle": "Quantifier-এর সঙ্গে Of",
+    "level": "B2"
+  },
+  {
+    "id": "g137",
+    "slug": "gr-exp-4-at-specific-times",
+    "title": "At for Specific Times",
+    "bnTitle": "নির্দিষ্ট সময়ে At",
+    "level": "A1"
+  },
+  {
+    "id": "g138",
+    "slug": "gr-exp-4-on-days-and-dates",
+    "title": "On for Days and Dates",
+    "bnTitle": "দিন ও তারিখে On",
+    "level": "A1"
+  },
+  {
+    "id": "g139",
+    "slug": "gr-exp-4-in-months-and-years",
+    "title": "In for Months and Years",
+    "bnTitle": "মাস ও বছরের আগে In",
+    "level": "A1"
+  },
+  {
+    "id": "g140",
+    "slug": "gr-exp-4-since-and-for",
+    "title": "Since and For",
+    "bnTitle": "Since ও For দিয়ে সময়কাল",
+    "level": "A2"
+  },
+  {
+    "id": "g141",
+    "slug": "gr-exp-4-by-and-until",
+    "title": "By and Until",
+    "bnTitle": "সময় বোঝাতে By ও Until",
+    "level": "B1"
+  },
+  {
+    "id": "g142",
+    "slug": "gr-exp-4-during-and-for",
+    "title": "During and For",
+    "bnTitle": "During ও For-এর পার্থক্য",
+    "level": "B1"
+  },
+  {
+    "id": "g143",
+    "slug": "gr-exp-4-before-and-after",
+    "title": "Before and After",
+    "bnTitle": "Before ও After দিয়ে সময়",
+    "level": "A1"
+  },
+  {
+    "id": "g144",
+    "slug": "gr-exp-4-in-on-at-place",
+    "title": "In, On, and At for Place",
+    "bnTitle": "স্থান বোঝাতে In, On ও At",
+    "level": "A1"
+  },
+  {
+    "id": "g145",
+    "slug": "gr-exp-4-between-and-among",
+    "title": "Between and Among",
+    "bnTitle": "Between ও Among",
+    "level": "A2"
+  },
+  {
+    "id": "g146",
+    "slug": "gr-exp-4-above-over-below-under",
+    "title": "Above, Over, Below, and Under",
+    "bnTitle": "উপরে ও নিচে: Above, Over, Below, Under",
+    "level": "A2"
+  },
+  {
+    "id": "g147",
+    "slug": "gr-exp-4-next-to-and-opposite",
+    "title": "Next to and Opposite",
+    "bnTitle": "Next to ও Opposite দিয়ে অবস্থান",
+    "level": "A2"
+  },
+  {
+    "id": "g148",
+    "slug": "gr-exp-4-to-and-into",
+    "title": "To and Into",
+    "bnTitle": "গতির ক্ষেত্রে To ও Into",
+    "level": "A2"
+  },
+  {
+    "id": "g149",
+    "slug": "gr-exp-4-out-of-and-off",
+    "title": "Out of and Off",
+    "bnTitle": "বাইরে ও পৃষ্ঠ থেকে দূরে: Out of ও Off",
+    "level": "A2"
+  },
+  {
+    "id": "g150",
+    "slug": "gr-exp-4-across-and-through",
+    "title": "Across and Through",
+    "bnTitle": "Across ও Through দিয়ে চলাচল",
+    "level": "A2"
+  },
+  {
+    "id": "g151",
+    "slug": "gr-exp-4-towards-and-along",
+    "title": "Towards and Along",
+    "bnTitle": "Towards ও Along দিয়ে দিক",
+    "level": "B1"
+  },
+  {
+    "id": "g152",
+    "slug": "gr-exp-4-listen-to-and-talk-to",
+    "title": "Listen to and Talk to",
+    "bnTitle": "Listen to ও Talk to",
+    "level": "A1"
+  },
+  {
+    "id": "g153",
+    "slug": "gr-exp-4-depend-on-and-belong-to",
+    "title": "Depend on and Belong to",
+    "bnTitle": "Depend on ও Belong to",
+    "level": "A2"
+  },
+  {
+    "id": "g154",
+    "slug": "gr-exp-4-interested-in-and-good-at",
+    "title": "Interested in and Good at",
+    "bnTitle": "Interested in ও Good at",
+    "level": "A2"
+  },
+  {
+    "id": "g155",
+    "slug": "gr-exp-4-afraid-of-and-proud-of",
+    "title": "Afraid of and Proud of",
+    "bnTitle": "Afraid of ও Proud of",
+    "level": "A2"
+  },
+  {
+    "id": "g156",
+    "slug": "gr-exp-4-responsible-for-and-familiar-with",
+    "title": "Responsible for and Familiar with",
+    "bnTitle": "Responsible for ও Familiar with",
+    "level": "B1"
+  },
+  {
+    "id": "g157",
+    "slug": "gr-exp-5-defining-relative-clauses",
+    "title": "Defining Relative Clauses",
+    "bnTitle": "নির্দিষ্টকারী রিলেটিভ ক্লজ",
+    "level": "B2"
+  },
+  {
+    "id": "g158",
+    "slug": "gr-exp-5-non-defining-relative-clauses",
+    "title": "Non-defining Relative Clauses",
+    "bnTitle": "অতিরিক্ত তথ্যবাহী রিলেটিভ ক্লজ",
+    "level": "B2"
+  },
+  {
+    "id": "g159",
+    "slug": "gr-exp-5-subject-object-relative-pronouns",
+    "title": "Subject and Object Relative Pronouns",
+    "bnTitle": "কর্তা ও কর্ম হিসেবে রিলেটিভ প্রোনাউন",
+    "level": "B2"
+  },
+  {
+    "id": "g160",
+    "slug": "gr-exp-5-whose-for-possession",
+    "title": "Whose for Possession",
+    "bnTitle": "অধিকার বা সম্পর্ক বোঝাতে Whose",
+    "level": "B2"
+  },
+  {
+    "id": "g161",
+    "slug": "gr-exp-5-relative-adverbs",
+    "title": "Where, When and Why",
+    "bnTitle": "Where, When ও Why দিয়ে রিলেটিভ ক্লজ",
+    "level": "B2"
+  },
+  {
+    "id": "g162",
+    "slug": "gr-exp-5-prepositions-relative-clauses",
+    "title": "Prepositions in Relative Clauses",
+    "bnTitle": "রিলেটিভ ক্লজে Preposition",
+    "level": "C1"
+  },
+  {
+    "id": "g163",
+    "slug": "gr-exp-5-whole-clause-which",
+    "title": "Which Referring to a Whole Clause",
+    "bnTitle": "পুরো বক্তব্য বোঝাতে Which",
+    "level": "C1"
+  },
+  {
+    "id": "g164",
+    "slug": "gr-exp-5-quantifiers-relative-clauses",
+    "title": "Quantifiers in Relative Clauses",
+    "bnTitle": "রিলেটিভ ক্লজে পরিমাণবাচক শব্দ",
+    "level": "C1"
+  },
+  {
+    "id": "g165",
+    "slug": "gr-exp-5-present-participle-reduction",
+    "title": "Reducing Clauses with Present Participles",
+    "bnTitle": "Present Participle দিয়ে ক্লজ সংক্ষেপ",
+    "level": "C1"
+  },
+  {
+    "id": "g166",
+    "slug": "gr-exp-5-past-participle-reduction",
+    "title": "Reducing Passive Relative Clauses",
+    "bnTitle": "Passive Relative Clause সংক্ষেপ",
+    "level": "C1"
+  },
+  {
+    "id": "g167",
+    "slug": "gr-exp-5-participle-clauses-time",
+    "title": "Participle Clauses for Time",
+    "bnTitle": "সময় বোঝাতে Participle Clause",
+    "level": "C1"
+  },
+  {
+    "id": "g168",
+    "slug": "gr-exp-5-participle-clauses-reason",
+    "title": "Participle Clauses for Reasons",
+    "bnTitle": "কারণ বোঝাতে Participle Clause",
+    "level": "C1"
+  },
+  {
+    "id": "g169",
+    "slug": "gr-exp-5-avoiding-dangling-modifiers",
+    "title": "Avoiding Dangling Participles",
+    "bnTitle": "Dangling Participle এড়ানো",
+    "level": "C1"
+  },
+  {
+    "id": "g170",
+    "slug": "gr-exp-5-perfect-passive-participles",
+    "title": "Perfect Passive Participle Clauses",
+    "bnTitle": "Perfect Passive Participle Clause",
+    "level": "C1"
+  },
+  {
+    "id": "g171",
+    "slug": "gr-exp-5-reduced-adverbial-clauses",
+    "title": "Reducing Adverbial Clauses",
+    "bnTitle": "Adverbial Clause সংক্ষেপ",
+    "level": "C1"
+  },
+  {
+    "id": "g172",
+    "slug": "gr-exp-5-reduced-conditionals",
+    "title": "Reduced Conditional Clauses",
+    "bnTitle": "সংক্ষিপ্ত Conditional Clause",
+    "level": "C1"
+  },
+  {
+    "id": "g173",
+    "slug": "gr-exp-5-reduced-concession-clauses",
+    "title": "Reduced Clauses of Concession",
+    "bnTitle": "বিপরীত ভাবের ক্লজ সংক্ষেপ",
+    "level": "C1"
+  },
+  {
+    "id": "g174",
+    "slug": "gr-exp-5-appositive-reduction",
+    "title": "Appositives for Sentence Reduction",
+    "bnTitle": "Appositive দিয়ে বাক্য সংক্ষেপ",
+    "level": "C1"
+  },
+  {
+    "id": "g175",
+    "slug": "gr-exp-5-infinitive-relative-reduction",
+    "title": "Infinitives After Ordinals and Superlatives",
+    "bnTitle": "ক্রমবাচক ও Superlative-এর পরে Infinitive",
+    "level": "C1"
+  },
+  {
+    "id": "g176",
+    "slug": "gr-exp-5-choosing-safe-reductions",
+    "title": "Choosing Clear Sentence Reductions",
+    "bnTitle": "স্পষ্ট বাক্য সংক্ষেপ নির্বাচন",
+    "level": "C1"
+  },
+  {
+    "id": "g177",
+    "slug": "gr-exp-6-present-simple-passive",
+    "title": "Present Simple Passive",
+    "bnTitle": "সাধারণ বর্তমান কালের প্যাসিভ",
+    "level": "A2"
+  },
+  {
+    "id": "g178",
+    "slug": "gr-exp-6-past-simple-passive",
+    "title": "Past Simple Passive",
+    "bnTitle": "সাধারণ অতীত কালের প্যাসিভ",
+    "level": "A2"
+  },
+  {
+    "id": "g179",
+    "slug": "gr-exp-6-future-passive",
+    "title": "Future Passive with Will",
+    "bnTitle": "Will দিয়ে ভবিষ্যৎ প্যাসিভ",
+    "level": "A2"
+  },
+  {
+    "id": "g180",
+    "slug": "gr-exp-6-present-continuous-passive",
+    "title": "Present Continuous Passive",
+    "bnTitle": "ঘটমান বর্তমান কালের প্যাসিভ",
+    "level": "B1"
+  },
+  {
+    "id": "g181",
+    "slug": "gr-exp-6-past-continuous-passive",
+    "title": "Past Continuous Passive",
+    "bnTitle": "ঘটমান অতীত কালের প্যাসিভ",
+    "level": "B1"
+  },
+  {
+    "id": "g182",
+    "slug": "gr-exp-6-present-perfect-passive",
+    "title": "Present Perfect Passive",
+    "bnTitle": "পুরাঘটিত বর্তমান কালের প্যাসিভ",
+    "level": "B1"
+  },
+  {
+    "id": "g183",
+    "slug": "gr-exp-6-past-perfect-passive",
+    "title": "Past Perfect Passive",
+    "bnTitle": "পুরাঘটিত অতীত কালের প্যাসিভ",
+    "level": "B1"
+  },
+  {
+    "id": "g184",
+    "slug": "gr-exp-6-modal-passive",
+    "title": "Passive with Modal Verbs",
+    "bnTitle": "মোডাল ক্রিয়ার সঙ্গে প্যাসিভ",
+    "level": "B1"
+  },
+  {
+    "id": "g185",
+    "slug": "gr-exp-6-passive-questions",
+    "title": "Questions in the Passive",
+    "bnTitle": "প্যাসিভে প্রশ্ন গঠন",
+    "level": "B1"
+  },
+  {
+    "id": "g186",
+    "slug": "gr-exp-6-passive-with-by",
+    "title": "Using By in Passive Sentences",
+    "bnTitle": "প্যাসিভ বাক্যে By-এর ব্যবহার",
+    "level": "B1"
+  },
+  {
+    "id": "g187",
+    "slug": "gr-exp-6-passive-two-objects",
+    "title": "Passive with Two Objects",
+    "bnTitle": "দুটি অবজেক্টের প্যাসিভ",
+    "level": "B1"
+  },
+  {
+    "id": "g188",
+    "slug": "gr-exp-6-passive-prepositions",
+    "title": "Passive with Prepositional Verbs",
+    "bnTitle": "প্রিপোজিশনযুক্ত ক্রিয়ার প্যাসিভ",
+    "level": "B2"
+  },
+  {
+    "id": "g189",
+    "slug": "gr-exp-6-have-something-done",
+    "title": "Have Something Done",
+    "bnTitle": "Have দিয়ে কাজ করিয়ে নেওয়া",
+    "level": "B1"
+  },
+  {
+    "id": "g190",
+    "slug": "gr-exp-6-get-something-done",
+    "title": "Get Something Done",
+    "bnTitle": "Get দিয়ে কাজ করিয়ে নেওয়া",
+    "level": "B1"
+  },
+  {
+    "id": "g191",
+    "slug": "gr-exp-6-causative-have-get-person",
+    "title": "Have or Get a Person to Act",
+    "bnTitle": "Have ও Get দিয়ে কাউকে কাজ করানো",
+    "level": "B2"
+  },
+  {
+    "id": "g192",
+    "slug": "gr-exp-6-causative-unpleasant-events",
+    "title": "Have Something Happen to You",
+    "bnTitle": "অপ্রত্যাশিত ঘটনার ক্ষেত্রে Have",
+    "level": "B2"
+  },
+  {
+    "id": "g193",
+    "slug": "gr-exp-6-it-is-said-that",
+    "title": "It Is Said That",
+    "bnTitle": "It Is Said That দিয়ে জনশ্রুতি",
+    "level": "B2"
+  },
+  {
+    "id": "g194",
+    "slug": "gr-exp-6-subject-reported-to",
+    "title": "Subject + Reporting Verb + To-Infinitive",
+    "bnTitle": "কর্তার পরে রিপোর্টিং প্যাসিভ ও To-Infinitive",
+    "level": "B2"
+  },
+  {
+    "id": "g195",
+    "slug": "gr-exp-6-reported-perfect-infinitive",
+    "title": "Reporting Earlier Events",
+    "bnTitle": "আগের ঘটনা রিপোর্ট করা",
+    "level": "C1"
+  },
+  {
+    "id": "g196",
+    "slug": "gr-exp-6-impersonal-reporting-past",
+    "title": "Past Impersonal Reporting",
+    "bnTitle": "অতীতে নৈর্ব্যক্তিক রিপোর্টিং",
+    "level": "C1"
+  },
+  {
+    "id": "g197",
+    "slug": "gr-exp-7-negative-adverbial-inversion",
+    "title": "Inversion after negative adverbials",
+    "bnTitle": "নেতিবাচক ক্রিয়াবিশেষণের পর ইনভার্শন",
+    "level": "C1"
+  },
+  {
+    "id": "g198",
+    "slug": "gr-exp-7-only-after-inversion",
+    "title": "Inversion after only clauses",
+    "bnTitle": "Only-যুক্ত clause-এর পর ইনভার্শন",
+    "level": "C1"
+  },
+  {
+    "id": "g199",
+    "slug": "gr-exp-7-hardly-when-inversion",
+    "title": "Hardly and scarcely with when",
+    "bnTitle": "Hardly ও scarcely-এর সঙ্গে when",
+    "level": "C1"
+  },
+  {
+    "id": "g200",
+    "slug": "gr-exp-7-no-sooner-than",
+    "title": "No sooner with than",
+    "bnTitle": "No sooner-এর সঙ্গে than",
+    "level": "C1"
+  },
+  {
+    "id": "g201",
+    "slug": "gr-exp-7-conditional-inversion",
+    "title": "Conditional inversion without if",
+    "bnTitle": "If ছাড়া শর্তবাচক ইনভার্শন",
+    "level": "C2"
+  },
+  {
+    "id": "g202",
+    "slug": "gr-exp-7-locative-inversion",
+    "title": "Locative inversion",
+    "bnTitle": "স্থানবাচক ইনভার্শন",
+    "level": "C2"
+  },
+  {
+    "id": "g203",
+    "slug": "gr-exp-7-so-such-inversion",
+    "title": "Inversion with so and such",
+    "bnTitle": "So ও such দিয়ে ইনভার্শন",
+    "level": "C2"
+  },
+  {
+    "id": "g204",
+    "slug": "gr-exp-7-it-cleft-subject",
+    "title": "It-clefts for subjects",
+    "bnTitle": "Subject-এ জোর দিতে it-cleft",
+    "level": "C1"
+  },
+  {
+    "id": "g205",
+    "slug": "gr-exp-7-it-cleft-object",
+    "title": "It-clefts for objects",
+    "bnTitle": "Object-এ জোর দিতে it-cleft",
+    "level": "C1"
+  },
+  {
+    "id": "g206",
+    "slug": "gr-exp-7-it-cleft-time-place",
+    "title": "It-clefts for time and place",
+    "bnTitle": "সময় ও স্থানে জোর দিতে it-cleft",
+    "level": "C1"
+  },
+  {
+    "id": "g207",
+    "slug": "gr-exp-7-wh-cleft",
+    "title": "Wh-clefts with what",
+    "bnTitle": "What দিয়ে wh-cleft",
+    "level": "C1"
+  },
+  {
+    "id": "g208",
+    "slug": "gr-exp-7-reversed-wh-cleft",
+    "title": "Reversed wh-clefts",
+    "bnTitle": "উল্টো ক্রমে wh-cleft",
+    "level": "C2"
+  },
+  {
+    "id": "g209",
+    "slug": "gr-exp-7-all-cleft",
+    "title": "Clefts with all",
+    "bnTitle": "All দিয়ে cleft বাক্য",
+    "level": "C1"
+  },
+  {
+    "id": "g210",
+    "slug": "gr-exp-7-object-fronting",
+    "title": "Fronting an object",
+    "bnTitle": "Object বাক্যের শুরুতে আনা",
+    "level": "C1"
+  },
+  {
+    "id": "g211",
+    "slug": "gr-exp-7-adjective-fronting",
+    "title": "Fronting adjectives",
+    "bnTitle": "Adjective বাক্যের শুরুতে আনা",
+    "level": "C2"
+  },
+  {
+    "id": "g212",
+    "slug": "gr-exp-7-verb-phrase-ellipsis",
+    "title": "Verb phrase ellipsis",
+    "bnTitle": "Verb phrase বাদ দেওয়া",
+    "level": "C1"
+  },
+  {
+    "id": "g213",
+    "slug": "gr-exp-7-noun-phrase-ellipsis",
+    "title": "Noun phrase ellipsis",
+    "bnTitle": "Noun phrase-এ noun বাদ দেওয়া",
+    "level": "C1"
+  },
+  {
+    "id": "g214",
+    "slug": "gr-exp-7-one-ones-substitution",
+    "title": "Substitution with one and ones",
+    "bnTitle": "One ও ones দিয়ে noun-এর বিকল্প",
+    "level": "C1"
+  },
+  {
+    "id": "g215",
+    "slug": "gr-exp-7-do-so-substitution",
+    "title": "Substitution with do so",
+    "bnTitle": "Do so দিয়ে কাজের বিকল্প",
+    "level": "C2"
+  },
+  {
+    "id": "g216",
+    "slug": "gr-exp-7-so-not-clause-substitution",
+    "title": "Substitution with so and not",
+    "bnTitle": "So ও not দিয়ে clause-এর বিকল্প",
+    "level": "C1"
+  },
+  {
+    "id": "g217",
+    "slug": "gr-exp-8-wish-present",
+    "title": "Wish for a Different Present",
+    "bnTitle": "বর্তমান পরিস্থিতি ভিন্ন হলে ভালো হতো",
+    "level": "B1"
+  },
+  {
+    "id": "g218",
+    "slug": "gr-exp-8-wish-were",
+    "title": "Wish with Were",
+    "bnTitle": "Wish-এর সঙ্গে were",
+    "level": "B1"
+  },
+  {
+    "id": "g219",
+    "slug": "gr-exp-8-wish-past-regret",
+    "title": "Wish for a Different Past",
+    "bnTitle": "অতীত নিয়ে আক্ষেপে wish",
+    "level": "B2"
+  },
+  {
+    "id": "g220",
+    "slug": "gr-exp-8-wish-would-change",
+    "title": "Wish Someone Would Change",
+    "bnTitle": "পরিবর্তনের ইচ্ছায় wish would",
+    "level": "B2"
+  },
+  {
+    "id": "g221",
+    "slug": "gr-exp-8-wish-could-ability",
+    "title": "Wish with Could",
+    "bnTitle": "সামর্থ্য বা সুযোগ বোঝাতে wish could",
+    "level": "B1"
+  },
+  {
+    "id": "g222",
+    "slug": "gr-exp-8-if-only-present",
+    "title": "If Only for Present Wishes",
+    "bnTitle": "বর্তমানের ইচ্ছায় if only",
+    "level": "B1"
+  },
+  {
+    "id": "g223",
+    "slug": "gr-exp-8-if-only-past",
+    "title": "If Only for Past Regrets",
+    "bnTitle": "অতীতের আক্ষেপে if only",
+    "level": "B2"
+  },
+  {
+    "id": "g224",
+    "slug": "gr-exp-8-would-rather-choice",
+    "title": "Would Rather for Preferences",
+    "bnTitle": "পছন্দ বোঝাতে would rather",
+    "level": "B1"
+  },
+  {
+    "id": "g225",
+    "slug": "gr-exp-8-would-rather-another-person",
+    "title": "Would Rather Someone Did Something",
+    "bnTitle": "অন্যের কাজ নিয়ে পছন্দে would rather",
+    "level": "B2"
+  },
+  {
+    "id": "g226",
+    "slug": "gr-exp-8-would-rather-past",
+    "title": "Would Rather About the Past",
+    "bnTitle": "অতীত নিয়ে would rather",
+    "level": "B2"
+  },
+  {
+    "id": "g227",
+    "slug": "gr-exp-8-high-time",
+    "title": "It Is High Time",
+    "bnTitle": "দেরি হয়ে যাচ্ছে বোঝাতে it is high time",
+    "level": "B2"
+  },
+  {
+    "id": "g228",
+    "slug": "gr-exp-8-subjunctive-demand",
+    "title": "Subjunctive After Demands",
+    "bnTitle": "দাবির পরে subjunctive",
+    "level": "B2"
+  },
+  {
+    "id": "g229",
+    "slug": "gr-exp-8-subjunctive-suggestion",
+    "title": "Subjunctive After Suggestions",
+    "bnTitle": "পরামর্শের পরে subjunctive",
+    "level": "B2"
+  },
+  {
+    "id": "g230",
+    "slug": "gr-exp-8-subjunctive-essential",
+    "title": "Subjunctive After Essential",
+    "bnTitle": "Essential-এর পরে subjunctive",
+    "level": "B2"
+  },
+  {
+    "id": "g231",
+    "slug": "gr-exp-8-second-conditional",
+    "title": "Hypothetical Present with If",
+    "bnTitle": "If দিয়ে বর্তমানের কল্পিত পরিস্থিতি",
+    "level": "B1"
+  },
+  {
+    "id": "g232",
+    "slug": "gr-exp-8-third-conditional",
+    "title": "Hypothetical Past with If",
+    "bnTitle": "If দিয়ে অতীতের কল্পিত পরিস্থিতি",
+    "level": "B2"
+  },
+  {
+    "id": "g233",
+    "slug": "gr-exp-8-mixed-conditional",
+    "title": "Past Condition, Present Result",
+    "bnTitle": "অতীতের শর্ত ও বর্তমানের ফল",
+    "level": "B2"
+  },
+  {
+    "id": "g234",
+    "slug": "gr-exp-8-as-if-unreal",
+    "title": "As If for Unreal Comparisons",
+    "bnTitle": "অবাস্তব তুলনায় as if",
+    "level": "B2"
+  },
+  {
+    "id": "g235",
+    "slug": "gr-exp-8-without-but-for",
+    "title": "Without and But For",
+    "bnTitle": "Without ও but for দিয়ে কল্পিত শর্ত",
+    "level": "C1"
+  },
+  {
+    "id": "g236",
+    "slug": "gr-exp-8-inverted-conditionals",
+    "title": "Formal Inverted Conditionals",
+    "bnTitle": "আনুষ্ঠানিক inverted conditional",
+    "level": "C1"
+  },
+  {
+    "id": "g237",
+    "slug": "gr-exp-9-adding-information",
+    "title": "Adding Information with Also",
+    "bnTitle": "Also দিয়ে তথ্য যোগ করা",
+    "level": "A2"
+  },
+  {
+    "id": "g238",
+    "slug": "gr-exp-9-contrasting-with-but",
+    "title": "Showing Contrast with But",
+    "bnTitle": "But দিয়ে বৈপরীত্য দেখানো",
+    "level": "A2"
+  },
+  {
+    "id": "g239",
+    "slug": "gr-exp-9-sequencing-first-next-finally",
+    "title": "Ordering Ideas",
+    "bnTitle": "ধারাবাহিকভাবে ধারণা সাজানো",
+    "level": "A2"
+  },
+  {
+    "id": "g240",
+    "slug": "gr-exp-9-reason-and-result",
+    "title": "Reason and Result",
+    "bnTitle": "কারণ ও ফলাফল",
+    "level": "B1"
+  },
+  {
+    "id": "g241",
+    "slug": "gr-exp-9-however-for-contrast",
+    "title": "Using However",
+    "bnTitle": "However দিয়ে বৈপরীত্য",
+    "level": "B1"
+  },
+  {
+    "id": "g242",
+    "slug": "gr-exp-9-giving-examples",
+    "title": "Introducing Examples",
+    "bnTitle": "উদাহরণ উপস্থাপন",
+    "level": "B1"
+  },
+  {
+    "id": "g243",
+    "slug": "gr-exp-9-pronoun-reference",
+    "title": "Clear Pronoun Reference",
+    "bnTitle": "সর্বনামের স্পষ্ট নির্দেশ",
+    "level": "B1"
+  },
+  {
+    "id": "g244",
+    "slug": "gr-exp-9-substitution-with-one",
+    "title": "Avoiding Repetition with One",
+    "bnTitle": "One দিয়ে পুনরাবৃত্তি এড়ানো",
+    "level": "B1"
+  },
+  {
+    "id": "g245",
+    "slug": "gr-exp-9-hedging-with-may-and-might",
+    "title": "Hedging with May and Might",
+    "bnTitle": "May ও Might দিয়ে সম্ভাবনা প্রকাশ",
+    "level": "B1"
+  },
+  {
+    "id": "g246",
+    "slug": "gr-exp-9-hedging-with-seem",
+    "title": "Careful Claims with Seem",
+    "bnTitle": "Seem দিয়ে সতর্ক বক্তব্য",
+    "level": "B2"
+  },
+  {
+    "id": "g247",
+    "slug": "gr-exp-9-qualifying-generalizations",
+    "title": "Qualifying Generalizations",
+    "bnTitle": "সাধারণ বক্তব্য সীমিত করা",
+    "level": "B2"
+  },
+  {
+    "id": "g248",
+    "slug": "gr-exp-9-parallel-lists",
+    "title": "Parallel Structure in Lists",
+    "bnTitle": "তালিকায় সমান্তরাল গঠন",
+    "level": "B1"
+  },
+  {
+    "id": "g249",
+    "slug": "gr-exp-9-parallel-paired-conjunctions",
+    "title": "Parallel Paired Conjunctions",
+    "bnTitle": "জোড়া সংযোজকে সমান্তরাল গঠন",
+    "level": "B2"
+  },
+  {
+    "id": "g250",
+    "slug": "gr-exp-9-comma-after-introductions",
+    "title": "Commas after Introductions",
+    "bnTitle": "প্রারম্ভিক অংশের পরে কমা",
+    "level": "B1"
+  },
+  {
+    "id": "g251",
+    "slug": "gr-exp-9-semicolons-between-clauses",
+    "title": "Semicolons between Clauses",
+    "bnTitle": "Clause-এর মাঝে সেমিকোলন",
+    "level": "B2"
+  },
+  {
+    "id": "g252",
+    "slug": "gr-exp-9-colons-before-lists",
+    "title": "Colons before Lists",
+    "bnTitle": "তালিকার আগে কোলন",
+    "level": "B2"
+  },
+  {
+    "id": "g253",
+    "slug": "gr-exp-9-defining-relative-clauses",
+    "title": "Defining Relative Clauses",
+    "bnTitle": "পরিচয় নির্ধারণকারী Relative Clause",
+    "level": "B2"
+  },
+  {
+    "id": "g254",
+    "slug": "gr-exp-9-formal-subject-verb-agreement",
+    "title": "Agreement with Complex Subjects",
+    "bnTitle": "জটিল Subject-এর সঙ্গে Verb-এর মিল",
+    "level": "B2"
+  },
+  {
+    "id": "g255",
+    "slug": "gr-exp-9-formal-passive-voice",
+    "title": "Passive Voice in Academic Writing",
+    "bnTitle": "একাডেমিক লেখায় Passive Voice",
+    "level": "B2"
+  },
+  {
+    "id": "g256",
+    "slug": "gr-exp-9-nominalization-in-academic-writing",
+    "title": "Nominalization in Academic Writing",
+    "bnTitle": "একাডেমিক লেখায় Nominalization",
+    "level": "C1"
+  }
 ]
