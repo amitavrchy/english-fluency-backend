@@ -7,6 +7,7 @@ import { AppModule } from './app.module.js';
 import { AllExceptionsFilter } from './common/filters/all-exceptions.filter.js';
 import { ResponseEnvelopeInterceptor } from './common/interceptors/response-envelope.interceptor.js';
 import { createValidationPipe } from './common/pipes/validation.pipe.js';
+import { GATING_HEADERS } from './common/utils/content-gating.js';
 import { appConfig, type AppConfig } from './config/index.js';
 import { setupSwagger } from './swagger.js';
 
@@ -23,7 +24,7 @@ async function bootstrap(): Promise<void> {
     origin: config.corsOrigins,
     credentials: true,
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
-    exposedHeaders: ['x-request-id', 'retry-after'],
+    exposedHeaders: ['x-request-id', 'retry-after', ...Object.values(GATING_HEADERS)],
     maxAge: 600,
   });
   app.useBodyParser('json', { limit: config.bodySizeLimit });

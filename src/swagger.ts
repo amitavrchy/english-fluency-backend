@@ -19,6 +19,10 @@ export function setupSwagger(app: INestApplication, config: AppConfig): void {
     .addTag('speaking', 'Shadowing sentences, fluency drills and timed speaking prompts')
     .addTag('grammar', 'Grammar topics and rule-based exercise checking')
     .addTag('review', 'Spaced-repetition scheduling')
+    .addTag('auth', 'Email + password sign-up/sign-in (Bearer access tokens)')
+    .addTag('billing', 'Free vs Pro plans and manual bKash payments')
+    .addTag('life', 'Learning content for the web app (first 30% free, the rest Pro)')
+    .addTag('admin', 'Admin panel: content, payments, users and settings')
     .build();
 
   const docsPath = `${config.apiPrefix}/docs`;

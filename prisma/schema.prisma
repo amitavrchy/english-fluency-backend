@@ -132,6 +132,19 @@ enum ContentType {
   PLACEMENT
 }
 
+/// FREE = first 30% of every collection; PRO = everything (paid monthly via bKash).
+enum MembershipTier {
+  FREE
+  PRO
+}
+
+/// Manual bKash payment verification by an admin.
+enum PaymentStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
 enum ImportStatus {
   PENDING
   RUNNING
@@ -156,7 +169,13 @@ model User {
   createdAt    DateTime @default(now()) @map("created_at")
   updatedAt    DateTime @updatedAt @map("updated_at")
 
-  profile        LearnerProfile?
+  membershipTier      MembershipTier @default(FREE) @map("membership_tier")
+  /// PRO is active only while this is in the future (ADMIN always has full access).
+  membershipExpiresAt DateTime?      @map("membership_expires_at")
+
+  profile          LearnerProfile?
+  paymentRequests  PaymentRequest[] @relation("UserPayments")
+  reviewedPayments PaymentRequest[] @relation("ReviewedPayments")
   sessions       UserSession[]
   wordStates     UserWordState[]
   reviewLogs     ReviewLog[]
@@ -598,4 +617,45 @@ model ContentItem {
   @@unique([type, slug])
   @@index([type, status, level, position])
   @@map("content_items")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Billing (manual bKash verification) and admin-editable settings
+// ─────────────────────────────────────────────────────────────────────────────
+
+/// A learner's "I paid via bKash, here is the TrxID" claim, approved or rejected by an admin.
+model PaymentRequest {
+  id              String        @id @default(cuid())
+  userId          String        @map("user_id")
+  planCode        String        @default("PRO_MONTHLY") @map("plan_code") @db.VarChar(40)
+  amountBdt       Int           @default(100) @map("amount_bdt")
+  paymentMethod   String        @default("BKASH") @map("payment_method") @db.VarChar(30)
+  /// The merchant/personal bKash number shown to the learner when they paid.
+  bkashNumberUsed String?       @map("bkash_number_used") @db.VarChar(30)
+  senderPhone     String?       @map("sender_phone") @db.VarChar(30)
+  /// bKash TrxID, stored trimmed + uppercased; unique so one payment cannot be claimed twice.
+  transactionId   String        @unique @map("transaction_id") @db.VarChar(80)
+  status          PaymentStatus @default(PENDING)
+  adminNote       String?       @map("admin_note") @db.VarChar(500)
+  reviewedById    String?       @map("reviewed_by_id")
+  reviewedAt      DateTime?     @map("reviewed_at")
+  createdAt       DateTime      @default(now()) @map("created_at")
+  updatedAt       DateTime      @updatedAt @map("updated_at")
+
+  user       User  @relation("UserPayments", fields: [userId], references: [id], onDelete: Cascade)
+  reviewedBy User? @relation("ReviewedPayments", fields: [reviewedById], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@index([status])
+  @@index([createdAt])
+  @@map("payment_requests")
+}
+
+/// Key/value settings editable from the admin panel (bKash number, monthly price…).
+model AppSetting {
+  key       String   @id @db.VarChar(80)
+  value     String
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("app_settings")
 }
